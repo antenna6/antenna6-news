@@ -6,104 +6,6 @@
   "updated_at": "2026-12-18T13:55:00-05:00",
   "sections": [
     {
-      "name": "Sports",
-      "bullets": [
-        {
-          "lead": "Carolina Panthers",
-          "text": "can clinch their second straight NFC South title Sunday at one Eastern, if they beat Cincinnati at home in Charlotte and Tampa Bay loses to New Orleans. Carolina is seven and six, while the Bengals arrive nine and four.",
-          "link": {
-            "label": "Clip",
-            "url": "https://www.panthers.com/audio/jayceehornpresserdecember162026-mp3"
-          }
-        },
-        {
-          "lead": "Carolina Hurricanes",
-          "text": "lost one to nothing at Utah Thursday, as Karel Vejmelka made twenty-nine saves and Logan Cooley scored the only goal on a second period power play. Carolina, still leading the league, plays at Colorado tonight at nine Eastern."
-        },
-        {
-          "lead": "San Francisco 49ers",
-          "text": "beat the Los Angeles Chargers thirty-one to twenty-one Thursday night for their seventh straight win and a thirteen and one record. Brock Purdy threw for three hundred twenty-seven yards and three touchdowns, and Christian McCaffrey totaled one hundred fifty-two yards."
-        },
-        {
-          "lead": "College Football Playoff",
-          "text": "opens tonight at eight Eastern on ESPN, with defending champion Indiana, seeded ninth, visiting eighth seeded BYU in Provo, Utah. The winner faces top seeded Georgia in the Peach Bowl quarterfinal on New Year's Day."
-        },
-        {
-          "lead": "Number six Duke",
-          "text": "beat Grambling State ninety-nine to sixty-four Thursday night in Durham for its seventh straight win. John Blackwell led six Blue Devils in double figures with eighteen points, Caleb Foster added seventeen, and Duke next plays Texas Tech Monday in New York."
-        },
-        {
-          "lead": "UNC",
-          "text": "faces Kentucky Saturday at two thirty Eastern at Madison Square Garden, with both teams eight and three. The Tar Heels have won three straight, including Tuesday's eighty-six to eighty-four win over NC State in Greensboro behind Matt Able's twenty-eight points."
-        },
-        {
-          "lead": "Charlotte Hornets",
-          "text": "host Oklahoma City tonight at seven Eastern, with both teams carrying three game winning streaks. Charlotte beat the Clippers one hundred nine to eighty-six Wednesday behind Brandon Miller's twenty-three points, but Coby White is out tonight with a calf issue."
-        },
-        {
-          "lead": "Philadelphia 76ers",
-          "text": "beat Dallas one hundred eleven to one hundred eight Thursday, spoiling Cooper Flagg's first career triple double. Flagg had nineteen points, thirteen rebounds and thirteen assists, while Tyrese Maxey scored thirty-one and Joel Embiid added thirty for Philadelphia."
-        },
-        {
-          "lead": "MLS Cup",
-          "text": "crowns a first time champion tonight at nine Eastern, when Vancouver hosts New England at BC Place. More than fifty thousand fans are expected, and the final airs in the United States on Fox and streams on Apple TV."
-        },
-        {
-          "lead": "Edmonton Oilers",
-          "text": "routed Dallas five to one Thursday night in Edmonton for their eighth win in nine games. Leon Draisaitl scored twice to reach thirty-one goals this season, and Connor McDavid also scored twice, extending his point streak to thirteen games.",
-          "link": {
-            "label": "Clip",
-            "url": "https://www.nhl.com/video/topic/highlights/dal-at-edm-recap-6409873985112"
-          }
-        }
-      ]
-    },
-    {
-      "name": "Pop Culture",
-      "bullets": [
-        {
-          "lead": "Sharonda Cox",
-          "text": "won Survivor 51 and one million dollars Wednesday in a unanimous nine-to-nothing jury vote. The 34-year-old doctor never received one vote against her, becoming the show's first woman, and only third player, to play a perfect game."
-        },
-        {
-          "lead": "Eddie Murphy",
-          "text": "is returning to television in Peacock's drama The Chairman, ordered to series Thursday with Guy Ritchie directing. It is Murphy's first live-action scripted series role, but Peacock has not released the plot, supporting cast, or premiere date yet."
-        },
-        {
-          "lead": "Jimmy Kimmel",
-          "text": "stays on ABC through May 2028 under a new one-year deal announced this week. The catch is real budget cuts, a pay cut for Kimmel, and reruns instead of new guest-host episodes during his summer break next year."
-        },
-        {
-          "lead": "GTA VI",
-          "text": "delivered the biggest video game launch in United States history in dollar sales, Circana said Thursday. After only ten November selling days, it was already number one for the month and year, and life-to-date on PlayStation 5 and Xbox Series."
-        },
-        {
-          "lead": "Jennette McCurdy",
-          "text": "privately married longtime partner Ari Katcher in Los Angeles County, People confirmed Thursday. The iCarly star and author have been together about ten years, kept the romance quiet, and are now adapting her memoir for Apple TV together."
-        },
-        {
-          "lead": "James Taylor",
-          "text": "said Thursday a likely electrical fire destroyed his family's western Massachusetts home on December seventh. Nobody was home or hurt, his dogs are safe, and Taylor called the house he bought in 2001 a total loss."
-        },
-        {
-          "lead": "Joy Behar",
-          "text": "is stepping back from full-time work on The View while her dislocated shoulder heals. The 84-year-old told viewers Thursday recovery could take a year, so she will appear once in a while, not every weekday."
-        },
-        {
-          "lead": "Olivia Rodrigo",
-          "text": "released a limited live vinyl album today from her surprise November show at Jack White's Third Man Records in Nashville. Each store got only 300 copies, and the ten songs include a White Stripes cover."
-        },
-        {
-          "lead": "Michael Durrell",
-          "text": "died Wednesday in Los Angeles at 87 after pneumonia, his family confirmed. He played Donna Martin's father, Doctor John Martin, on Beverly Hills, 90210, and District Attorney Lloyd Burgess opposite Andy Griffith on Matlock."
-        },
-        {
-          "lead": "Alix Earle",
-          "text": "answered viral frosting gate rumors Thursday with TikTok video from her 26th birthday in Turks and Caicos. The clip shows birthday cake falling from her mouth onto the table, leaving frosting on the corner of her phone."
-        }
-      ]
-    },
-    {
       "name": "Rock News",
       "bullets": [
         {
@@ -431,6 +333,104 @@
       ]
     },
     {
+      "name": "Sports",
+      "bullets": [
+        {
+          "lead": "Carolina Panthers",
+          "text": "can clinch their second straight NFC South title Sunday at one Eastern, if they beat Cincinnati at home in Charlotte and Tampa Bay loses to New Orleans. Carolina is seven and six, while the Bengals arrive nine and four.",
+          "link": {
+            "label": "Clip",
+            "url": "https://www.panthers.com/audio/jayceehornpresserdecember162026-mp3"
+          }
+        },
+        {
+          "lead": "Carolina Hurricanes",
+          "text": "lost one to nothing at Utah Thursday, as Karel Vejmelka made twenty-nine saves and Logan Cooley scored the only goal on a second period power play. Carolina, still leading the league, plays at Colorado tonight at nine Eastern."
+        },
+        {
+          "lead": "San Francisco 49ers",
+          "text": "beat the Los Angeles Chargers thirty-one to twenty-one Thursday night for their seventh straight win and a thirteen and one record. Brock Purdy threw for three hundred twenty-seven yards and three touchdowns, and Christian McCaffrey totaled one hundred fifty-two yards."
+        },
+        {
+          "lead": "College Football Playoff",
+          "text": "opens tonight at eight Eastern on ESPN, with defending champion Indiana, seeded ninth, visiting eighth seeded BYU in Provo, Utah. The winner faces top seeded Georgia in the Peach Bowl quarterfinal on New Year's Day."
+        },
+        {
+          "lead": "Number six Duke",
+          "text": "beat Grambling State ninety-nine to sixty-four Thursday night in Durham for its seventh straight win. John Blackwell led six Blue Devils in double figures with eighteen points, Caleb Foster added seventeen, and Duke next plays Texas Tech Monday in New York."
+        },
+        {
+          "lead": "UNC",
+          "text": "faces Kentucky Saturday at two thirty Eastern at Madison Square Garden, with both teams eight and three. The Tar Heels have won three straight, including Tuesday's eighty-six to eighty-four win over NC State in Greensboro behind Matt Able's twenty-eight points."
+        },
+        {
+          "lead": "Charlotte Hornets",
+          "text": "host Oklahoma City tonight at seven Eastern, with both teams carrying three game winning streaks. Charlotte beat the Clippers one hundred nine to eighty-six Wednesday behind Brandon Miller's twenty-three points, but Coby White is out tonight with a calf issue."
+        },
+        {
+          "lead": "Philadelphia 76ers",
+          "text": "beat Dallas one hundred eleven to one hundred eight Thursday, spoiling Cooper Flagg's first career triple double. Flagg had nineteen points, thirteen rebounds and thirteen assists, while Tyrese Maxey scored thirty-one and Joel Embiid added thirty for Philadelphia."
+        },
+        {
+          "lead": "MLS Cup",
+          "text": "crowns a first time champion tonight at nine Eastern, when Vancouver hosts New England at BC Place. More than fifty thousand fans are expected, and the final airs in the United States on Fox and streams on Apple TV."
+        },
+        {
+          "lead": "Edmonton Oilers",
+          "text": "routed Dallas five to one Thursday night in Edmonton for their eighth win in nine games. Leon Draisaitl scored twice to reach thirty-one goals this season, and Connor McDavid also scored twice, extending his point streak to thirteen games.",
+          "link": {
+            "label": "Clip",
+            "url": "https://www.nhl.com/video/topic/highlights/dal-at-edm-recap-6409873985112"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pop Culture",
+      "bullets": [
+        {
+          "lead": "Sharonda Cox",
+          "text": "won Survivor 51 and one million dollars Wednesday in a unanimous nine-to-nothing jury vote. The 34-year-old doctor never received one vote against her, becoming the show's first woman, and only third player, to play a perfect game."
+        },
+        {
+          "lead": "Eddie Murphy",
+          "text": "is returning to television in Peacock's drama The Chairman, ordered to series Thursday with Guy Ritchie directing. It is Murphy's first live-action scripted series role, but Peacock has not released the plot, supporting cast, or premiere date yet."
+        },
+        {
+          "lead": "Jimmy Kimmel",
+          "text": "stays on ABC through May 2028 under a new one-year deal announced this week. The catch is real budget cuts, a pay cut for Kimmel, and reruns instead of new guest-host episodes during his summer break next year."
+        },
+        {
+          "lead": "GTA VI",
+          "text": "delivered the biggest video game launch in United States history in dollar sales, Circana said Thursday. After only ten November selling days, it was already number one for the month and year, and life-to-date on PlayStation 5 and Xbox Series."
+        },
+        {
+          "lead": "Jennette McCurdy",
+          "text": "privately married longtime partner Ari Katcher in Los Angeles County, People confirmed Thursday. The iCarly star and author have been together about ten years, kept the romance quiet, and are now adapting her memoir for Apple TV together."
+        },
+        {
+          "lead": "James Taylor",
+          "text": "said Thursday a likely electrical fire destroyed his family's western Massachusetts home on December seventh. Nobody was home or hurt, his dogs are safe, and Taylor called the house he bought in 2001 a total loss."
+        },
+        {
+          "lead": "Joy Behar",
+          "text": "is stepping back from full-time work on The View while her dislocated shoulder heals. The 84-year-old told viewers Thursday recovery could take a year, so she will appear once in a while, not every weekday."
+        },
+        {
+          "lead": "Olivia Rodrigo",
+          "text": "released a limited live vinyl album today from her surprise November show at Jack White's Third Man Records in Nashville. Each store got only 300 copies, and the ten songs include a White Stripes cover."
+        },
+        {
+          "lead": "Michael Durrell",
+          "text": "died Wednesday in Los Angeles at 87 after pneumonia, his family confirmed. He played Donna Martin's father, Doctor John Martin, on Beverly Hills, 90210, and District Attorney Lloyd Burgess opposite Andy Griffith on Matlock."
+        },
+        {
+          "lead": "Alix Earle",
+          "text": "answered viral frosting gate rumors Thursday with TikTok video from her 26th birthday in Turks and Caicos. The clip shows birthday cake falling from her mouth onto the table, leaving frosting on the corner of her phone."
+        }
+      ]
+    },
+    {
       "name": "Movies",
       "bullets": [
         {
@@ -631,51 +631,6 @@
       ]
     },
     {
-      "name": "Talk Topics",
-      "bullets": [
-        {
-          "lead": "Panthers on Sunday:",
-          "text": "Carolina can clinch the NFC South by beating Cincinnati at home, plus a Tampa Bay loss to New Orleans. \"Are you watching the scoreboard all game, or do you just want the Panthers to handle their business?\""
-        },
-        {
-          "lead": "KISS farewell:",
-          "text": "KISS: End of the Road hits Netflix today, a two-part look at the farewell tour and final Madison Square Garden shows. \"Should legendary bands really quit for good, or keep touring while fans still show up?\""
-        },
-        {
-          "lead": "Dunesday:",
-          "text": "Avengers: Doomsday and Dune: Part Three open together today, with critics far kinder to Dune than to Doomsday. \"Which one gets your money first this weekend, and would you ever sit through both in one day?\""
-        },
-        {
-          "lead": "Keith Richards at 83:",
-          "text": "Keith Richards turns 83 today, and the Rolling Stones marked it with a new video mixing recent studio footage and old archive. \"Is Keith the greatest rock survivor ever, and what is his best riff?\""
-        },
-        {
-          "lead": "Sex Pistols cancelled:",
-          "text": "The Sex Pistols cancelled their final London shows after Steve Jones's doctor ordered seven to ten days of rest. \"If a band cancels at the last minute, do you want a refund, a new date, or both?\""
-        },
-        {
-          "lead": "Your own Spotify:",
-          "text": "Spotify now lets users upload their own audio, with 10 hours free and 100 hours for Premium, across phones and TVs. \"What is the first old recording, bootleg, or home tape you would upload?\""
-        },
-        {
-          "lead": "Endless scrolling:",
-          "text": "The EU fined TikTok about $2 billion over addictive design and ordered it to disable endless scrolling. \"Would you miss endless scrolling, or would a stopping point actually save you from your phone?\""
-        },
-        {
-          "lead": "12,209 rubber ducks:",
-          "text": "A Seattle professor broke her own Guinness record with 12,209 rubber ducks, while another collector reached 7,009 Pez dispensers. \"What do you collect that your family thinks has gone way too far?\""
-        },
-        {
-          "lead": "Triangle shows:",
-          "text": "Grungefest hits The Ritz in Raleigh January 23, and the Red Clay Strays open an arena run at Lenovo Center January 22. \"Do you prefer a small club show or a big arena night, and why?\""
-        },
-        {
-          "lead": "Christmas week:",
-          "text": "A new Ferrero survey finds 80 percent of Americans want the whole week between Christmas and New Year's off. \"Should that week be an official holiday, and what would you actually do with it?\""
-        }
-      ]
-    },
-    {
       "name": "Tech News",
       "bullets": [
         {
@@ -717,6 +672,51 @@
         {
           "lead": "Microsoft Excel",
           "text": "is rolling out Review edits, letting users see exactly what Copilot changed in formulas, formatting and charts, then jump to those cells. You can undo one edit and keep the rest, instead of reversing the whole request."
+        }
+      ]
+    },
+    {
+      "name": "Talk Topics",
+      "bullets": [
+        {
+          "lead": "Panthers on Sunday:",
+          "text": "Carolina can clinch the NFC South by beating Cincinnati at home, plus a Tampa Bay loss to New Orleans. \"Are you watching the scoreboard all game, or do you just want the Panthers to handle their business?\""
+        },
+        {
+          "lead": "KISS farewell:",
+          "text": "KISS: End of the Road hits Netflix today, a two-part look at the farewell tour and final Madison Square Garden shows. \"Should legendary bands really quit for good, or keep touring while fans still show up?\""
+        },
+        {
+          "lead": "Dunesday:",
+          "text": "Avengers: Doomsday and Dune: Part Three open together today, with critics far kinder to Dune than to Doomsday. \"Which one gets your money first this weekend, and would you ever sit through both in one day?\""
+        },
+        {
+          "lead": "Keith Richards at 83:",
+          "text": "Keith Richards turns 83 today, and the Rolling Stones marked it with a new video mixing recent studio footage and old archive. \"Is Keith the greatest rock survivor ever, and what is his best riff?\""
+        },
+        {
+          "lead": "Sex Pistols cancelled:",
+          "text": "The Sex Pistols cancelled their final London shows after Steve Jones's doctor ordered seven to ten days of rest. \"If a band cancels at the last minute, do you want a refund, a new date, or both?\""
+        },
+        {
+          "lead": "Your own Spotify:",
+          "text": "Spotify now lets users upload their own audio, with 10 hours free and 100 hours for Premium, across phones and TVs. \"What is the first old recording, bootleg, or home tape you would upload?\""
+        },
+        {
+          "lead": "Endless scrolling:",
+          "text": "The EU fined TikTok about $2 billion over addictive design and ordered it to disable endless scrolling. \"Would you miss endless scrolling, or would a stopping point actually save you from your phone?\""
+        },
+        {
+          "lead": "12,209 rubber ducks:",
+          "text": "A Seattle professor broke her own Guinness record with 12,209 rubber ducks, while another collector reached 7,009 Pez dispensers. \"What do you collect that your family thinks has gone way too far?\""
+        },
+        {
+          "lead": "Triangle shows:",
+          "text": "Grungefest hits The Ritz in Raleigh January 23, and the Red Clay Strays open an arena run at Lenovo Center January 22. \"Do you prefer a small club show or a big arena night, and why?\""
+        },
+        {
+          "lead": "Christmas week:",
+          "text": "A new Ferrero survey finds 80 percent of Americans want the whole week between Christmas and New Year's off. \"Should that week be an official holiday, and what would you actually do with it?\""
         }
       ]
     }
