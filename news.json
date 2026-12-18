@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "title": "Daily Bullet News",
+  "dateline": "Friday, December 18, 2026",
+  "updated_at": "2026-12-18T10:53:00-05:00",
+  "sections": [
+    {
+      "name": "Sports",
+      "bullets": [
+        {
+          "lead": "Carolina Panthers",
+          "text": "can clinch the NFC South Sunday at 1 p.m. ET by beating Cincinnati at home, plus a Tampa Bay loss to New Orleans.",
+          "link": {
+            "label": "Clip",
+            "url": "https://www.panthers.com/audio/jayceehornpresserdecember162026-mp3"
+          }
+        },
+        {
+          "lead": "Carolina Hurricanes",
+          "text": "lost 1-0 at Utah Thursday as Karel Vejmelka made 29 saves, and Carolina plays at Colorado tonight at 9 p.m. ET."
+        },
+        {
+          "lead": "San Francisco 49ers",
+          "text": "beat the Los Angeles Chargers 31-21 Thursday to reach 13-1, with Brock Purdy throwing for 327 yards and three touchdowns."
+        },
+        {
+          "lead": "College Football Playoff",
+          "text": "opens tonight with No. 9 Indiana at No. 8 BYU at 8 p.m. ET on ESPN, followed Saturday by Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami."
+        },
+        {
+          "lead": "No. 6 Duke",
+          "text": "beat Grambling State 99-64 Thursday in Durham, with John Blackwell scoring 18 points."
+        },
+        {
+          "lead": "UNC",
+          "text": "faces Kentucky Saturday at 2:30 p.m. ET at Madison Square Garden after beating NC State 86-84 Tuesday in Greensboro."
+        },
+        {
+          "lead": "Charlotte Hornets",
+          "text": "host Oklahoma City tonight at 7 p.m. ET, with both teams on three-game winning streaks after Charlotte beat the Clippers 109-86 Wednesday."
+        },
+        {
+          "lead": "Philadelphia 76ers",
+          "text": "beat Dallas 111-108 Thursday, spoiling Cooper Flagg's first career triple-double of 19 points, 13 rebounds and 13 assists."
+        },
+        {
+          "lead": "MLS Cup",
+          "text": "crowns a first-time champion tonight at 9 p.m. ET when Vancouver hosts New England at BC Place."
+        },
+        {
+          "lead": "Edmonton Oilers",
+          "text": "routed Dallas 5-1 Thursday, with Connor McDavid and Leon Draisaitl scoring two goals each.",
+          "link": {
+            "label": "Clip",
+            "url": "https://www.nhl.com/video/topic/highlights/dal-at-edm-recap-6409873985112"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pop Culture",
+      "bullets": [
+        {
+          "lead": "\"Dunesday\"",
+          "text": "arrives today as Avengers: Doomsday and Dune: Part Three open together, tracking toward a combined global opening of about $1.07 billion.",
+          "link": {
+            "label": "Clip",
+            "url": "https://www.dunemovie.com/trailer/"
+          }
+        },
+        {
+          "lead": "Sharonda Cox",
+          "text": "won Survivor 51 and $1 million in a unanimous 9-0-0 jury vote, becoming the first woman to play a perfect game on the show."
+        },
+        {
+          "lead": "Eddie Murphy",
+          "text": "returns to regular live-action TV in Peacock's drama The Chairman, with Guy Ritchie directing."
+        },
+        {
+          "lead": "Jimmy Kimmel",
+          "text": "stays on ABC through May 2028 under a new deal that includes budget cuts and no new summer episodes."
+        },
+        {
+          "lead": "GTA VI",
+          "text": "delivered the biggest video game launch in U.S. history in dollar sales, according to Circana's November report."
+        },
+        {
+          "lead": "Jennette McCurdy",
+          "text": "privately married longtime partner Ari Katcher in Los Angeles County, People confirmed Thursday."
+        },
+        {
+          "lead": "Harvey Goldsmith",
+          "text": ", the British promoter who helped organize 1985's Live Aid concert, died at 80 after a brief illness."
+        },
+        {
+          "lead": "James Taylor",
+          "text": "said Thursday that a fire destroyed his family's western Massachusetts home, calling it a total loss."
+        },
+        {
+          "lead": "Alix Earle",
+          "text": "answered viral \"frosting gate\" rumors with TikTok video showing birthday cake falling onto her phone."
+        },
+        {
+          "lead": "New streaming today",
+          "text": "includes Samuel L. Jackson's Frisco King on Paramount+ and Brad Bird's animated Ray Gunn on Netflix."
+        }
+      ]
+    },
+    {
+      "name": "Rock News",
+      "bullets": [
+        {
+          "lead": "Keith Richards",
+          "text": "turns 83 today, and the Rolling Stones marked it with a new \"Beautiful Delilah\" video mixing recent studio footage with decades of Mick-and-Keith archive.",
+          "link": {
+            "label": "Clip",
+            "url": "https://www.youtube.com/watch?v=7VRUFIcdvgs"
+          }
+        },
+        {
+          "lead": "Sex Pistols",
+          "text": "cancelled their final Frank Carter shows in London on December 18 and 20 after Steve Jones's doctor ordered him to rest seven to ten days following a hospital stay."
+        },
+        {
+          "lead": "Harvey Goldsmith",
+          "text": ", the Live Aid promoter who also staged major shows for the Stones, Led Zeppelin and The Who, has died at 80 after a brief illness."
+        },
+        {
+          "lead": "Coldplay",
+          "text": "reportedly debuted \"Every Day I Fall In Love With You\" at a small London benefit on December 15, with Chris Martin saying a self-titled album and a final musical remain."
+        },
+        {
+          "lead": "Judas Priest",
+          "text": "tickets go on general sale today, December 18, for 18 U.S. shows from April 29 in Boston to May 30 in Las Vegas, their first tour with Davey Rimmer replacing Ian Hill."
+        },
+        {
+          "lead": "Joan Jett and the Blackhearts",
+          "text": "go on sale today for five House of Blues Las Vegas nights on June 11, 12, 16, 18 and 19, 2027, her return after August back surgery cancelled the rest of 2026."
+        },
+        {
+          "lead": "Primus",
+          "text": "tickets go on general sale today for a 14-date U.S. run opening May 8 at the Boeing Center at Tech Port in San Antonio, with Amigo the Devil opening headline shows."
+        },
+        {
+          "lead": "Alabama Shakes",
+          "text": "tickets go on sale today for eight Southern shows from April 22 in Fort Worth to May 1 in Nashville, supporting I Must Be Dreaming, their first album since 2015."
+        },
+        {
+          "lead": "The Smashing Pumpkins",
+          "text": "released the 30th-anniversary five-LP box of The Aeroplane Flies High today, a 33-track set back on vinyl for the first time since 2013."
+        },
+        {
+          "lead": "On this day in 1981",
+          "text": ", the Rolling Stones played Hampton Coliseum in the first live pay-per-view concert, with Mick Jagger leading \"Happy Birthday\" for Keith Richards at 38."
+        }
+      ]
+    },
+    {
+      "name": "Local Concerts",
+      "bullets": [
+        {
+          "lead": "August Burns Red",
+          "text": "went on general sale today for The Ritz in Raleigh on April 4, 2027, with Currents, Malevolence and Synestia."
+        },
+        {
+          "lead": "Ben Rector",
+          "text": "plays the Carolina Theatre in Durham on December 18 and 19, 2026, for his Christmas Tour."
+        },
+        {
+          "lead": "Straight No Chaser",
+          "text": "plays DPAC in Durham on December 23, 2026."
+        },
+        {
+          "lead": "Big Something",
+          "text": "plays a four-night New Year's run at Lincoln Theatre in Raleigh from December 30, 2026 through January 2, 2027."
+        },
+        {
+          "lead": "Des Rocs",
+          "text": "plays Motorco Music Hall in Durham on January 18, 2027."
+        },
+        {
+          "lead": "The String Cheese Incident",
+          "text": "plays DPAC in Durham on January 20, 2027."
+        },
+        {
+          "lead": "The Red Clay Strays",
+          "text": "open their 2027 arena run at Lenovo Center in Raleigh on January 22, 2027, with Avery Anna."
+        },
+        {
+          "lead": "Grungefest 2027",
+          "text": "hits The Ritz in Raleigh on January 23, 2027."
+        },
+        {
+          "lead": "Daniel Donato's Cosmic Country",
+          "text": "plays Lincoln Theatre in Raleigh from January 28 to 30, 2027."
+        },
+        {
+          "lead": "Crooked Fingers",
+          "text": "plays Motorco Music Hall in Durham on January 30, 2027."
+        }
+      ]
+    },
+    {
+      "name": "Movies",
+      "bullets": [
+        {
+          "lead": "Avengers: Doomsday",
+          "text": "took more than $72 million in Thursday previews in the U.S. and Canada before opening wide today.",
+          "link": {
+            "label": "Trailer",
+            "url": "https://www.marvel.com/articles/movies/avengers-doomsday-final-trailer"
+          }
+        },
+        {
+          "lead": "Dune: Part Three",
+          "text": "passed $19 million in previews and holds exclusive North American IMAX screens for three weeks.",
+          "link": {
+            "label": "Trailer",
+            "url": "https://www.dunemovie.com/trailer/"
+          }
+        },
+        {
+          "lead": "Critics split on Dunesday",
+          "text": ", with Doomsday at 42% on Rotten Tomatoes and Dune: Part Three at 78% heading into Friday."
+        },
+        {
+          "lead": "Ray Gunn",
+          "text": "is on Netflix today, with Sam Rockwell as a private eye and Scarlett Johansson as the star at the center of his case."
+        },
+        {
+          "lead": "Coyote vs. Acme",
+          "text": "is now streaming on Paramount+, with Will Forte helping Wile E. Coyote sue Acme and John Cena on the other side."
+        },
+        {
+          "lead": "Nimrods",
+          "text": "hits Peacock today, following teens pranked into thinking they will open for Green Day at a Los Angeles New Year's Eve show."
+        },
+        {
+          "lead": "I Love Boosters",
+          "text": "debuts on Hulu today, with Keke Palmer leading a shoplifting gang against Demi Moore's fashion-company owner."
+        },
+        {
+          "lead": "The Odyssey",
+          "text": "leads the 2027 London Critics' Circle Film Awards nominations with seven, ahead of Olivia Wilde's The Invite with six."
+        },
+        {
+          "lead": "Saturn Return",
+          "text": "will be the Closing Night film of the 2027 Sundance Film Festival, the first edition in Boulder, premiering January 29."
+        },
+        {
+          "lead": "Steven Spielberg",
+          "text": "turns 80 today."
+        }
+      ]
+    },
+    {
+      "name": "Streaming News",
+      "bullets": [
+        {
+          "lead": "KISS: End of the Road",
+          "text": "hits Netflix today, December 18, a two-part documentary on the band's farewell tour through the final Madison Square Garden shows.",
+          "link": {
+            "label": "Trailer",
+            "url": "https://www.youtube.com/embed/JC53jXdiaAo"
+          }
+        },
+        {
+          "lead": "TED: The Animated Series",
+          "text": "dropped all eight first episodes on Peacock December 17, with Seth MacFarlane, Mark Wahlberg and Amanda Seyfried back, 12 years after Ted 2.",
+          "link": {
+            "label": "Trailer",
+            "url": "https://www.youtube.com/embed/5cK2fXepkoU?rel=0"
+          }
+        },
+        {
+          "lead": "April X",
+          "text": "is streaming on HBO Max today, December 18, with Connor Storrie hunting his missing twin sister, and it airs on HBO Saturday at 8 p.m. ET.",
+          "link": {
+            "label": "Trailer",
+            "url": "https://www.youtube.com/watch?v=1Dbuam1jvw4"
+          }
+        },
+        {
+          "lead": "iHeartRadio Jingle Ball 2026",
+          "text": "streams on Hulu and Disney+ starting today, December 18, with Olivia Rodrigo, Jonas Brothers, Charlie Puth, OneRepublic and Teddy Swims."
+        },
+        {
+          "lead": "Beast Games",
+          "text": "season 3 opened on Prime Video December 16 with three episodes, as MrBeast puts contestants from 196 nations after a $5 million prize."
+        },
+        {
+          "lead": "The Gilded Age",
+          "text": "wraps its fourth season Sunday, December 20, on HBO and HBO Max."
+        },
+        {
+          "lead": "Stick",
+          "text": "was renewed by Apple TV for season 3 on December 16, two weeks before Owen Wilson's golf comedy ends season 2 on December 30.",
+          "link": {
+            "label": "Clip",
+            "url": "https://www.facebook.com/reel/1149643691155362/"
+          }
+        },
+        {
+          "lead": "Netflix's U.S. No. 1s today",
+          "text": "are The Murder of JonBenét Ramsey for series and Taraji P. Henson's Give Me Some Sugah for movies."
+        },
+        {
+          "lead": "Raising the Cannons",
+          "text": "premieres on Netflix today, December 18, following Nick Cannon, 12 children and six mothers."
+        },
+        {
+          "lead": "Upload",
+          "text": "landed its complete fourth season on Hulu December 15, ready to binge this weekend."
+        }
+      ]
+    },
+    {
+      "name": "Odd Facts",
+      "bullets": [
+        {
+          "lead": "7,009 Pez dispensers",
+          "text": "have extended New Jersey collector Brian Trauman's Guinness World Records title."
+        },
+        {
+          "lead": "12,209 rubber ducks",
+          "text": "broke Seattle professor Charlotte Lee's own Guinness record, with thousands now in her attic and garage."
+        },
+        {
+          "lead": "A Czech village Christmas tree",
+          "text": "was flattened onto the town hall roof after a driver picked first gear instead of reverse, and nobody was hurt."
+        },
+        {
+          "lead": "Germany's speeding Santa",
+          "text": "turned herself in to Paderborn police in full costume, with an elf, blaming present stress."
+        },
+        {
+          "lead": "25,000 litres of red wine",
+          "text": "burst from a shipping container being lifted at the Port of Valencia, Spain."
+        },
+        {
+          "lead": "PETA asked NORAD",
+          "text": "to show Santa in an electric sleigh instead of with reindeer, and NORAD referred reindeer questions to the North Pole."
+        },
+        {
+          "lead": "A Taiwanese hospital",
+          "text": "strung fairy lights round a pyramid of about 3,000 gallstones its deputy director removed from patients in the 1990s."
+        },
+        {
+          "lead": "98-year-old Bill Kober",
+          "text": "completed 25 consecutive press-ups, a Guinness record confirmed this week."
+        },
+        {
+          "lead": "Dobby's grave",
+          "text": "was avoided when a £500 million undersea energy cable route was diverted from the Pembrokeshire beach where his death was filmed."
+        },
+        {
+          "lead": "200,000 human brain cells",
+          "text": "in a petri dish in Australia were taught by researchers to play Doom."
+        }
+      ]
+    },
+    {
+      "name": "Tech News",
+      "bullets": [
+        {
+          "lead": "TikTok",
+          "text": "was fined a record €1.91 billion, about $2 billion, by the EU on Thursday over its addictive design, and was ordered to disable endless scrolling."
+        },
+        {
+          "lead": "Google",
+          "text": "agreed to pay a record $1 billion to settle FTC charges that it turned its Gemini AI on by default for children under 13 without proper parental consent."
+        },
+        {
+          "lead": "Spotify",
+          "text": "now lets users upload their own audio and stream it across phones, laptops and TVs, with 10 hours for free users and 100 hours for Premium."
+        },
+        {
+          "lead": "OpenAI",
+          "text": "says more than 1.2 billion people use its products each week, according to its first public benefit report released Thursday."
+        },
+        {
+          "lead": "Tesla's Cybercab",
+          "text": "hit a barrier while driving empty north of Austin, with no injuries, and federal safety regulators are now asking Tesla for more information."
+        },
+        {
+          "lead": "Google Finance",
+          "text": "launched worldwide on iPhone Thursday with live market data, synced portfolios and AI answers to money questions."
+        },
+        {
+          "lead": "Meta Quest",
+          "text": "3 and 3S headsets are getting more than 20 Peacock movies in 3D, including Jurassic Park and Shrek."
+        },
+        {
+          "lead": "Claude",
+          "text": "now lets paid users ask by voice for slides, documents or spreadsheet updates while they keep talking, and adds dictation for drafting messages."
+        },
+        {
+          "lead": "Adobe",
+          "text": "added one switch to turn off generative AI tools in Photoshop and Lightroom, with other Creative Cloud apps to follow next year."
+        },
+        {
+          "lead": "Microsoft Excel",
+          "text": "is rolling out Review edits, letting users see what Copilot changed and undo single edits without reversing the whole request."
+        }
+      ]
+    }
+  ]
+}
