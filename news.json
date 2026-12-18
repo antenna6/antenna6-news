@@ -3,7 +3,7 @@
   "date": "2026-12-18",
   "title": "Daily Bullet News",
   "dateline": "Friday, December 18, 2026",
-  "updated_at": "2026-12-18T13:45:21-05:00",
+  "updated_at": "2026-12-18T13:55:00-05:00",
   "sections": [
     {
       "name": "Sports",
@@ -329,6 +329,59 @@
         {
           "lead": "Crooked Fingers",
           "text": "plays Motorco Music Hall in Durham on Saturday, January 30th, 2027. A Saturday club show in Durham closes out January, a good smaller option the same weekend as the bigger Raleigh rooms nearby."
+        }
+      ]
+    },
+    {
+      "name": "Under the Radar: Triangle",
+      "bullets": [
+        {
+          "lead": "He Is Legend",
+          "text": "brings the fourth Holiday Hootenanny to Cat's Cradle in Carrboro tonight, Friday, December 18th, doors at five, show at six. Maylene and the Sons of Disaster, Vanna, Valletta and Bronco make it a heavy North Carolina homecoming."
+        },
+        {
+          "lead": "Dillon Fence",
+          "text": "celebrates its second album, Outside In, at Cat's Cradle in Carrboro Saturday, December 19th, at eight, with What Peggy Wants and Cy and I. The band formed at UNC and Wake Forest in the late eighties."
+        },
+        {
+          "lead": "Chessa Rich and Anne-Claire",
+          "text": "bring their Christmastacular to Motorco in Durham Saturday at seven, seventy-five minutes of underplayed Christmas songs. The local band includes Charles Cleaver, Isa Burke, Sinclair Palmer and Dan Faust, with five dollar tickets for kids under ten."
+        },
+        {
+          "lead": "Angela Autumn",
+          "text": "plays The Pinhook in downtown Durham Saturday, December 19th, at seven thirty, with Clover-Lynn opening. It is an Appalachian country-folk bill in a small room that holds about two hundred twenty-five people, so listening comes first."
+        },
+        {
+          "lead": "Rubies Fest",
+          "text": "marks five years at Rubies on Five Points in Durham Sunday, December 20th, doors at two, fifteen dollars in advance. Hammer No More the Fingers, Lonnie Walker, Supermutt and more play, and all ticket money goes to artists."
+        },
+        {
+          "lead": "Kai and Clyde",
+          "text": "headline a three-band local bill at The Pinhook in Durham Sunday night at seven thirty, with Sharm and Grave Painters. All three come from Chapel Hill, Durham and Carrboro, playing fuzzy slacker rock and noisy alternative guitars."
+        },
+        {
+          "lead": "Truth Club",
+          "text": "of Raleigh is back after three years with two new songs, Seeli and Hard to Change, released November 18th on a new label. Seeli was recorded at Betty's in Chapel Hill, and a spring tour with Wild Pink follows.",
+          "link": {
+            "label": "Audio",
+            "url": "https://truthclub.bandcamp.com/album/seeli-hard-to-change"
+          }
+        },
+        {
+          "lead": "Superchunk",
+          "text": "surprise-released Wintry Mix in November, five winter songs including a Wham cover, on Durham's Merge Records. Merge followed with Snowed In, a holiday compilation from its roster, making Chapel Hill and Durham the indie Christmas headquarters this year.",
+          "link": {
+            "label": "Audio",
+            "url": "https://mergerecords.com/blogs/news/superchunk-get-the-holiday-party-started-with-wintry-mix-ep"
+          }
+        },
+        {
+          "lead": "Mush Puppy!",
+          "text": "left a farewell album behind in Chapel Hill, pieced together in bedrooms between 2023 and 2026 and released in November. The DIY fixture wound down after a final show November 22nd, with Party of One among the standout tracks."
+        },
+        {
+          "lead": "Berkeley Cafe open mic",
+          "text": "runs Wednesday, December 23rd, in downtown Raleigh, sign-ups around seven, music at eight. One of the Triangle's longest-running open mics welcomes all genres, originals and covers, in a room that has anchored local music since 1980."
         }
       ]
     },
