@@ -1,52 +1,56 @@
 {
   "version": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "title": "Daily Bullet News",
-  "dateline": "Friday, December 18, 2026",
-  "updated_at": "2026-12-18T13:55:00-05:00",
+  "dateline": "Saturday, December 19, 2026",
+  "updated_at": "2026-12-19T07:05:00-05:00",
   "sections": [
     {
       "name": "Rock News",
       "bullets": [
         {
-          "lead": "Sex Pistols",
-          "text": "cancelled their final Frank Carter shows in London on December 18 and 20 after guitarist Steve Jones spent time in the hospital. His doctor ordered seven to ten days of rest, bringing the reunion run to an early end."
+          "lead": "Faith No More",
+          "text": "played their first concert since 2016 Friday night, selling out Oakland's 2,800-capacity Fox Theater on just eight days' notice. Mike Patton and the band played 18 songs, including Epic and Midlife Crisis, before touring with System of a Down in 2027."
         },
         {
-          "lead": "Coldplay",
-          "text": "reportedly debuted a new song, Every Day I Fall In Love With You, at a small London benefit on December 15. Chris Martin told the crowd a self-titled album and one final musical are still left to come."
+          "lead": "The Rolling Stones",
+          "text": "marked Keith Richards' 83rd birthday Friday with a new Beautiful Delilah video. The Chuck Berry cover closes their album Foreign Tongues, and the clip mixes Mick and Keith playing 12-string guitars in London with archive footage from six decades together.",
+          "link": {
+            "label": "Clip",
+            "url": "https://rollingstones.lnk.to/beautifuldelilah"
+          }
         },
         {
-          "lead": "Judas Priest",
-          "text": "tickets go on general sale today, December 18, for 18 U.S. shows running April 29 in Boston through May 30 in Las Vegas. It is their first tour with Davey Rimmer replacing longtime bassist Ian Hill."
+          "lead": "Axl Rose",
+          "text": "is pushing back after a viral Sydney hotel video showed him shoving a fan during a photo. His representative says the man grabbed and squeezed Rose's back to provoke him; Guns N' Roses finished their 2026 tour Thursday in Auckland."
         },
         {
-          "lead": "Joan Jett and the Blackhearts",
-          "text": "go on sale today for five House of Blues Las Vegas nights on June 11, 12, 16, 18 and 19, 2027. The residency marks her return after August back surgery cancelled the rest of her 2026 shows."
+          "lead": "Harvey Goldsmith",
+          "text": "the promoter behind Live Aid, has died at 80 after a brief illness. Pete Townshend, Robert Plant and Queen led Friday's tributes to the man who staged huge shows for Led Zeppelin, The Who and the Rolling Stones."
         },
         {
-          "lead": "Primus",
-          "text": "tickets go on general sale today for a 14-date U.S. run opening May 8 at the Boeing Center at Tech Port in San Antonio. Amigo the Devil will open the headline shows before the band heads to Europe."
+          "lead": "Pat Vegas",
+          "text": "Redbone's co-founder and bassist, died Thursday at his Los Angeles home at 85, about a week after a stroke. Redbone's Come and Get Your Love reached number five in 1974 and found new fans through Guardians of the Galaxy."
         },
         {
-          "lead": "Alabama Shakes",
-          "text": "tickets go on sale today for eight Southern shows from April 22 in Fort Worth to May 1 in Nashville. The dates support I Must Be Dreaming, the band's first new album since 2015."
+          "lead": "Paul McCartney",
+          "text": "shared a behind-the-scenes look Friday at his Chelsea Boots video. Directors The Reids used his memories of 1960s Soho and Carnaby Street, shooting on Kodak film; the song is a bonus track on the expanded Boys of Dungeon Lane."
         },
         {
-          "lead": "The Smashing Pumpkins",
-          "text": "released the 30th-anniversary five-LP box of The Aeroplane Flies High today. The 33-track set, built around the Mellon Collie era singles and B-sides, is back on vinyl for the first time since 2013."
+          "lead": "Mick Mars",
+          "text": "owes Motley Crue $244,293 after a Los Angeles judge confirmed in November an arbitration award for the band. Unrepaid tour advances totaled $750,030, offset by $505,737 for his 25 percent stake, in the fight following his retirement from touring."
         },
         {
-          "lead": "Iggy Pop",
-          "text": "confirmed a 2027 European summer tour this week, opening June 3 at Zitadelle Spandau in Berlin. The run hits Hamburg, Cologne, Belgium's Rock Werchter Parklife and Croatia before closing July 2 in Poland, with no U.S. dates yet."
+          "lead": "Genesis",
+          "text": "put both of their 1976 albums back out Friday for their 50th anniversary. A Trick of the Tail, Phil Collins' first as lead singer, is on lava red vinyl, while Wind and Wuthering, Steve Hackett's last, is forest green."
         },
         {
-          "lead": "John Fogerty",
-          "text": "is taking his Legacy Tour to Europe in July 2027, playing Munich on July 6, Nuremberg July 7 and Bonn July 8. He then plays the Bospop Festival in the Netherlands on July 11, celebrating his Creedence songs."
+          "lead": "X Ambassadors",
+          "text": "released their four-track EP Incomplete Friday, their first new music since 2024's Townie. It includes Y.O.T.H., Starving Hearts and the title track, plus a new video for Natty Wine, as the Ithaca band starts with FLG Records."
         },
         {
-          "lead": "Soulfly",
-          "text": "announced a 35-date U.S. spring tour today with Nailbomb and Incite, opening April 11 in Santa Ana, California. Max Cavalera pulls double duty with Soulfly and Nailbomb each night, and the run wraps May 22 in Albuquerque."
+          "lead": "Shudder to Think",
+          "text": "announced their first UK and European tour since the late 1990s, ten April dates from Copenhagen to London's 100 Club. The Washington band's album YES MACHINE, their first in 30 years, arrives February 26 on Dischord."
         }
       ]
     },
@@ -54,44 +58,44 @@
       "name": "Music News",
       "bullets": [
         {
-          "lead": "Mariah Carey",
-          "text": "holds No. 1 on the Billboard Hot 100 dated December 19 with All I Want for Christmas Is You, its 24th total week on top. It drew 34.5 million U.S. streams and set a 29-week Streaming Songs record."
+          "lead": "Rex Orange County",
+          "text": "released two demos Friday, weeks after his sixth album Dream Fatigue arrived in early November. Hate This City samples a favorite Bill Withers song, while Goodbye to Love is a Carpenters cover he has held since 2020."
         },
         {
-          "lead": "Don Toliver",
-          "text": "debuted at No. 1 on the Billboard 200 with Nitrous, moving 207,000 equivalent album units in its first week. It is his second No. 1 album of 2026, and all 16 tracks landed on the Hot 100."
+          "lead": "Eminem",
+          "text": "passed 400 million certified units in the United States, the RIAA announced Wednesday. The total includes 78 million album units and 326 million singles, while Recovery became his fourth Diamond album, a first for hip-hop."
         },
         {
-          "lead": "Alan Jackson",
-          "text": "debuted at No. 7 on Billboard's Top Album Sales chart with The Last Show, recorded June 27 at Nashville's Nissan Stadium. More than 80,000 fans saw his touring finale, and the album holds 15 of his No. 1 country hits."
+          "lead": "Olivia Rodrigo",
+          "text": "released Live at Third Man Records on vinyl Friday, limited to 300 copies each in Nashville, Detroit and London. The ten-song set was recorded direct to acetate during her surprise November 22 Nashville show."
         },
         {
-          "lead": "Madonna",
-          "text": "released a Kaytranada remix of School today, giving the Confessions II track a warm dance-floor makeover. The original album debuted at No. 1 in July, has five Grammy nominations, and her team calls this a taste of more coming."
+          "lead": "Snoop Dogg",
+          "text": "released the nine-track holiday EP Oh Christmas Trees on Friday through Death Row Records. It arrives 30 years after Christmas on Death Row and features Jane Handcock, Charlie Bereal and October London for Christmas."
         },
         {
-          "lead": "Jeezy and Metro Boomin",
-          "text": "released Abominable today, a 10-track mixtape and their first full project together. The Atlanta pair first connected in 2011, when Metro was still in high school and produced a track for Jeezy's The Real Is Back."
+          "lead": "Luke Combs",
+          "text": "picked Miss You Here as his next country radio single, set to arrive February 6 for fans. It is the sixth single from The Way I Am, following his latest country radio number one hit."
         },
         {
-          "lead": "The Chainsmokers",
-          "text": "closed out the year today with the Light Year EP, led by The Middle with Crankdat. The duo keeps its familiar EDM-pop sound, but this time there is heavier dubstep and bass running underneath the big choruses."
+          "lead": "BTS",
+          "text": "opened preorders for their ARIRANG New Jersey concert video, filmed at MetLife Stadium in August. The 4K release has ten songs, separate cameras for all seven members, and reaches the United States January 19."
         },
         {
-          "lead": "Stray Kids",
-          "text": "released SKZ-REPLAY 2026 Pt. 2 today, a 21-track compilation closing out their year for fans. Billboard highlighted Irreplaceable as the key track in its New Music Friday guide, calling the set an early holiday present for STAYs."
+          "lead": "Baby Keem",
+          "text": "released Apple Music Live on Friday, capturing his October 2 show at London's Apple Music Hall. The package pairs 19 live performances with matching videos, including family ties, Orange Soda and trademark usa."
         },
         {
-          "lead": "Vybz Kartel",
-          "text": "released The Sun today, his second album of 2026 after June's God and Time. The dancehall star is one of only a few major artists dropping two full albums this year, joining Don Toliver in that club."
+          "lead": "Forrest Frank",
+          "text": "debuted at number one on Billboard's Top Christian Albums chart dated December 19. The Jesus Generation earned 33,000 equivalent units, opened at number 18 overall, and placed 17 tracks on Hot Christian Songs."
         },
         {
-          "lead": "Taylor Swift",
-          "text": "made the Oscars shortlist for Best Original Song this week with I Knew It, I Knew You, written with Jack Antonoff for Toy Story 5. Fifteen songs made the list, and final nominations come January 21."
+          "lead": "Spotify",
+          "text": "now lets listeners import their own audio and play it across devices, the company announced Thursday. Free and Premium users 18 and older can share files with up to ten people, but imports earn no royalties."
         },
         {
-          "lead": "Ella Langley",
-          "text": "extended her Hot Country Songs record to a 53rd week at No. 1, according to Billboard's chart highlights this week. Her Dandelion album also sits at No. 7 on the Billboard 200, even with Christmas albums crowding the top ten."
+          "lead": "Ultra Music Festival",
+          "text": "added Pretty Lights and Kaskade sunset sets to its 2027 Miami lineup Wednesday for fans. Pretty Lights returns to Bayfront Park for the first time since 2013 during the March 26 to 28 festival weekend."
         }
       ]
     },
@@ -99,48 +103,44 @@
       "name": "On This Day & Birthdays",
       "bullets": [
         {
-          "lead": "Keith Richards",
-          "text": "turns 83 today, born December 18, 1943, in Dartford, England. The Rolling Stones marked it with a new Beautiful Delilah video mixing recent studio footage with decades of Mick-and-Keith archive, a fitting birthday gift for fans.",
-          "link": {
-            "label": "Clip",
-            "url": "https://www.youtube.com/watch?v=7VRUFIcdvgs"
-          }
+          "lead": "1955:",
+          "text": "Carl Perkins recorded Blue Suede Shoes at Sun Studio in Memphis, just two days after writing it. Released in January 1956, his original hit number one country and number two pop, before Elvis Presley made it famous for another audience."
         },
         {
-          "lead": "On this day in 1981",
-          "text": "the Rolling Stones played Hampton Coliseum in Virginia in the first live pay-per-view concert. Mick Jagger led the crowd in Happy Birthday for Keith Richards, who turned 38 that night, making it a landmark rock broadcast."
+          "lead": "1964:",
+          "text": "The Beatles knocked themselves off number one in Britain, as Beatles for Sale replaced A Hard Day's Night on the albums chart. It stayed on top seven straight weeks through Christmas, and later returned for eleven weeks total at number one."
         },
         {
-          "lead": "Billie Eilish",
-          "text": "turns 25 today, born in Los Angeles on December 18, 2001. She already has 10 Grammys and two Oscars, two No. 1 albums, and Wildflower won Song of the Year at the 2026 Grammys."
+          "lead": "1974:",
+          "text": "George Harrison opened two nights at Madison Square Garden in New York, near the end of his North American tour with Ravi Shankar. It was the first nationwide solo tour by a former Beatle, and his last headlining tour for seventeen years."
         },
         {
-          "lead": "Elliot Easton",
-          "text": "of The Cars turns 73 today, born December 18, 1953. His tight, melodic lead guitar powered Just What I Needed, Shake It Up and Drive, and he entered the Rock and Roll Hall of Fame with the band."
+          "lead": "1981:",
+          "text": "ABBA went to number one in Britain with The Visitors, their eighth studio album and last one for nearly forty years. It was among the first albums recorded and mixed digitally, and the first album manufactured on CD, in 1982."
         },
         {
-          "lead": "Steven Spielberg and Brad Pitt",
-          "text": "share a birthday today: Spielberg turns 80, born in 1946, and Pitt turns 63, born in 1963. Sia turns 51 and Christina Aguilera turns 46, making December 18 one of entertainment's most stacked birthdays."
+          "lead": "2024:",
+          "text": "Paul McCartney closed his Got Back tour year at London's O2 Arena with two surprise guests. Ronnie Wood joined him for Get Back, then Ringo Starr got behind the drums for Sgt. Pepper's Lonely Hearts Club Band and Helter Skelter."
         },
         {
-          "lead": "On this day in 1982",
-          "text": "Hall and Oates started a four-week run at No. 1 in America with Maneater. It was the duo's fifth U.S. No. 1 single, and the sax-driven hit became one of the defining pop songs of the eighties."
+          "lead": "Doug Johnson",
+          "text": "turns 69 today, the Canadian keyboard player for Loverboy. His keys helped power eighties arena rock staples like Turn Me Loose, Workin' for the Weekend and Lovin' Every Minute of It, songs still built for a Friday night."
         },
         {
-          "lead": "On this day in 1971",
-          "text": "Sly and the Family Stone went to No. 1 on the U.S. album chart with There's a Riot Goin' On. Darker and funkier than their earlier hits, it gave us Family Affair and changed funk music for good."
+          "lead": "Limahl",
+          "text": "turns 68 today, the English singer who fronted Kajagoogoo on the 1983 hit Too Shy. Born Christopher Hamill, he later scored solo with Never Ending Story, the theme from the fantasy film The NeverEnding Story."
         },
         {
-          "lead": "On this day in 2020",
-          "text": "Paul McCartney released McCartney III, his 18th solo studio album, made largely alone during lockdown. It followed his 1970 solo debut and 1980's McCartney II, completing a do-it-yourself trilogy fifty years in the making."
+          "lead": "Janie Fricke",
+          "text": "turns 79 today, one of country music's biggest female voices of the eighties. Her run included Tell Me a Lie, He's a Heartache and It Ain't Easy Bein' Easy, after years singing backup in Nashville studios."
         },
         {
-          "lead": "On this day in 1865",
-          "text": "Secretary of State William Seward proclaimed the 13th Amendment part of the Constitution, abolishing slavery in the United States. And in 1958, America launched SCORE, the first communications satellite, carrying a Christmas message from President Eisenhower."
+          "lead": "National Emo Day",
+          "text": "is today, December 19, celebrating the music that grew out of Washington's hardcore punk scene in the mid-eighties. Bands like Jimmy Eat World, Dashboard Confessional and My Chemical Romance later took emo to a much bigger audience."
         },
         {
-          "lead": "Today is National Ugly Christmas Sweater Day",
-          "text": "always the third Friday of December, and exactly one week before Christmas this year. The day started in 2011, so break out the flashing lights, reindeer and tinsel, because today the uglier, the better."
+          "lead": "1843:",
+          "text": "Charles Dickens published A Christmas Carol in London, six days before Christmas. The first printing of six thousand copies sold out by Christmas Eve, and Ebenezer Scrooge and his ghosts have defined the season ever since."
         }
       ]
     },
@@ -148,44 +148,44 @@
       "name": "Local News",
       "bullets": [
         {
-          "lead": "Raleigh and Cary",
-          "text": "are a 2027 housing hot spot for the second straight year, say the National Association of Realtors. Raleigh had the strongest job growth of all ten metros picked, and more new homes are giving buyers room to negotiate."
+          "lead": "Downtown Raleigh businesses",
+          "text": "are asking for answers on the S-Line rail project, which could affect as many as 35 businesses along West Street. Property buying starts early in 2027, construction is set for 2028, and Raleigh to Wake Forest trains could run by 2031."
         },
         {
-          "lead": "Durham's Pearsontown Elementary",
-          "text": "has had no working fire alarm since lightning hit it in November 2024, and parents were not told for eight months. Staff patrol on fire watch, and Durham Public Schools say repairs should finish by February."
+          "lead": "Raleigh drivers on Capital Boulevard",
+          "text": "face a closed innermost southbound lane near Wade Avenue, with the Fairview Road entrance also shut and detoured. Crews are repairing a water leak and a nearby sinkhole, and the city gave no estimated completion time."
         },
         {
-          "lead": "Apex leaders",
-          "text": "voted four to one Thursday night to end the town's Flock license plate camera contract as soon as possible. The contract runs through January 31st, and a committee will now look at other vendors and technology."
+          "lead": "Cary's former town manager investigation",
+          "text": "will stretch into 2027, the Wake County district attorney said this week. State agents are still gathering records on Sean Stegall's spending, including town credit card purchases, and the case has been assigned to a senior assistant."
         },
         {
-          "lead": "Wake County schools, including Cary,",
-          "text": "face 812.8 million dollars in building replacement needs after twenty years of thin maintenance. Leaders also expect 50 million dollars or more in cuts next year, but no specific cuts have been named yet."
+          "lead": "Durham's Rail Trail",
+          "text": "is 12 million dollars over budget, with its West Main Street Gateway Plaza put on hold. Council votes Monday, December 21st, on a contract capped near 26 million dollars for the one point seven five mile trail alone."
         },
         {
-          "lead": "Raleigh-Durham International Airport",
-          "text": "is expanding its international arrivals area, more than doubling how many people it can process each hour, from 400 to 1,000. The airport now serves a record 17 nonstop destinations outside the United States."
+          "lead": "Durham City Council",
+          "text": "holds its last regular meeting of 2026 Monday night at seven at City Hall. Members could clear up to 350 apartments on Farrington Road, plus a 31 point seven million dollar city campus renovation on MLK Parkway."
         },
         {
-          "lead": "Durham's drought",
-          "text": "is easing after heavy rain, with reservoirs now 51 percent full, enough for 168 days of water. All of Wake County is in moderate drought, but Durham Stage 2 water restrictions are still in effect."
+          "lead": "Duke University in Durham",
+          "text": "released a hazing report Friday suspending three student groups for one to four years. They are the ski and snowboarding club, Alpha Phi Alpha, and Delta Sigma Theta, and Duke says its next report comes in June 2027."
         },
         {
-          "lead": "Chapel Hill",
-          "text": "has added two and a half miles of new bike lanes with state transportation crews, plus upgraded crosswalks near schools. The lanes are on Homestead Road, North Estes Drive, Bolinwood Drive and Pinehurst Drive."
+          "lead": "AMC Southpoint 17 in Durham",
+          "text": "opened the Triangle's first PRIME auditorium this week in Auditorium 8. It has high contrast 4K laser projection and Dolby seven point one audio, with a temporary entrance portal while AMC waits on a construction permit."
         },
         {
-          "lead": "Bru's Public House in Carrboro",
-          "text": "will permanently close on Wednesday, December 23rd, so the owners can refocus on their original West Raleigh restaurant. Gift cards will still be good in Raleigh, and Carrboro fans have through Wednesday to say goodbye."
+          "lead": "Chapel Hill Transit",
+          "text": "starts winter holiday changes today, with regular service resuming January 2nd. Raleigh Street also stays closed in sections through January 4th for UNC residence hall work, so campus bus routes will detour around the construction."
         },
         {
-          "lead": "Southeast Raleigh",
-          "text": "could get a new 339-unit apartment complex on South New Hope Road from developer Dominium. The plans promise affordable housing, but details are still undisclosed, so neighbors do not yet know what affordable will mean here."
+          "lead": "Raleigh marked 250 years",
+          "text": "of North Carolina's first constitution on Friday, December 18th. It was adopted December 18th, 1776, alongside a Declaration of Rights that helped set the stage for the United States Bill of Rights thirteen years later."
         },
         {
-          "lead": "Raleigh's weekend weather",
-          "text": "stays dry and chilly, near 53 today, 45 Saturday and 53 Sunday, with lows down to 24 Saturday night. Bundle up for the lights, because rain is forecast Wednesday and Christmas Eve next week."
+          "lead": "Raleigh's Saturday weather",
+          "text": "is cold and mostly dry, morning clouds giving way to afternoon sun and a high near 45. Tonight turns clear and drops to 24, then Sunday rebounds to about 53 with sunshine, perfect for last weekend shopping."
         }
       ]
     },
@@ -193,44 +193,44 @@
       "name": "Local Concerts",
       "bullets": [
         {
-          "lead": "August Burns Red",
-          "text": "tickets went on general sale today for The Ritz in Raleigh on Sunday, April 4th, 2027. Currents, Malevolence and Synestia open the Season of Surrender tour, so metal fans get four heavy bands in one night."
+          "lead": "Yarn",
+          "text": "plays Lincoln Theatre in Raleigh tonight, Saturday, December 19th, at seven thirty, with Dune Dogs opening. Folk, bluegrass and rock in a standing downtown club make this the easy Saturday night pick close to home."
         },
         {
-          "lead": "Ben Rector",
-          "text": "plays the Carolina Theatre in Durham tonight, Friday, December 18th, and again Saturday for his Christmas Tour. Two nights in a seated downtown theater make this an easy holiday date night, if tickets remain."
+          "lead": "NGHTMRE Before Xmas",
+          "text": "hits Lincoln Theatre in Raleigh on Wednesday, December 23rd, at eight thirty. The producer brings a heavy electronic dance night two days before Christmas, so expect a packed standing room and a late, loud holiday crowd."
         },
         {
-          "lead": "Straight No Chaser",
-          "text": "plays DPAC in Durham on Wednesday, December 23rd, just two days before Christmas. The a cappella group is the big seated concert to take visiting family to that week, without driving far from home."
+          "lead": "Congress the Band",
+          "text": "plays The Ritz in Raleigh on Friday, January 1st, with doors at six thirty and music at eight. It is an all ages, general admission New Year's Day rock show, a strong way to start 2027."
         },
         {
-          "lead": "Big Something",
-          "text": "plays a four-night New Year's run at Lincoln Theatre in Raleigh, December 30th through January 2nd. Different openers each night include 65 North Pickers and Michael Wilbur, so fans can pick one night or do them all."
+          "lead": "Michael Cleveland",
+          "text": "plays the Martin Marietta Center in Raleigh on Friday, January 8th, at seven thirty, presented by PineCone. The twelve time bluegrass fiddle player of the year fronts his band in a seated room built for listening."
         },
         {
-          "lead": "Des Rocs",
-          "text": "plays Motorco Music Hall in Durham on Monday, January 18th, 2027. A small room in Durham is the draw here, a close-up club show instead of an arena, and January club dates can sell out fast."
+          "lead": "Alan Walker",
+          "text": "brings his Legend of Atlantis Tour to The Ritz in Raleigh on Saturday, January 30th. A Saturday arena sized electronic show in a club room should move fast, especially with January already stacked across the Triangle."
         },
         {
-          "lead": "The String Cheese Incident",
-          "text": "plays DPAC in Durham on Wednesday, January 20th, 2027, on the Say Cheese Tour. A seated theater for a longtime jam band means good sound and no standing all night in a club."
+          "lead": "Chicago",
+          "text": "plays DPAC in Durham on Thursday, February 4th, at seven thirty. The horn driven classic rock band in a seated theater means the hits, the harmonies and the brass all land clean, without a festival crowd."
         },
         {
-          "lead": "The Red Clay Strays",
-          "text": "open their 2027 arena run at Lenovo Center in Raleigh on Friday, January 22nd, with Avery Anna. The Grateful tour shows how big they have gotten, from viral hit Wondering Why to an arena tour."
+          "lead": "The Lemonheads",
+          "text": "play Motorco Music Hall in Durham on Saturday, February 13th. Evan Dando's alternative rock band in a small Durham room on a Saturday night is exactly the kind of show nineties fans should not sleep on."
         },
         {
-          "lead": "Grungefest 2027",
-          "text": "hits The Ritz in Raleigh on Saturday, January 23rd, 2027. It is a Saturday night built for nineties rock fans, right in the middle of a packed January concert stretch in the Triangle."
+          "lead": "Dinosaur Jr.",
+          "text": "plays Cat's Cradle in Carrboro on Thursday, February 18th, at eight, on their spring tour. J. Mascis and that wall of guitar in the Cradle is a must for alternative rock fans, so bring earplugs."
         },
         {
-          "lead": "Daniel Donato's Cosmic Country",
-          "text": "plays Lincoln Theatre in Raleigh for three nights, January 28th to 30th, 2027. That gives fans Thursday, Friday and Saturday options in one small room, instead of squeezing everyone into a single night."
+          "lead": "Three Dog Night",
+          "text": "plays Carolina Theatre in Durham that same Thursday, February 18th, rescheduled to eight o'clock. Twenty one straight Top 40 hits, three number ones, and a first studio album in nearly forty years make the hook."
         },
         {
-          "lead": "Crooked Fingers",
-          "text": "plays Motorco Music Hall in Durham on Saturday, January 30th, 2027. A Saturday club show in Durham closes out January, a good smaller option the same weekend as the bigger Raleigh rooms nearby."
+          "lead": "Nickelback",
+          "text": "brings the Everything Under The Sun Tour to Lenovo Center in Raleigh on Thursday, March 4th. It is the big arena rock date on the winter calendar, and good seats are worth grabbing well before March."
         }
       ]
     },
@@ -238,97 +238,44 @@
       "name": "Under the Radar: Triangle",
       "bullets": [
         {
-          "lead": "He Is Legend",
-          "text": "brings the fourth Holiday Hootenanny to Cat's Cradle in Carrboro tonight, Friday, December 18th, doors at five, show at six. Maylene and the Sons of Disaster, Vanna, Valletta and Bronco make it a heavy North Carolina homecoming."
+          "lead": "Bull City Holiday Extravaganza",
+          "text": "runs today, Saturday, December 19th, at three and seven at Blue Note Grill in Durham. Durham performers and a house band mix familiar Christmas standards with lesser known new songs, afternoon or evening, your choice."
         },
         {
-          "lead": "Dillon Fence",
-          "text": "celebrates its second album, Outside In, at Cat's Cradle in Carrboro Saturday, December 19th, at eight, with What Peggy Wants and Cy and I. The band formed at UNC and Wake Forest in the late eighties."
+          "lead": "John Howie Jr. and the Rosewood Bluff",
+          "text": "play Cat's Cradle in Carrboro tonight at eight, with Idle County and Charles Latham and the Borrowed Band. A four act local bill like this is a snapshot of the Triangle roots scene."
         },
         {
-          "lead": "Chessa Rich and Anne-Claire",
-          "text": "bring their Christmastacular to Motorco in Durham Saturday at seven, seventy-five minutes of underplayed Christmas songs. The local band includes Charles Cleaver, Isa Burke, Sinclair Palmer and Dan Faust, with five dollar tickets for kids under ten."
+          "lead": "Dylan Earl",
+          "text": "plays Kings in Raleigh tonight at eight, with Dowsers opening, seventeen dollars in advance and twenty at the door. Country in a small Martin Street rock club is the under the radar Saturday pick downtown."
         },
         {
-          "lead": "Angela Autumn",
-          "text": "plays The Pinhook in downtown Durham Saturday, December 19th, at seven thirty, with Clover-Lynn opening. It is an Appalachian country-folk bill in a small room that holds about two hundred twenty-five people, so listening comes first."
+          "lead": "Sunday Jazz at Lanza's Cafe",
+          "text": "runs free tomorrow, December 20th, from eleven to one in Carrboro. Live jazz in a coffee shop, with food and drinks on hand, is a gentle way to start a cold Sunday before shopping."
         },
         {
-          "lead": "Rubies Fest",
-          "text": "marks five years at Rubies on Five Points in Durham Sunday, December 20th, doors at two, fifteen dollars in advance. Hammer No More the Fingers, Lonnie Walker, Supermutt and more play, and all ticket money goes to artists."
+          "lead": "Gizmo Brew Works open mic",
+          "text": "runs free Sunday, December 20th, from three to six in Raleigh. Local performers sign up by email in advance, so songwriters get a real listening room and everyone else gets a pint and new songs."
         },
         {
-          "lead": "Kai and Clyde",
-          "text": "headline a three-band local bill at The Pinhook in Durham Sunday night at seven thirty, with Sharm and Grave Painters. All three come from Chapel Hill, Durham and Carrboro, playing fuzzy slacker rock and noisy alternative guitars."
+          "lead": "Triangle Blues Society",
+          "text": "holds its Sunday afternoon blues session December 20th, from four to seven, at Speakeasy in Carrboro. The neighborhood bar on East Main Street keeps most nights free, and blues players and fans drift in easy."
         },
         {
-          "lead": "Truth Club",
-          "text": "of Raleigh is back after three years with two new songs, Seeli and Hard to Change, released November 18th on a new label. Seeli was recorded at Betty's in Chapel Hill, and a spring tour with Wild Pink follows.",
-          "link": {
-            "label": "Audio",
-            "url": "https://truthclub.bandcamp.com/album/seeli-hard-to-change"
-          }
+          "lead": "Fifth Floor",
+          "text": "plays Kings in Raleigh Sunday night, December 20th, at eight, with Pilot Light and blankstate. Fifteen dollars in advance, eighteen on the day, and a standing room full of people there for the bands."
         },
         {
-          "lead": "Superchunk",
-          "text": "surprise-released Wintry Mix in November, five winter songs including a Wham cover, on Durham's Merge Records. Merge followed with Snowed In, a holiday compilation from its roster, making Chapel Hill and Durham the indie Christmas headquarters this year.",
-          "link": {
-            "label": "Audio",
-            "url": "https://mergerecords.com/blogs/news/superchunk-get-the-holiday-party-started-with-wintry-mix-ep"
-          }
+          "lead": "Steel String open mic",
+          "text": "runs Monday, December 21st, from six to eleven at the Carrboro taproom, with no charge to perform or listen. Performers come alone with an instrument, and the audience is mostly other performers, so it feels welcoming."
         },
         {
-          "lead": "Mush Puppy!",
-          "text": "left a farewell album behind in Chapel Hill, pieced together in bedrooms between 2023 and 2026 and released in November. The DIY fixture wound down after a final show November 22nd, with Party of One among the standout tracks."
+          "lead": "Holiday Hangover Seven",
+          "text": "brings Everything Yes, Sweet Dream and Liam Trawick to The Pour House in Raleigh Saturday, December 26th, at nine. North Carolina jazz fusion plus a Raleigh saxophonist is a smart day after Christmas night out."
         },
         {
-          "lead": "Berkeley Cafe open mic",
-          "text": "runs Wednesday, December 23rd, in downtown Raleigh, sign-ups around seven, music at eight. One of the Triangle's longest-running open mics welcomes all genres, originals and covers, in a room that has anchored local music since 1980."
-        }
-      ]
-    },
-    {
-      "name": "Triangle Weekend",
-      "bullets": [
-        {
-          "lead": "Cary Night Market",
-          "text": "is tonight, Friday, December 18th, from 5 to 9 at Downtown Cary Park, and it is free. It is the last market of 2026, with Triangle artisans, music, entertainment and photos with Santa."
-        },
-        {
-          "lead": "The North Carolina Chinese Lantern Festival",
-          "text": "runs Friday through Sunday, 6 to 10 nightly, at Koka Booth Amphitheatre in Cary. The eleventh year has all-new displays and nightly stage shows, with date-specific tickets, and ages two and under are free."
-        },
-        {
-          "lead": "The Handcrafted Holiday Market",
-          "text": "brings more than 200 local makers to the State Fairgrounds in Raleigh Saturday and Sunday. Hours are 10 to 5 Saturday, 10 to 3 Sunday, five dollars in advance or seven at the door."
-        },
-        {
-          "lead": "Disney On Ice: Spotlight Magic",
-          "text": "is at Lenovo Center in Raleigh all weekend, with shows Friday, Saturday and Sunday. Stories include Toy Story, Tangled and Beauty and the Beast, and it is ticketed, and parking costs more on the day."
-        },
-        {
-          "lead": "Carolina Ballet's The Nutcracker",
-          "text": "plays Raleigh Memorial Auditorium Friday through Sunday, with two shows each day. Sunday shows are at 1 and 5, and it is ticketed, and the Raleigh Ringers play the same building Saturday and Sunday."
-        },
-        {
-          "lead": "Cinderella",
-          "text": "closes its 42nd year at Raleigh Little Theatre this weekend, Friday through Sunday. Saturday at 2 is sensory-friendly, and Sunday shows are 11:30 and 3, and it is ticketed, so check seats before you go."
-        },
-        {
-          "lead": "A Christmas Carol",
-          "text": "plays DPAC in Durham Friday through Sunday, with Ira David Wood the Fourth as Scrooge. Shows include Saturday at 2 and 7:30, running two hours, 35 minutes, and children under five are not admitted."
-        },
-        {
-          "lead": "FestiBull of Lights",
-          "text": "turns Durham Bulls Athletic Park in Durham into a walk-through light show Friday through Sunday, 5:30 to 9. Tickets start around twelve dollars in advance, with Santa, s'mores and a holiday train ride available."
-        },
-        {
-          "lead": "Illuminate Art Walk",
-          "text": "is free in downtown Raleigh after sunset all weekend, with 21 light installations. Walk Fayetteville Street, Moore Square, the Warehouse District and Glenwood South at your own pace, no ticket and no set start time."
-        },
-        {
-          "lead": "Skate the Square",
-          "text": "is open at Fenton in Cary Friday through Sunday for outdoor ice skating under the lights. It is 18 dollars plus taxes and fees, skate rental included, surrounded by restaurants and shops for dinner after."
+          "lead": "All Y'all Country All-Stars",
+          "text": "close the year in the Cat's Cradle Back Room in Carrboro on Thursday, December 31st, at eight, with The Rattletraps. A small room New Year's Eve country ball beats fighting a huge downtown crowd."
         }
       ]
     },
@@ -336,52 +283,44 @@
       "name": "Sports",
       "bullets": [
         {
-          "lead": "Carolina Panthers",
-          "text": "can clinch their second straight NFC South title Sunday at one Eastern, if they beat Cincinnati at home in Charlotte and Tampa Bay loses to New Orleans. Carolina is seven and six, while the Bengals arrive nine and four.",
-          "link": {
-            "label": "Clip",
-            "url": "https://www.panthers.com/audio/jayceehornpresserdecember162026-mp3"
-          }
+          "lead": "BYU",
+          "text": "knocked out defending champion Indiana 31 to 21 Friday in the College Football Playoff opener in Provo. Bear Bachmeier threw three touchdown passes, Faletau Satuala returned an interception 100 yards, and BYU gets Georgia in the Peach Bowl January first."
         },
         {
-          "lead": "Carolina Hurricanes",
-          "text": "lost one to nothing at Utah Thursday, as Karel Vejmelka made twenty-nine saves and Logan Cooley scored the only goal on a second period power play. Carolina, still leading the league, plays at Colorado tonight at nine Eastern."
+          "lead": "Today's playoff tripleheader",
+          "text": "starts at noon Eastern with number 11 Iowa at number six Tennessee on ABC and ESPN. Boise State visits Texas at 3:30, then Texas Tech plays at Miami at 7:30 tonight, both on TNT."
         },
         {
-          "lead": "San Francisco 49ers",
-          "text": "beat the Los Angeles Chargers thirty-one to twenty-one Thursday night for their seventh straight win and a thirteen and one record. Brock Purdy threw for three hundred twenty-seven yards and three touchdowns, and Christian McCaffrey totaled one hundred fifty-two yards."
+          "lead": "Alabama",
+          "text": "beat Cincinnati 37 to 27 Friday in the Gasparilla Bowl in Tampa, with four touchdown passes from Russell. UConn also rolled past Florida Atlantic 42 to 17 in the Boca Raton Bowl, as Kalieb Osborne accounted for five touchdowns."
         },
         {
-          "lead": "College Football Playoff",
-          "text": "opens tonight at eight Eastern on ESPN, with defending champion Indiana, seeded ninth, visiting eighth seeded BYU in Provo, Utah. The winner faces top seeded Georgia in the Peach Bowl quarterfinal on New Year's Day."
+          "lead": "The Carolina Hurricanes",
+          "text": "won a thriller in Denver Friday, beating Colorado 4 to 3 in overtime on Shayne Gostisbehere's late goal. Sebastian Aho had a goal and an assist, and Carolina plays next at Vegas Monday night."
         },
         {
-          "lead": "Number six Duke",
-          "text": "beat Grambling State ninety-nine to sixty-four Thursday night in Durham for its seventh straight win. John Blackwell led six Blue Devils in double figures with eighteen points, Caleb Foster added seventeen, and Duke next plays Texas Tech Monday in New York."
+          "lead": "The Charlotte Hornets",
+          "text": "made 23 three-pointers and beat Oklahoma City 121 to 109 Friday for their fourth straight win. Grayson Allen led Charlotte with 28 points, and the Hornets are right back home against Portland tonight at six Eastern."
         },
         {
-          "lead": "UNC",
-          "text": "faces Kentucky Saturday at two thirty Eastern at Madison Square Garden, with both teams eight and three. The Tar Heels have won three straight, including Tuesday's eighty-six to eighty-four win over NC State in Greensboro behind Matt Able's twenty-eight points."
+          "lead": "Vancouver",
+          "text": "won its first MLS Cup Friday night, beating New England 1 to nothing before 54,620 fans at BC Place. Substitute Mathias Laborda scored in the 63rd minute, leaving the Revolution winless in six championship finals."
         },
         {
-          "lead": "Charlotte Hornets",
-          "text": "host Oklahoma City tonight at seven Eastern, with both teams carrying three game winning streaks. Charlotte beat the Clippers one hundred nine to eighty-six Wednesday behind Brandon Miller's twenty-three points, but Coby White is out tonight with a calf issue."
+          "lead": "Saturday NFL football",
+          "text": "gives us Seattle at Philadelphia at five Eastern on Fox, then the big one at 8:20 on CBS. The 11 and 2 Bears visit the 11 and 2 Bills, and either can clinch a playoff spot with a win or tie."
         },
         {
-          "lead": "Philadelphia 76ers",
-          "text": "beat Dallas one hundred eleven to one hundred eight Thursday, spoiling Cooper Flagg's first career triple double. Flagg had nineteen points, thirteen rebounds and thirteen assists, while Tyrese Maxey scored thirty-one and Joel Embiid added thirty for Philadelphia."
+          "lead": "The Carolina Panthers",
+          "text": "host Cincinnati Sunday at one Eastern on Fox in Charlotte. The 7 and 6 Panthers face the 9 and 4 Bengals in a meeting of division leaders, one of Sunday's bigger tests in Charlotte."
         },
         {
-          "lead": "MLS Cup",
-          "text": "crowns a first time champion tonight at nine Eastern, when Vancouver hosts New England at BC Place. More than fifty thousand fans are expected, and the final airs in the United States on Fox and streams on Apple TV."
+          "lead": "Triangle basketball today",
+          "text": "has 8 and 3 North Carolina facing 8 and 3 Kentucky at Madison Square Garden at 2:30 Eastern. NC State plays Ole Miss at seven in Jackson, and Duke's women meet unbeaten Texas in Las Vegas at six."
         },
         {
-          "lead": "Edmonton Oilers",
-          "text": "routed Dallas five to one Thursday night in Edmonton for their eighth win in nine games. Leon Draisaitl scored twice to reach thirty-one goals this season, and Connor McDavid also scored twice, extending his point streak to thirteen games.",
-          "link": {
-            "label": "Clip",
-            "url": "https://www.nhl.com/video/topic/highlights/dal-at-edm-recap-6409873985112"
-          }
+          "lead": "Luka Doncic",
+          "text": "scored 42 points with 11 assists as the Lakers beat Minnesota 131 to 116 Friday, with Austin Reaves adding 35. Jalen Suggs topped the night with a career-high 45 in Orlando's 101 to 97 win over Brooklyn."
         }
       ]
     },
@@ -389,44 +328,44 @@
       "name": "Pop Culture",
       "bullets": [
         {
-          "lead": "Sharonda Cox",
-          "text": "won Survivor 51 and one million dollars Wednesday in a unanimous nine-to-nothing jury vote. The 34-year-old doctor never received one vote against her, becoming the show's first woman, and only third player, to play a perfect game."
+          "lead": "Saturday Night Live",
+          "text": "closes 2026 with its Christmas show tonight at 11:30 Eastern on NBC. Timothee Chalamet hosts for the fourth time, one day after Dune opened, and Charli XCX returns as musical guest for her fourth time."
         },
         {
-          "lead": "Eddie Murphy",
-          "text": "is returning to television in Peacock's drama The Chairman, ordered to series Thursday with Guy Ritchie directing. It is Murphy's first live-action scripted series role, but Peacock has not released the plot, supporting cast, or premiere date yet."
+          "lead": "Hannah Brown",
+          "text": "won season eight of The Circle Friday night and took home the 100 thousand dollar prize. The former Bachelorette played as herself, beating four finalists including Dominic DeAngelis, who spent the game pretending to be Lisa Vanderpump."
         },
         {
-          "lead": "Jimmy Kimmel",
-          "text": "stays on ABC through May 2028 under a new one-year deal announced this week. The catch is real budget cuts, a pay cut for Kimmel, and reruns instead of new guest-host episodes during his summer break next year."
+          "lead": "Sylvester Stallone",
+          "text": "was honored Thursday with the Golden Globes' Cecil B. DeMille career award at 80 years old. Melissa McCarthy received the Carol Burnett Award, and the taped Golden Eve celebration airs January fifth on CBS."
         },
         {
-          "lead": "GTA VI",
-          "text": "delivered the biggest video game launch in United States history in dollar sales, Circana said Thursday. After only ten November selling days, it was already number one for the month and year, and life-to-date on PlayStation 5 and Xbox Series."
+          "lead": "David Letterman",
+          "text": "says turning 80 in April scares the hell out of him, and he keeps forgetting it is coming. Instead of a birthday party, the 79-year-old and his wife are thinking about a trip to Patagonia."
         },
         {
-          "lead": "Jennette McCurdy",
-          "text": "privately married longtime partner Ari Katcher in Los Angeles County, People confirmed Thursday. The iCarly star and author have been together about ten years, kept the romance quiet, and are now adapting her memoir for Apple TV together."
+          "lead": "Matt Damon",
+          "text": "jokes Netflix data proves he is a better actor than Ben Affleck. After their movie The Rip, the data team told them Matt's character scored about four points higher, and Damon called it probably just a rounding error."
         },
         {
-          "lead": "James Taylor",
-          "text": "said Thursday a likely electrical fire destroyed his family's western Massachusetts home on December seventh. Nobody was home or hurt, his dogs are safe, and Taylor called the house he bought in 2001 a total loss."
+          "lead": "Martin Sheen",
+          "text": "told son Charlie he has become his true self after years of addiction struggles. Charlie, now 61, has been sober since 2017, and the father and son talked it through on Charlie's Mostly Sheenius podcast."
         },
         {
-          "lead": "Joy Behar",
-          "text": "is stepping back from full-time work on The View while her dislocated shoulder heals. The 84-year-old told viewers Thursday recovery could take a year, so she will appear once in a while, not every weekday."
+          "lead": "Will Smith",
+          "text": "says worrying that somebody will make movies with his likeness and not need him is insanity. He argues fans follow the journey of his soul, adding people want what he thinks, not what AI thinks he thinks."
         },
         {
-          "lead": "Olivia Rodrigo",
-          "text": "released a limited live vinyl album today from her surprise November show at Jack White's Third Man Records in Nashville. Each store got only 300 copies, and the ten songs include a White Stripes cover."
+          "lead": "Khloe Kardashian's Good American",
+          "text": "was ordered to pay nine million dollars to former employee Brooke Sassa this week. A jury sided with Sassa, who said she was fired after asking for accommodations during cancer treatment; the company plans to appeal."
         },
         {
-          "lead": "Michael Durrell",
-          "text": "died Wednesday in Los Angeles at 87 after pneumonia, his family confirmed. He played Donna Martin's father, Doctor John Martin, on Beverly Hills, 90210, and District Attorney Lloyd Burgess opposite Andy Griffith on Matlock."
+          "lead": "Chi McBride's",
+          "text": "cause of death was revealed Friday as cardiovascular disease, listed as natural, with chronic kidney disease also noted. The Hawaii Five-0 and Boston Public actor died at home in California November 30th at age 66."
         },
         {
-          "lead": "Alix Earle",
-          "text": "answered viral frosting gate rumors Thursday with TikTok video from her 26th birthday in Turks and Caicos. The clip shows birthday cake falling from her mouth onto the table, leaving frosting on the corner of her phone."
+          "lead": "Camille Rowe",
+          "text": "married Greek shipping heir and art dealer Theo Niarchos in Paris Thursday after eight years together. The French model and Niarchos, who share a son, exchanged vows at a Greek Orthodox cathedral and celebrated with a six-tier cake."
         }
       ]
     },
@@ -435,243 +374,227 @@
       "bullets": [
         {
           "lead": "Avengers: Doomsday",
-          "text": "took more than 72 million dollars in Thursday previews across the United States and Canada, a new preview record. Robert Downey Junior returns as Doctor Doom, and forecasts range from about 310 million to more than 400 million dollars.",
-          "link": {
-            "label": "Trailer",
-            "url": "https://www.marvel.com/articles/movies/avengers-doomsday-final-trailer"
-          }
+          "text": "is chasing the all-time opening record after a record 75 million dollars in Thursday previews and an estimated 100 million Friday. Friday estimates put Marvel at 360 to 380 million dollars domestically, with studio estimates due Sunday."
         },
         {
           "lead": "Dune: Part Three",
-          "text": "passed 19 million dollars in early shows before opening wide today, beating Part Two's 12 million preview total. Timothee Chalamet and Zendaya return, with Robert Pattinson joining Denis Villeneuve's concluding chapter on premium screens.",
-          "link": {
-            "label": "Trailer",
-            "url": "https://www.dunemovie.com/trailer/"
-          }
+          "text": "is holding its own beside Marvel, taking about 20 million dollars in previews and tracking toward roughly 85 million this weekend. That would top Part Two's 82.5 million dollar opening and set a franchise best."
         },
         {
-          "lead": "Critics split on Dunesday",
-          "text": "heading into Friday, giving Dune: Part Three 78 percent on Rotten Tomatoes and Avengers: Doomsday just 42 percent. Audiences were much closer, favoring Dune about 91 percent to 84 percent in early scores."
+          "lead": "China",
+          "text": "canceled Dune: Part Three's Beijing premiere and weekend advance screenings Saturday, with no official reason given. Reports link it to the costume designer's Dalai Lama comments, and the December 31st China release is now in doubt."
         },
         {
-          "lead": "Clarissa",
-          "text": "opens today in New York and Los Angeles before going nationwide January 22. Sophie Okonedo, David Oyelowo, and Ayo Edebiri star in Neon’s modern Nigeria retelling of Virginia Woolf's Mrs. Dalloway, directed by Arie and Chuko Esiri."
+          "lead": "Letitia Wright",
+          "text": "told a fan to talk to the studio after that viewer said Black Panther had not a single fight scene in Doomsday. Wright said hella fight scenes were cut, fueling talk about how much Marvel trimmed."
         },
         {
-          "lead": "It's a Wonderful Life",
-          "text": "returns to theaters today for 80th anniversary special screenings listed December 18 to 25. James Stewart and Donna Reed lead Frank Capra's holiday classic, giving families a two-hour-ten-minute big-screen alternative to this weekend's giant franchise movies."
+          "lead": "Halo",
+          "text": "is finally getting its first feature film, with Xbox and Skydance announcing the project Friday. Warcraft is also becoming a television series, but no writers, directors, cast members, or release dates have been announced for either one yet."
         },
         {
-          "lead": "The Angry Birds Movie 3",
-          "text": "opens Wednesday, December 23, with Jason Sudeikis back as Red and Rachel Bloom as Silver. Now parents of three, they must protect their island from extinction, with Josh Gad, Danny McBride, and Emma Myers voicing roles."
+          "lead": "Kendrick Lamar",
+          "text": "and Dave Free have left the long-delayed Paramount comedy they were producing with South Park creators Trey Parker and Matt Stone. Lamar and Free cited different creative processes, and the movie is still moving forward without a release date."
         },
         {
-          "lead": "Jumanji: Open World",
-          "text": "opens Christmas Day, reversing the formula as the game escapes its console into the real world. Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan return, with Nick Jonas, Awkwafina, and Danny DeVito also back."
-        },
-        {
-          "lead": "Werwulf",
-          "text": "gives horror fans a Christmas Day option from Nosferatu director Robert Eggers. Aaron Taylor-Johnson, Lily-Rose Depp, and Willem Dafoe star in the R-rated medieval England werewolf story, co-written by Eggers with his Northman collaborator Sjon."
+          "lead": "Jack Black",
+          "text": "says he may drop the mic and retire after A Minecraft Movie Squared in July 2027, picturing Mai Tais in Barbados. He then joked another Jumanji, if the money were right, could pull him right back."
         },
         {
           "lead": "The Odyssey",
-          "text": "leads the 2027 London Critics' Circle Film Awards with seven nominations, including film, director Christopher Nolan, and actor Matt Damon. Olivia Wilde's The Invite follows with six, and winners will be announced in London February seventh."
+          "text": "and Michael are among the Costume Designers Guild period-film nominees announced Friday, ahead of the Oscars. Stop-motion Wildwood earned a rare animated costume nomination, days after becoming the first animated cinematography Oscar shortlist film."
         },
         {
-          "lead": "Robert Pattinson",
-          "text": "and Batman director Matt Reeves will produce a New Line remake of the 1987 sci-fi horror film The Hidden. A body-switching alien causes chaos in Los Angeles, but no director, cast, or release date is attached yet."
+          "lead": "Genevieve Bujold",
+          "text": "died Friday in Los Angeles at 84, her family announced, with no cause disclosed. The Montreal-born actress earned an Oscar nomination playing Anne Boleyn in Anne of the Thousand Days and starred in Coma and Dead Ringers."
+        },
+        {
+          "lead": "Christmas Day movies",
+          "text": "bring David Corenswet as last NFL draft pick John Tuggle in Mr. Irrelevant, plus Andrew Garfield as Sam Altman in Artificial. Jesse Eisenberg's The Debut, with Julianne Moore and Paul Giamatti, also expands nationwide that day.",
+          "link": {
+            "label": "Trailer",
+            "url": "https://a24films.com/films/the-debut"
+          }
         }
       ]
     },
     {
-      "name": "Streaming News",
       "bullets": [
         {
-          "lead": "Frisco King",
-          "text": "premieres on Paramount+ today with two episodes, then continues weekly. Samuel L. Jackson plays New Orleans gangster Russell Lee Washington Junior building an operation in Frisco, Texas, and Sylvester Stallone makes a special appearance."
+          "lead": "Netflix cancels Leanne:",
+          "text": "Netflix will not make a third season of Leanne Morgan and Chuck Lorre's sitcom, reports said December 18th, under four months after season two. Warner Bros. Television hopes to move it to CBS, but licensing could block a quick deal."
         },
         {
-          "lead": "Ray Gunn",
-          "text": "is on Netflix today, Brad Bird's animated retro-future detective story set where humans and aliens live together. Sam Rockwell voices private eye Ray Gunn, Tom Waits plays his partner, and Scarlett Johansson is pop star Venus Nova."
+          "lead": "Elizabeth Olsen binge today:",
+          "text": "Both seasons of Sorry for Your Loss arrive on Netflix today, December 19th, all 20 half-hour episodes. Olsen plays Leigh Shaw, a young widow rebuilding her life after her husband's sudden death, in the acclaimed 2018 drama."
         },
         {
-          "lead": "KISS: End of the Road",
-          "text": "hits Netflix today in select markets as a two-part documentary, not a straight concert film. It goes backstage through the farewell tour's closing stretch to the final Madison Square Garden shows in December 2023, ending fifty years touring.",
-          "link": {
-            "label": "Trailer",
-            "url": "https://www.youtube.com/embed/JC53jXdiaAo"
-          }
+          "lead": "Disney+ family drop:",
+          "text": "Chibiverse season five premieres on Disney+ today, December 19th, alongside new season eight episodes of Chibi Tiny Tales. It's an easy Saturday pick for kids, with short, silly animated adventures for families looking for something light."
         },
         {
-          "lead": "TED: The Animated Series",
-          "text": "dropped its first episodes on Peacock December 17, picking up twelve years after Ted 2. Seth MacFarlane's foul-mouthed bear and Mark Wahlberg's John are both married now and living next door, with Amanda Seyfried co-starring.",
-          "link": {
-            "label": "Trailer",
-            "url": "https://www.youtube.com/embed/5cK2fXepkoU?rel=0"
-          }
+          "lead": "Tulsa King finale:",
+          "text": "Season four of Tulsa King ended on Paramount+ December 18th with episode ten, Exit Interview, and all four seasons are now streaming. Sylvester Stallone's Dwight faces a betrayal and a collapsing empire, and season five is already ordered."
         },
         {
-          "lead": "April X",
-          "text": "is streaming on HBO Max today, then airs on HBO Saturday at eight p.m. Eastern. Connor Storrie plays Bax, searching a near-future city's criminal underbelly after his twin sister April, played by Lilly Krug, goes missing.",
-          "link": {
-            "label": "Trailer",
-            "url": "https://www.youtube.com/watch?v=1Dbuam1jvw4"
-          }
+          "lead": "Chad Powers ending:",
+          "text": "Hulu renewed Glen Powell's football comedy Chad Powers December 17th for a third and final season, with no premiere date yet. Powell and co-creator Michael Waldron say three chapters were always the plan; seasons one and two are streaming now."
         },
         {
-          "lead": "Coyote vs. Acme",
-          "text": "is now streaming on Paramount+ after years shelved and a belated theater release. Wile E. Coyote hires Will Forte's lawyer to sue Acme over faulty products, with John Cena and Lana Condor in the courtroom comedy."
+          "lead": "Kate Hudson, Texas sheriff:",
+          "text": "Prime Video cast Kate Hudson December 18th to star in Calamities, an eight-episode Texas crime thriller from David Weil, executive produced by Glen Powell. She plays Sheriff Annie Oakes after a drug deal explodes; no premiere date yet."
         },
         {
-          "lead": "I Love Boosters",
-          "text": "debuts on Hulu today from writer-director Boots Riley. Keke Palmer leads the Velvet Gang, professional shoplifters stealing designer clothes to resell cheap, until they target fashion owner Christie Smith, played by Demi Moore."
+          "lead": "Nocturne gets season two:",
+          "text": "Apple TV renewed Nocturne December 17th ahead of its season one finale Wednesday, December 23rd. Liev Schreiber, Zazie Beetz and Stephen Graham star in the ten-episode crime thriller based on Lars Kepler's novel The Sandman."
         },
         {
-          "lead": "iHeartRadio Jingle Ball 2026",
-          "text": "streams on Hulu and Disney+ starting today after airing Thursday on ABC. The two-hour holiday special draws from the nine-city tour, with Raye, Jonas Brothers, Charlie Puth, Teddy Swims, Hilary Duff, and more."
+          "lead": "Brad Pitt returns Wednesday:",
+          "text": "The Further Mis-Adventures of Cliff Booth streams on Netflix December 23rd, directed by David Fincher from Quentin Tarantino's script. Pitt returns in 1977 Los Angeles, eight years after Once Upon a Time in Hollywood, following a November IMAX run."
         },
         {
-          "lead": "Beast Games",
-          "text": "season three opened on Prime Video December 16 with three episodes. This time MrBeast has contestants from 196 nations chasing five million dollars, with two episodes weekly until the single-episode finale on January 13."
+          "lead": "Emily's final season:",
+          "text": "All ten episodes of Emily in Paris season six, the final season, premiere on Netflix Christmas Eve, December 24th. Lily Collins returns as Emily, with the story expanding beyond Paris to Greece and Monaco for her farewell."
         },
         {
-          "lead": "Stick",
-          "text": "was renewed by Apple TV for season three on December 16, before season two even ends. Owen Wilson's golf comedy has episodes December 23 and a finale December 30, but Apple has not announced a season three date."
+          "lead": "Harry Potter Christmas Day:",
+          "text": "HBO and HBO Max launch Harry Potter and the Philosopher's Stone December 25th with two episodes at 3 a.m. Eastern. The eight-episode first season then goes weekly Sundays from January 3rd, ending February 7th."
         }
-      ]
+      ],
+      "name": "Streaming News"
     },
     {
-      "name": "Odd News",
       "bullets": [
         {
-          "lead": "7,009 Pez dispensers",
-          "text": "now belong to Brian Trauman of Caldwell, New Jersey, extending his own Guinness record for the largest candy dispenser collection. He first claimed the title in 2023 with 5,548, and he says he is still collecting after decades."
+          "lead": "Sea lion takes the couch",
+          "text": "Officers closed California's Byron Highway before dawn Thursday after a sea lion entered traffic more than three miles from water. Guided into a front yard, Sandhill lounged belly-down on a red couch before rescuers took him to Sausalito."
         },
         {
-          "lead": "12,209 rubber ducks",
-          "text": "broke Seattle professor Charlotte Lee's own Guinness record, more than eight times her first record total in 2003. Thousands fill cabinets at her home, and several thousand more sit in numbered boxes in her attic and garage."
+          "lead": "Dear Rome, fix your road",
+          "text": "Fed up with potholes on Extremadura's calzada romana, Spain's Gerardo Tamayo wrote Italy's Prime Minister Giorgia Meloni. Since Spanish authorities deny responsibility, he argued ownership falls to the Roman builders' descendants, requesting asphalt and a legion of painters."
         },
         {
-          "lead": "A Czech village Christmas tree",
-          "text": "ended up on the town hall roof Thursday after a driver picked first gear instead of reverse, hit a fire hydrant, and flattened the spruce. Nobody was hurt, the driver was sober, and another village tree remains standing."
+          "lead": "America's tiniest new mammal",
+          "text": "Colorado scientists have identified the miipuvuchi shrew, about three inches long and lighter than a nickel, in the San Juan Mountains. Named for the Ute word for tiny, it is the first new U.S. land mammal in 88 years."
         },
         {
-          "lead": "Germany's speeding Santa",
-          "text": "turned herself in to Paderborn police in full costume, with an elf along for support, after a camera caught her doing about thirty miles an hour in a nineteen zone. Her excuse was present stress, and she promised to pay."
+          "lead": "Santa had a secret",
+          "text": "Manchester City striker Erling Haaland went undercover as Santa at Manchester's Trafford Centre in a video posted December 16. A young Manchester United fan wished Haaland would join United, then Haaland pulled down his fake beard and revealed himself."
         },
         {
-          "lead": "25,000 liters of red wine",
-          "text": "burst from a shipping container being lifted about ten meters at the Port of Valencia in Spain. The jet drenched a traffic light, workers spread sand and gravel to soak it up, and nobody was reported hurt."
+          "lead": "Carol service goes viral",
+          "text": "A photo promoting Nine Lessons and Carols at St Andrew's Church in Narberth, Wales, made Reverend Robert Moore an online sensation. More than 200 people reportedly turned up Thursday, while Moore said Christmas events mattered more than pin-up status."
         },
         {
-          "lead": "PETA asked NORAD",
-          "text": "to show Santa in an electric sleigh instead of with reindeer on its Christmas Eve tracker, saying live reindeer events stress the animals. NORAD said it does not control Santa's story, and referred reindeer questions to the North Pole."
+          "lead": "Goat rides with police",
+          "text": "North Wales Police's Wrexham Rural team shared photos this month of a young, particularly vocal goat sitting inside a police vehicle. Officers joked the four-legged passenger was a baaaad influence who simply would not stop bleating on during the encounter."
         },
         {
-          "lead": "A Taiwanese hospital",
-          "text": "strung fairy lights around a pyramid of more than three thousand gallstones removed from patients between 1991 and 1998. The display in Pingtung went viral, and its surgeon used the fame to urge people to eat breakfast."
+          "lead": "Pisa pose, pub edition",
+          "text": "The Butchers Arms in Bishops Itchington, Warwickshire, embraced its wonky Christmas tree and named it the Leaning Tree of Bishops. Landlords Tiffany and Jason invite visitors to pose holding it up, Pisa style, and tag the pub on Facebook."
         },
         {
-          "lead": "98-year-old Bill Kober",
-          "text": "completed twenty-five push-ups in a row in Suffolk, England, becoming the first holder of a new Guinness record for the oldest man to do it. He normally does twenty each morning and evening, and said he found it easy."
+          "lead": "Doorbell carol pays back",
+          "text": "A Canton, Georgia, family left snacks and invited delivery drivers to sing or dance for their Ring camera. An Amazon driver sang Have Yourself a Merry Little Christmas, the video spread, and strangers donated to a GoFundMe thanking him."
         },
         {
-          "lead": "Dobby's grave",
-          "text": "was avoided when a four hundred thirty million pound undersea power cable between Britain and Ireland was rerouted at the Pembrokeshire beach where his death was filmed. The new route passed close to real Bronze Age remains instead."
+          "lead": "Manhattan fox corralled",
+          "text": "A red fox repeatedly seen roaming Manhattan's Upper West Side was safely captured by New York police this week. Animal Care Centers of NYC found no signs of injury or illness, then transferred it to state environmental conservation officials."
         },
         {
-          "lead": "200,000 human brain cells",
-          "text": "grown on a chip in Melbourne, Australia, were taught by Cortical Labs researchers to play the game Doom. Electrical signals tell the cells where enemies are, and their responses move or shoot, though they still play like beginners."
+          "lead": "Tyson beats talking pigeon",
+          "text": "A London High Court judge dismissed a gambling promoter's claim against Mike Tyson over a cancelled sponsorship. The proposed Talking Pigeons livestream would have had a presenter in a giant pigeon costume interview Tyson, but the promoter breached geographical marketing restrictions."
         }
-      ]
+      ],
+      "name": "Odd News"
     },
     {
-      "name": "Survey Says",
       "bullets": [
         {
-          "lead": "December 26 off",
-          "text": "is what 76 percent of Americans want, a new Ferrero holiday survey finds, with 80 percent backing the whole week between Christmas and New Year's. Forty-nine percent also admit sneaking chocolate after everyone else is asleep."
+          "lead": "Leaning on credit:",
+          "text": "A new NerdWallet survey finds 36% of Americans expect to rely on credit for at least some December expenses, down from 41% in November, while 37% lack the cash to cover an unexpected $1,000 expense."
         },
         {
-          "lead": "Cash is fine, price tags are not",
-          "text": "in a new YouGov survey, where 91 percent of Americans call cash an acceptable gift. Fifty-three percent say regifting is okay, but only 26 percent call leaving the price tag on acceptable."
+          "lead": "Holiday roads packed:",
+          "text": "AAA projects 121.46 million Americans will travel at least 50 miles from December 23rd to January 3rd, including 108.4 million by car. INRIX expects December 23rd to be among the busiest, worst from 11 a.m. to 8 p.m."
         },
         {
-          "lead": "$1,076",
-          "text": "is what Americans expect to spend on the holidays on average, a new ABC News and Ipsos poll finds. Gifts take $591 of that, and 66 percent say prices are higher than last year."
+          "lead": "Skip the gifts?",
+          "text": "A new Talker Research survey for Accredited Debt Relief finds 46% of Americans who celebrate a winter holiday would skip gift-giving altogether if nobody were disappointed, and 62% call holiday spending expectations excessive or unrealistic."
         },
         {
-          "lead": "Seventy-nine percent",
-          "text": "of Americans admit at least one naughty money habit this year, a new Chime survey finds, even though seven in ten think they belong on Santa's nice list. Spending savings and sale shopping topped the list."
+          "lead": "Silent subscriptions:",
+          "text": "A new Talker Research survey for T-Mobile finds the average American respondent has eight subscriptions, costing nearly $2,400 a year, including three unused 'silent subscriptions' adding up to about $350 in wasted spending annually."
         },
         {
-          "lead": "Only 17 percent",
-          "text": "of single adults ages 18 to 40 are actively looking for a committed relationship, the 2026 American Family Survey finds. Half are open to dating but not looking, and 33 percent are not interested."
+          "lead": "Christmas music timing:",
+          "text": "A P1 Media Group survey finds 56% of radio listeners surveyed prefer all-Christmas programming to start on Thanksgiving or later, and Bobby Helms' 'Jingle Bell Rock' ranked number one for the ninth time in ten years."
         },
         {
-          "lead": "Cash beats the office party",
-          "text": "for 57 percent of workers, a new Monster survey finds, while just 5 percent would pick the company holiday party. Forty-four percent admit they have made up an excuse to skip one."
+          "lead": "Never too old for Santa:",
+          "text": "A new YouGov poll finds 77% of Americans believed in Santa Claus as a child, and 27% say children are never too old to believe, while 10 was the most commonly chosen cutoff age."
         },
         {
-          "lead": "$1,110 for one ticket",
-          "text": "is what Americans could justify for a must-see event nearby, a new TD Bank survey finds. Thirty-nine percent admit they have downplayed or lied to others about how much they really spent."
+          "lead": "Broken sleep:",
+          "text": "A new TENA survey by Censuswide finds 92% of U.S. adults had their sleep disrupted in the past six months, averaging just six hours and 14 minutes a night, with only 25% reaching seven hours."
         },
         {
-          "lead": "A 19.2 percent tip",
-          "text": "is now the average at full-service restaurants, new Toast data finds, with 15.7 percent at quick-service spots. In its survey, 77 percent said they tip more where they are known, familiar regulars."
+          "lead": "Dating by group chat:",
+          "text": "A new Tinder survey by Censuswide finds 76% of actively dating singles ages 18 to 40 shared a match screenshot or voice note with friends before meeting, and 63% find lower-cost, casual dates more appealing."
         },
         {
-          "lead": "Staying up too late",
-          "text": "is the top habit Americans want to ditch in 2027, at 32 percent, a new Talker Research survey for Giesen finds. Thirty-seven percent who set goals for 2026 gave up within a month."
+          "lead": "Don't tell HR:",
+          "text": "A new SurveyMonkey study finds 54% of U.S. workers surveyed hold back or soften answers in workplace surveys for fear of being identified, and only 29% completely believe anonymous surveys really are anonymous."
         },
         {
-          "lead": "Keeping up with traffic",
-          "text": "is safer than obeying the speed limit, say 54 percent of California drivers in a recent AAA Foundation survey. One in three agreed that no one actually drives the speed limit."
+          "lead": "AI moving too fast:",
+          "text": "A new Pew Research Center survey finds 72% of U.S. adults say artificial intelligence is advancing too quickly, up from 63% in February, while only 15% call the pace about right and 2% say too slowly."
         }
-      ]
+      ],
+      "name": "Survey Says"
     },
     {
       "name": "Tech News",
       "bullets": [
         {
-          "lead": "TikTok",
-          "text": "was fined a record two billion dollars by the European Union Thursday over its addictive design, especially endless scrolling, autoplay and personalized feeds. Europe ordered screen time breaks and no minors at night, and TikTok says it will appeal."
+          "lead": "ChatGPT",
+          "text": "can now listen, talk and see at the same time for paid users, using your phone camera or shared screen during a voice chat. The camera stays off until you turn it on, and fifteen new voices arrived Friday."
         },
         {
-          "lead": "Google",
-          "text": "agreed to pay a record one billion dollars to settle Federal Trade Commission charges that it turned Gemini AI on by default for children under thirteen without proper parental consent. Parents and schools must also get search without the chatbot."
+          "lead": "Google Chrome",
+          "text": "users should restart the browser and take Thursday's security update, which fixes sixteen flaws. One critical bug could let a booby-trapped webpage run code outside Chrome's protections, though Google has not reported attacks using it yet."
         },
         {
-          "lead": "Spotify",
-          "text": "now lets users upload their own audio and stream it across phones, laptops and TVs, instead of leaving files trapped on one device. Free users get ten hours, Premium gets one hundred, and uploads can be shared privately with ten people."
+          "lead": "Fender",
+          "text": "rewrote hidden website instructions for artificial intelligence shopping helpers after guitarist Rhett Shull accused it of steering buyers away from dealers. Fender denies trying to control recommendations, and Engadget found no evidence any assistant actually followed them."
         },
         {
-          "lead": "OpenAI",
-          "text": "says more than one point two billion people use its products each week across one hundred eighty countries and territories, according to its first public benefit report Thursday. More than nine in ten use them free, the company says."
+          "lead": "Apple",
+          "text": "now owes just two dollars instead of one hundred ten point seven million in a wireless patent case. A Delaware judge kept the infringement finding Thursday, but said the Spanish patent owner never proved what that one patent was worth."
         },
         {
-          "lead": "Tesla's Cybercab",
-          "text": "hit a roadside barrier while driving empty in Round Rock, Texas, north of Austin, after police say it swerved to avoid a possible collision. Nobody was hurt, federal safety regulators want more information, and no formal investigation is open."
+          "lead": "iPhone owners",
+          "text": "have until Monday, December twenty-first, to claim in Apple's two hundred fifty million dollar delayed Siri settlement. Eligible United States buyers of an iPhone fifteen Pro or sixteen model could get roughly twenty-five to ninety-five dollars per device."
         },
         {
-          "lead": "Google Finance",
-          "text": "launched worldwide on iPhone Thursday, about six months after Android, with live market data, watchlists, interactive charts and portfolios synced with the web. It also gives AI answers to money questions, with links to sources for checking."
+          "lead": "Google's Gemini Helium",
+          "text": "launched Friday, replacing month-old Hydrogen in the Gemini app for paid subscribers, with free users reaching it through automatic selection. Google promises faster, fresher answers and better multi-step tasks while using over forty percent fewer output words."
         },
         {
-          "lead": "Meta Quest",
-          "text": "3 and 3S headsets are getting more than twenty Peacock movies in 3D on a large virtual screen, including Jurassic Park, Shrek, Kung Fu Panda and the How to Train Your Dragon trilogy. More titles are planned for 2027."
+          "lead": "Anthropic",
+          "text": "is offering up to one hundred million dollars for scientists to test hundreds of possible biology discoveries suggested by Claude. Ideas range from shark smell receptors to viruses and tumors, but none counts as proven until lab experiments confirm it."
         },
         {
-          "lead": "Claude",
-          "text": "now lets paid users ask by voice for slides, documents or spreadsheet updates while they keep talking, instead of only chatting back and forth. Dictation covers sixty languages, voice mode fifty, and Anthropic says no audio is stored."
+          "lead": "LG",
+          "text": "will show a forty-five inch gaming monitor in January with an optional artificial intelligence helper that can look at your screen. Pause a boss fight and ask where to go, though it needs Windows software and your own AI account."
         },
         {
-          "lead": "Adobe",
-          "text": "added a setting to turn off generative AI tools in Photoshop and Lightroom, graying out things like Generative Fill and Generative Remove after the latest updates. Illustrator and InDesign follow in January, with Premiere and After Effects next spring."
+          "lead": "Samsung and Nvidia",
+          "text": "will bring better bright-and-dark picture tuning to GeForce Now cloud games in the first half of twenty twenty-seven. Compatible Samsung TVs could stream supported games beautifully without a powerful gaming computer sitting underneath."
         },
         {
-          "lead": "Microsoft Excel",
-          "text": "is rolling out Review edits, letting users see exactly what Copilot changed in formulas, formatting and charts, then jump to those cells. You can undo one edit and keep the rest, instead of reversing the whole request."
+          "lead": "Sony",
+          "text": "says there is no rush for PlayStation six, because PlayStation five has sold one hundred million units and players remain highly engaged. With memory parts still expensive, the chief executive wants more growth from the current console first."
         }
       ]
     },
@@ -679,44 +602,44 @@
       "name": "Talk Topics",
       "bullets": [
         {
+          "lead": "Faith No More are back:",
+          "text": "they played their first show since 2016 on eight days' notice and sold it out. So tell me, \"Which band would make you drop everything and buy a ticket today if they suddenly reunited?\""
+        },
+        {
+          "lead": "Axl Rose and that fan:",
+          "text": "a viral hotel video has everyone arguing about where a photo request crosses the line. \"Have you ever met a rock star in person, and did it make you a bigger fan or ruin it?\""
+        },
+        {
+          "lead": "National Emo Day:",
+          "text": "today celebrates the bands that turned heartbreak into huge choruses, from Jimmy Eat World onward. \"What song still hits you exactly like it did when you were seventeen, no matter how old you get?\""
+        },
+        {
+          "lead": "Christmas music timing:",
+          "text": "a P1 Media Group survey finds most radio listeners want all-Christmas music starting Thanksgiving or later. \"When should Christmas music actually start, and what is the one holiday song you never skip?\""
+        },
+        {
+          "lead": "Dinosaur Jr. or Three Dog Night:",
+          "text": "both play the Triangle the same Thursday night, February 18th, one in Carrboro and one in Durham. \"You can only pick one show that night, so which ticket are you buying and why?\""
+        },
+        {
           "lead": "Panthers on Sunday:",
-          "text": "Carolina can clinch the NFC South by beating Cincinnati at home, plus a Tampa Bay loss to New Orleans. \"Are you watching the scoreboard all game, or do you just want the Panthers to handle their business?\""
+          "text": "Carolina hosts Cincinnati at one in Charlotte in a meeting of division leaders. \"Are you finally believing in this Panthers team, or are you waiting for them to break your heart again?\""
         },
         {
-          "lead": "KISS farewell:",
-          "text": "KISS: End of the Road hits Netflix today, a two-part look at the farewell tour and final Madison Square Garden shows. \"Should legendary bands really quit for good, or keep touring while fans still show up?\""
+          "lead": "Doomsday versus Dune:",
+          "text": "Avengers: Doomsday and Dune: Part Three are both packing theaters this same big Christmas weekend, and lines are long. \"You get one movie ticket this weekend, so are you picking superheroes, sandworms, or staying home entirely?\""
         },
         {
-          "lead": "Dunesday:",
-          "text": "Avengers: Doomsday and Dune: Part Three open together today, with critics far kinder to Dune than to Doomsday. \"Which one gets your money first this weekend, and would you ever sit through both in one day?\""
+          "lead": "Eight subscriptions:",
+          "text": "a new survey finds the average American pays nearly twenty-four hundred dollars every year for eight different subscriptions. \"What subscription are you still paying for every month that you honestly have not used in months?\""
         },
         {
-          "lead": "Keith Richards at 83:",
-          "text": "Keith Richards turns 83 today, and the Rolling Stones marked it with a new video mixing recent studio footage and old archive. \"Is Keith the greatest rock survivor ever, and what is his best riff?\""
+          "lead": "Sea lion on the highway:",
+          "text": "California officers had to guide one out of traffic more than three miles from water. \"What is the strangest thing you have ever seen in the road while driving around the Triangle?\""
         },
         {
-          "lead": "Sex Pistols cancelled:",
-          "text": "The Sex Pistols cancelled their final London shows after Steve Jones's doctor ordered seven to ten days of rest. \"If a band cancels at the last minute, do you want a refund, a new date, or both?\""
-        },
-        {
-          "lead": "Your own Spotify:",
-          "text": "Spotify now lets users upload their own audio, with 10 hours free and 100 hours for Premium, across phones and TVs. \"What is the first old recording, bootleg, or home tape you would upload?\""
-        },
-        {
-          "lead": "Endless scrolling:",
-          "text": "The EU fined TikTok about $2 billion over addictive design and ordered it to disable endless scrolling. \"Would you miss endless scrolling, or would a stopping point actually save you from your phone?\""
-        },
-        {
-          "lead": "12,209 rubber ducks:",
-          "text": "A Seattle professor broke her own Guinness record with 12,209 rubber ducks, while another collector reached 7,009 Pez dispensers. \"What do you collect that your family thinks has gone way too far?\""
-        },
-        {
-          "lead": "Triangle shows:",
-          "text": "Grungefest hits The Ritz in Raleigh January 23, and the Red Clay Strays open an arena run at Lenovo Center January 22. \"Do you prefer a small club show or a big arena night, and why?\""
-        },
-        {
-          "lead": "Christmas week:",
-          "text": "A new Ferrero survey finds 80 percent of Americans want the whole week between Christmas and New Year's off. \"Should that week be an official holiday, and what would you actually do with it?\""
+          "lead": "Blue Suede Shoes:",
+          "text": "Carl Perkins recorded it on this day in 1955, two days after writing it. \"What is the greatest rock and roll song ever written in a hurry, the one that still sounds perfect?\""
         }
       ]
     }
