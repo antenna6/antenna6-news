@@ -5,23 +5,37 @@
    "name": "Lake Levels",
    "items": [
     {
-     "headline": "Jordan Lake: 218.3 ft — about 2 ft above normal",
+     "headline": "Jordan Lake: 218.7 ft — about 2.5 ft above normal",
      "tag": "USGS gauge at Jordan Dam",
-     "when": "Updated Dec 28",
-     "text": "Jordan Lake is sitting at 218.3 feet, a little over 2 feet above its normal pool of 216 feet, after the recent rains. The reading comes from the U.S. Geological Survey gauge at the dam near Moncure and updates through the day. Jordan has no official water temperature gauge.",
-     "added": "2026-12-28"
+     "when": "Updated Dec 29",
+     "text": "Jordan Lake is sitting at 218.7 feet, about 2.5 feet above its normal pool of 216 feet. The reading comes from the U.S. Geological Survey gauge at the dam near Moncure and updates through the day. Jordan has no official water temperature gauge.",
+     "added": "2026-12-29"
     },
     {
-     "headline": "Falls Lake: 249.2 ft — about 2 ft below normal · water 50°F",
+     "headline": "Falls Lake: 249.7 ft — about 2 ft below normal · water 51°F",
      "tag": "USGS gauge above Falls Dam",
-     "when": "Updated Dec 28",
-     "text": "Falls Lake is at 249.2 feet, roughly 2 feet below its normal pool of 251.5 feet. The gauge above the dam also reads the water temperature: 50 degrees at the surface tonight. Both readings come from the U.S. Geological Survey and update through the day.",
-     "added": "2026-12-28"
+     "when": "Updated Dec 29",
+     "text": "Falls Lake is at 249.7 feet, about 2 feet below its normal pool of 251.5 feet. The gauge above the dam also reads the water temperature: 51 degrees at the surface. Both readings come from the U.S. Geological Survey and update through the day.",
+     "added": "2026-12-29"
     }
    ]
   },
   {
    "items": [
+    {
+     "added": "2026-12-29",
+     "headline": "Noon Year's Eve: a countdown to noon for the kids",
+     "tag": "Downtown Cary Park",
+     "text": "Ring in the new year long before bedtime at Downtown Cary Park's Academy Pavilion. This kid-friendly Art Cart celebration has festive music and fun lights, and little makers can craft custom party blowers and sequin fireworks art before the big countdown to noon.",
+     "when": "Dec 31, 10 AM"
+    },
+    {
+     "added": "2026-12-29",
+     "headline": "First Walk of 2027 starts the year on Black Creek Greenway",
+     "tag": "North Cary Park",
+     "text": "Start the new year outdoors with Cary Teen Council's annual First Walk, beginning at North Cary Park. This year's walk rediscovers Black Creek Greenway following its multi-year improvement project — bring friends and family for a morning on one of Cary's favorite greenways.",
+     "when": "Jan 1, 10 AM"
+    },
     {
      "added": "2026-12-28",
      "headline": "Chinese Lantern Festival lights up Koka Booth into January",
@@ -62,6 +76,20 @@
   },
   {
    "items": [
+    {
+     "added": "2026-12-29",
+     "headline": "MLK Commemoration Weekend runs January 15-18 in Apex",
+     "tag": "Town of Apex",
+     "text": "Apex honors Dr. Martin Luther King Jr. all weekend: a Black Author Exhibit and Creative Contest ceremony Friday Jan. 15 at 6:30 p.m. at the Apex Senior Center, the Unity March Saturday Jan. 16 (gather 8 a.m. at Apex First Baptist Church, step off 9 a.m. down Salem Street) with a breakfast reception after, and a Day of Service packing care kits Monday Jan. 18, 9-11 a.m., at the John M. Brown Community Center.",
+     "when": "Jan 15-18"
+    },
+    {
+     "added": "2026-12-29",
+     "headline": "Ben Rosenblum Trio brings jazz to The Halle",
+     "tag": "Halle Cultural Arts Center",
+     "text": "Pianist, accordionist and composer Ben Rosenblum brings his trio to The Halle Cultural Arts Center for an evening of genre-spanning jazz with influences from around the world. Rosenblum has performed in more than 25 countries. Tickets are $25 and seating is limited.",
+     "when": "Jan 22, 6:30 PM"
+    },
     {
      "added": "2026-12-28",
      "headline": "Holiday Tour of Lights runs through New Year's Eve",
