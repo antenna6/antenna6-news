@@ -27,6 +27,12 @@
      "text": "North Carolina's only show caverns, hidden inside Humpback Mountain. They were discovered in 1822 after locals kept seeing trout swim out of solid rock. Deep inside lives a blind cave fish that has never seen daylight.",
      "town": "Near Marion",
      "added": "2026-12-28"
+    },
+    {
+     "name": "Mystery Hill",
+     "text": "North Carolina's only known natural gravitational anomaly, baffling visitors since 1948. Inside the Mystery House water appears to flow uphill, balls roll uphill, and you lean at impossible angles trying to stand straight.",
+     "town": "Blowing Rock",
+     "added": "2026-12-29"
     }
    ]
   },
@@ -85,6 +91,12 @@
      "text": "The quiet stretch of water where the pirate Blackbeard, real name Edward Teach, was killed in battle in 1718. Ocracoke is only reachable by ferry, and the village still leans into its pirate past, with Teach's Hole channel sitting just off the harbor.",
      "town": "Ocracoke Island",
      "added": "2026-12-28"
+    },
+    {
+     "name": "Shackleford Banks",
+     "text": "An undeveloped 8-mile barrier island you can only reach by boat, home to about 120 wild horses with Spanish ancestry. They are neither fed nor watered and live entirely on their own — one of the few places in the eastern United States where wild horses still roam free.",
+     "town": "Near Beaufort, Cape Lookout National Seashore",
+     "added": "2026-12-29"
     }
    ]
   }
