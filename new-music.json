@@ -1,1 +1,135 @@
-{"dateline":"New releases and what's coming","sections":[{"items":[{"added":"2026-12-28","headline":"King Gizzard & the Lizard Wizard drop album No. 29","tag":"King Gizzard & the Lizard Wizard · Entropy","text":"The Melbourne band's 29th studio album, Entropy, arrived December 4 on their own p(doom) records. It is a companion to this year's Alien Metal, drawn from the same sessions but finished on its own timetable. Twenty-nine albums in and they still are not slowing down.","when":"Out Dec 4"},{"added":"2026-12-28","headline":"Lost Morphine recordings finally see daylight","tag":"Morphine · Cocoon","text":"Cocoon is not a reunion. The eight songs are previously unreleased studio recordings from the late 1990s, cut before singer and bassist Mark Sandman died in 1999. Partisan Records released the set on December 4, and it is a genuine time capsule from one of the most distinctive bands of the 90s.","when":"Out Dec 4"},{"added":"2026-12-28","headline":"Ozzy and Sabbath's last stand gets a live album","tag":"Ozzy Osbourne & Black Sabbath · Back to the Beginning","text":"Back to the Beginning documents Ozzy Osbourne and Black Sabbath's final performance together, released December 11 on Mercury Studios as a live album and concert film. The end of the road for the band that invented heavy metal, preserved in full.","when":"Out Dec 11"},{"added":"2026-12-28","headline":"Iron Maiden box up their first nine albums","tag":"Iron Maiden · 50th Anniversary Studio Album Collection, Part One","text":"Maiden marked 50 years with a ten-LP box collecting their first nine studio albums, 1980 through 1992, each pressed in its own color. It landed December 11, just in time for the metalhead on your Christmas list.","when":"Out Dec 11"},{"added":"2026-12-28","headline":"Pumpkins' Aeroplane lands on vinyl","tag":"The Smashing Pumpkins · The Aeroplane Flies High","text":"The Smashing Pumpkins' sprawling Mellon Collie-era box, The Aeroplane Flies High, got a vinyl re-release on December 18 via UMe. All the B-sides and outtakes from one of alternative rock's biggest eras, back in print.","when":"Out Dec 18"},{"added":"2026-12-28","headline":"Man With A Mission return with The Circus","tag":"Man With A Mission · The Circus","text":"Japan's wolf-headed rockers released their eighth studio album, The Circus, on December 23 via Sony Music and Century Media. It is their first original full-length in about four and a half years.","when":"Out Dec 23"}],"name":"Just Out"},{"items":[{"added":"2026-12-28","headline":"Pink Floyd mark 50 years of Animals","tag":"Pink Floyd · Animals 50","text":"Fifty years after the original, Pink Floyd release Animals 50 on January 22. Their darkest, angriest record gets the anniversary treatment to open the new year.","when":"Jan 22, 2027"},{"added":"2026-12-28","headline":"The Flaming Lips are back in January","tag":"The Flaming Lips · The Teardrop Throbs","text":"Wayne Coyne and company return January 22 with The Teardrop Throbs, sharing a release day with the Pink Floyd set. Expect the wonderfully unpredictable, as always.","when":"Jan 22, 2027"},{"added":"2026-12-28","headline":"Cage the Elephant announce Dying in Reverse","tag":"Cage the Elephant · Dying in Reverse","text":"Cage the Elephant's new album Dying in Reverse arrives February 5 on Big Loud Rock. One of the first big alternative releases of 2027.","when":"Feb 5, 2027"},{"added":"2026-12-28","headline":"Slash and Myles Kennedy fly again in February","tag":"Slash ft. Myles Kennedy & The Conspirators · Flying Blind","text":"Slash featuring Myles Kennedy and the Conspirators release Flying Blind on February 26 via Gibson Records. New riffs from the top hat himself, with one of rock's best voices out front.","when":"Feb 26, 2027"},{"added":"2026-12-28","headline":"Staind return in March","tag":"Staind · The Space Between the Darkness and the Light","text":"Staind's new album The Space Between the Darkness and the Light lands March 5, kicking off a heavy month for 2000s rock returns.","when":"Mar 5, 2027"},{"added":"2026-12-28","headline":"Breaking Benjamin drop Endless","tag":"Breaking Benjamin · Endless","text":"Breaking Benjamin close out that March run with Endless on March 19. If you spent the 2000s blasting guitar anthems in your car, March 2027 is your month.","when":"Mar 19, 2027"},{"added":"2026-12-28","headline":"Soundgarden album with Cornell's final recordings confirmed","tag":"Soundgarden · New album","text":"A new Soundgarden album built around Chris Cornell's final recordings is confirmed for 2027, with the exact date still to be announced. It will be one of the most anticipated rock releases of the year the moment a date lands.","when":"2027, date TBA"}],"name":"On the Way"}],"title":"New Music News"}
+{
+  "dateline": "New releases and what's coming",
+  "sections": [
+    {
+      "items": [
+        {
+          "added": "2026-12-29",
+          "headline": "Zappa's Zoot Allures turns 50 in a huge box",
+          "tag": "Frank Zappa · Zoot Allures: 50th Anniversary Edition",
+          "text": "Frank Zappa's guitar-heavy 1976 classic Zoot Allures returned December 4 via Zappa Records/UMe in expanded 50th anniversary editions. The Super Deluxe 5CD/1Blu-ray set runs 61 tracks with more than five hours of extra audio, including Night Of The Iron Sausage — Zappa's original 2LP version — plus a complete unreleased 1976 Paris concert and studio outtakes.",
+          "when": "Out Dec 4"
+        },
+        {
+          "added": "2026-12-29",
+          "headline": "Billy Joel's Turnstiles gets a 50th anniversary box",
+          "tag": "Billy Joel · Turnstiles: 50th Anniversary Edition",
+          "text": "Billy Joel's pivotal 1976 album Turnstiles was reissued December 11 by Columbia Records and Legacy Recordings as a 4CD + Blu-ray box. It packs 67 audio tracks with 54 previously unreleased recordings, the complete Billy Joel Tonight concert film, and a Dolby Atmos version of the original album.",
+          "when": "Out Dec 11"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "King Gizzard & the Lizard Wizard drop album No. 29",
+          "tag": "King Gizzard & the Lizard Wizard · Entropy",
+          "text": "The Melbourne band's 29th studio album, Entropy, arrived December 4 on their own p(doom) records. It is a companion to this year's Alien Metal, drawn from the same sessions but finished on its own timetable. Twenty-nine albums in and they still are not slowing down.",
+          "when": "Out Dec 4"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Lost Morphine recordings finally see daylight",
+          "tag": "Morphine · Cocoon",
+          "text": "Cocoon is not a reunion. The eight songs are previously unreleased studio recordings from the late 1990s, cut before singer and bassist Mark Sandman died in 1999. Partisan Records released the set on December 4, and it is a genuine time capsule from one of the most distinctive bands of the 90s.",
+          "when": "Out Dec 4"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Ozzy and Sabbath's last stand gets a live album",
+          "tag": "Ozzy Osbourne & Black Sabbath · Back to the Beginning",
+          "text": "Back to the Beginning documents Ozzy Osbourne and Black Sabbath's final performance together, released December 11 on Mercury Studios as a live album and concert film. The end of the road for the band that invented heavy metal, preserved in full.",
+          "when": "Out Dec 11"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Iron Maiden box up their first nine albums",
+          "tag": "Iron Maiden · 50th Anniversary Studio Album Collection, Part One",
+          "text": "Maiden marked 50 years with a ten-LP box collecting their first nine studio albums, 1980 through 1992, each pressed in its own color. It landed December 11, just in time for the metalhead on your Christmas list.",
+          "when": "Out Dec 11"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Pumpkins' Aeroplane lands on vinyl",
+          "tag": "The Smashing Pumpkins · The Aeroplane Flies High",
+          "text": "The Smashing Pumpkins' sprawling Mellon Collie-era box, The Aeroplane Flies High, got a vinyl re-release on December 18 via UMe. All the B-sides and outtakes from one of alternative rock's biggest eras, back in print.",
+          "when": "Out Dec 18"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Man With A Mission return with The Circus",
+          "tag": "Man With A Mission · The Circus",
+          "text": "Japan's wolf-headed rockers released their eighth studio album, The Circus, on December 23 via Sony Music and Century Media. It is their first original full-length in about four and a half years.",
+          "when": "Out Dec 23"
+        }
+      ],
+      "name": "Just Out"
+    },
+    {
+      "items": [
+        {
+          "added": "2026-12-29",
+          "headline": "Diamante opens 2027 with Supernova",
+          "tag": "Diamante · Supernova",
+          "text": "Alt-rock powerhouse Diamante releases her third full-length album, Supernova, on January 8 via Sumerian Records — her first body of original music since 2021's American Dream. The 14-track set was previewed by the single \"Hollywood Blvd\" and is billed as a personal journey through ambition, love and heartbreak.",
+          "when": "Jan 8, 2027"
+        },
+        {
+          "added": "2026-12-29",
+          "headline": "Shudder to Think return after 30 years",
+          "tag": "Shudder to Think · Yes Machine",
+          "text": "Washington, D.C. post-hardcore art-rockers Shudder to Think will release Yes Machine on February 26 via Dischord Records, their first full-length studio album in 30 years, since 1997's 50,000 B.C. The nine-track LP, previewed by lead single \"The Whole,\" marks their return to the label where they started.",
+          "when": "Feb 26, 2027"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Pink Floyd mark 50 years of Animals",
+          "tag": "Pink Floyd · Animals 50",
+          "text": "Fifty years after the original, Pink Floyd release Animals 50 on January 22. Their darkest, angriest record gets the anniversary treatment to open the new year.",
+          "when": "Jan 22, 2027"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "The Flaming Lips are back in January",
+          "tag": "The Flaming Lips · The Teardrop Throbs",
+          "text": "Wayne Coyne and company return January 22 with The Teardrop Throbs, sharing a release day with the Pink Floyd set. Expect the wonderfully unpredictable, as always.",
+          "when": "Jan 22, 2027"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Cage the Elephant announce Dying in Reverse",
+          "tag": "Cage the Elephant · Dying in Reverse",
+          "text": "Cage the Elephant's new album Dying in Reverse arrives February 5 on Big Loud Rock. One of the first big alternative releases of 2027.",
+          "when": "Feb 5, 2027"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Slash and Myles Kennedy fly again in February",
+          "tag": "Slash ft. Myles Kennedy & The Conspirators · Flying Blind",
+          "text": "Slash featuring Myles Kennedy and the Conspirators release Flying Blind on February 26 via Gibson Records. New riffs from the top hat himself, with one of rock's best voices out front.",
+          "when": "Feb 26, 2027"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Staind return in March",
+          "tag": "Staind · The Space Between the Darkness and the Light",
+          "text": "Staind's new album The Space Between the Darkness and the Light lands March 5, kicking off a heavy month for 2000s rock returns.",
+          "when": "Mar 5, 2027"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Breaking Benjamin drop Endless",
+          "tag": "Breaking Benjamin · Endless",
+          "text": "Breaking Benjamin close out that March run with Endless on March 19. If you spent the 2000s blasting guitar anthems in your car, March 2027 is your month.",
+          "when": "Mar 19, 2027"
+        },
+        {
+          "added": "2026-12-28",
+          "headline": "Soundgarden album with Cornell's final recordings confirmed",
+          "tag": "Soundgarden · New album",
+          "text": "A new Soundgarden album built around Chris Cornell's final recordings is confirmed for 2027, with the exact date still to be announced. It will be one of the most anticipated rock releases of the year the moment a date lands.",
+          "when": "2027, date TBA"
+        }
+      ],
+      "name": "On the Way"
+    }
+  ],
+  "title": "New Music News"
+}
