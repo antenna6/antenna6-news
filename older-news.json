@@ -1,0 +1,81 @@
+{
+ "title": "Older News",
+ "dateline": "Still relevant from the last 7 days",
+ "sections": [
+  {
+   "name": "Rock News",
+   "bullets": [
+    {
+     "lead": "Slash and Myles Kennedy",
+     "text": "will release their fifth studio album, Flying Blind, on February 26, 2027, on Gibson Records, and launch a Flying Blind world tour reaching North America on April 23, with stops including the Ryman in Nashville and the Beacon in New York.",
+     "date": "2026-12-28"
+    },
+    {
+     "lead": "Judas Priest",
+     "text": "announced a spring 2027 United States headline tour tied to a new studio album, running April 29 in Boston through May 30 in Las Vegas, with festival stops at Welcome to Rockville and Boardwalk Rock, and general tickets already on sale.",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "Local Concerts",
+   "bullets": [
+    {
+     "lead": "Mamma Mia!",
+     "text": "opens at DPAC in Durham this week, running December 29 through January 3, with matinee and evening performances of the ABBA musical. It is the big New Year's week stage draw in the Triangle, so expect downtown Durham to stay busy every night.",
+     "date": "2026-12-28"
+    },
+    {
+     "lead": "Congress the Band",
+     "text": "plays The Ritz in Raleigh on Friday, January 1, at 6:30 p.m., giving live-music fans a New Year's Day night out to start 2027. The Ritz on Industrial Drive keeps its January calendar rolling with tribute and club nights all month.",
+     "date": "2026-12-28"
+    },
+    {
+     "lead": "Michael Cleveland",
+     "text": "the award-winning bluegrass fiddler, plays the Martin Marietta Center for the Performing Arts in Raleigh on Friday, January 8, at 7:30 p.m., presented by PineCone. It is a seated, listening-room style night built for picking fans across the Triangle.",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "Under the Radar: Triangle",
+   "bullets": [
+    {
+     "lead": "In Durham, Carolina Soul Records",
+     "text": "has quietly opened a second shop at Boxyard RTP, a 320-square-foot shipping-container store open Tuesday through Saturday, noon to 6 p.m., selling new and used vinyl about nine miles from the original downtown Durham store on East Main Street.",
+     "date": "2026-12-28"
+    },
+    {
+     "lead": "In Durham, Billy Martin",
+     "text": "of Medeski Martin and Wood fame, plays The Pinhook on Friday, January 8, at 8 p.m., with Matt Glassmeyer and Jonathan Goldberger, an improvised, percussive small-room set in the 225-capacity club on West Main Street downtown.",
+     "date": "2026-12-28"
+    },
+    {
+     "lead": "In Durham, Freedy Johnston",
+     "text": "plays The Pinhook on Thursday, January 14, at 7:30 p.m., with Sun Studies opening. The veteran singer-songwriter behind Bad Reputation gets the intimate room treatment, the kind of show where every seat feels close to the stage.",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "Streaming News",
+   "bullets": [
+    {
+     "lead": "On Netflix, Emily in Paris",
+     "text": "season six, the final season, dropped December 24 with all episodes, following Emily to Greece and Monaco as well as Paris. It was the number one television show on Netflix in the United States on December 27, its third straight day on top.",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "Odd News",
+   "bullets": [
+    {
+     "lead": "In Mount Olive, North Carolina,",
+     "text": "they ring in the New Year at 7 p.m. by lowering a giant pickle. The town drops the pickle from a fire truck into a giant jar on New Year's Eve, hours before midnight, so families can celebrate early.",
+     "date": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}
