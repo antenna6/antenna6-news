@@ -5,23 +5,37 @@
    "name": "Lake Levels",
    "items": [
     {
-     "headline": "Jordan Lake: 218.7 ft — about 2.5 ft above normal",
+     "headline": "Jordan Lake: 218.1 ft — about 2 ft above normal",
      "tag": "USGS gauge at Jordan Dam",
-     "when": "Updated Dec 29",
-     "text": "Jordan Lake is sitting at 218.7 feet, about 2.5 feet above its normal pool of 216 feet. The reading comes from the U.S. Geological Survey gauge at the dam near Moncure and updates through the day. Jordan has no official water temperature gauge.",
-     "added": "2026-12-29"
+     "when": "Updated Dec 30",
+     "text": "Jordan Lake is sitting at 218.1 feet, about 2 feet above its normal pool of 216 feet. The reading comes from the U.S. Geological Survey gauge at the dam near Moncure and updates through the day. Jordan has no official water temperature gauge.",
+     "added": "2026-12-30"
     },
     {
-     "headline": "Falls Lake: 249.7 ft — about 2 ft below normal · water 51°F",
+     "headline": "Falls Lake: 249.9 ft — about 1.5 ft below normal · water 50°F",
      "tag": "USGS gauge above Falls Dam",
-     "when": "Updated Dec 29",
-     "text": "Falls Lake is at 249.7 feet, about 2 feet below its normal pool of 251.5 feet. The gauge above the dam also reads the water temperature: 51 degrees at the surface. Both readings come from the U.S. Geological Survey and update through the day.",
-     "added": "2026-12-29"
+     "when": "Updated Dec 30",
+     "text": "Falls Lake is at 249.9 feet, about 1.5 feet below its normal pool of 251.5 feet. The gauge above the dam also reads the water temperature: 50 degrees at the surface. Both readings come from the U.S. Geological Survey and update through the day.",
+     "added": "2026-12-30"
     }
    ]
   },
   {
    "items": [
+    {
+     "headline": "MLK Dreamfest runs January 15-18 across Cary",
+     "tag": "Town of Cary",
+     "when": "Jan 15-18",
+     "text": "Cary honors Dr. Martin Luther King Jr. at Dreamfest 2027, four days of events including a cultural arts performance at the Cary Arts Center on January 16 featuring storyteller Donna Washington, a Tellebration children's program at Page-Walker, an interfaith service, a film screening and more. Full lineup is at carync.gov/dreamfest.",
+     "added": "2026-12-30"
+    },
+    {
+     "headline": "Spring youth baseball and softball registration opens January 13",
+     "tag": "Town of Cary",
+     "when": "Registration Jan 13-31",
+     "text": "Registration for Cary's spring youth baseball and softball runs January 13 through 31. Baseball is open to ages 5-18 and softball to ages 9-18, both as of April 30, 2027. Details and sign-up are at carync.gov/springbaseballsoftball.",
+     "added": "2026-12-30"
+    },
     {
      "added": "2026-12-29",
      "headline": "Noon Year's Eve: a countdown to noon for the kids",
@@ -76,6 +90,20 @@
   },
   {
    "items": [
+    {
+     "headline": "First Day Hike at Jordan Lake starts the year in Apex",
+     "tag": "Jordan Lake State Recreation Area, Apex",
+     "when": "Jan 1, 9-10:30 AM",
+     "text": "Start 2027 outdoors with NC State Parks' free First Day Hike at the Ebenezer Church Day Use Area, 2582 Beaver Creek Road in Apex. The guided, moderate hike covers about one mile at a relaxed pace. No registration is needed — just bring comfortable hiking shoes, water and snacks.",
+     "added": "2026-12-30"
+    },
+    {
+     "headline": "GoApex Route 1 returns to its regular route January 9",
+     "tag": "Town of Apex",
+     "when": "Starting Jan 9",
+     "text": "After running on a detour since late January 2026 for the Salem Streetscape construction, GoApex Route 1 returns to its original routing on Saturday, January 9. The temporary detour stops will no longer be served, and the regular downtown stops come back into service.",
+     "added": "2026-12-30"
+    },
     {
      "added": "2026-12-29",
      "headline": "MLK Commemoration Weekend runs January 15-18 in Apex",
