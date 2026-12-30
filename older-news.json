@@ -6,6 +6,36 @@
    "name": "Rock News",
    "bullets": [
     {
+     "lead": "Rush at Sphere",
+     "text": "Geddy Lee says Rush plan to play all of 2112 and all of Moving Pictures at their 2027 Las Vegas Sphere residency, now thirteen shows from May 21 to July 3, with new visuals being built for the wraparound screen.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "King Crimson's new Court of the Crimson King",
+     "text": "released December 28, mixes Greg Lake's 1969 lead vocal and Ian McDonald's flute from the original tapes with a live version recorded at the London Palladium in 2018, as part of the Stormy Mundy Selection vault series.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Queen's We Will Rock You",
+     "text": "has been crowned number one in Collider's new ranking of the twenty best classic rock songs of all time, praised for its boom-boom-clap rhythm and Freddie Mercury's commanding vocal, ahead of nineteen other rock staples.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Smashing Pumpkins tap Frank Iero",
+     "text": "My Chemical Romance guitarist Frank Iero will join the Pumpkins for their New Year's Eve set from Navy Pier in Chicago on Dick Clark's New Year's Rockin' Eve, filling in for James Iha and Kiki Wong.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Gallows reunite with Frank Carter",
+     "text": "British hardcore band Gallows are back with original frontman Frank Carter, marking the reunion with an official video for new song Chaos, their first release together since Carter left the band back in the summer of 2011.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Alabama Shakes list twelve 2027 dates",
+     "text": "The band's calendar runs from Athens, Georgia, in April to Swannanoa, North Carolina, in August, with stops in Brazil and Montana also listed, giving Southern fans a nearby August date to circle for next summer.",
+     "date": "2026-12-29"
+    },
+    {
      "lead": "Slash and Myles Kennedy",
      "text": "will release their fifth studio album, Flying Blind, on February 26, 2027, on Gibson Records, and launch a Flying Blind world tour reaching North America on April 23, with stops including the Ryman in Nashville and the Beacon in New York.",
      "date": "2026-12-28"
@@ -24,42 +54,87 @@
      "lead": "Rush",
      "text": "are meeting almost daily to build their 13-night Sphere residency in Las Vegas, Elevate From the Norm, running May 21 to July 3, 2027, with 18 companies worldwide creating the visuals alongside Geddy Lee, Alex Lifeson, Anika Nilles, and Loren Gold.",
      "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "Music News",
+   "bullets": [
+    {
+     "lead": "Charley Crockett's Amarillo Slim",
+     "text": "landed on Christmas Day, a brand new single closing a busy year for the prolific country blues singer, who already had two albums listed under his name during 2026 before this holiday release arrived.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Rush drummer Anika Nilles",
-     "text": "walked Modern Drummer through her TAMA tour kit this week and explained why she keeps the late Neil Peart's own drumsticks on stage. The Fifty Something tour is Rush's first since 2015, and their first since Peart died in January 2020.",
-     "date": "2026-12-28"
+     "lead": "Jordan Davis joins Luke Bryan's Crash My Playa",
+     "text": "Jordan Davis returns to Crash My Playa in Riviera Cancun, joining Luke Bryan and friends to close the weekend. The destination country event runs January 13 through January 16, with Davis back on the bill.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Creed",
-     "text": "are taking The ONE Tour with Shinedown across North America in 2027, with roughly 37 dates from June 2 to late August, mostly amphitheaters, starting at Louisville's KFC Yum! Center and finishing near Indianapolis at the Ruoff Music Center. Tickets are on sale now.",
-     "date": "2026-12-28"
+     "lead": "Krystal's first solo album Solitary",
+     "text": "was teased on a Tokyo billboard in Shibuya over Christmas, and her agency confirmed December 28 that the f(x) singer will release her first full-length solo album in the new year, with details coming in stages.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Bon Jovi",
-     "text": "added three stadium dates to the 2027 Forever Tour: Washington's Nationals Park on July 17, Atlanta's Truist Park on July 24, and Nashville's Nissan Stadium on July 31, joining the previously announced MetLife Stadium and Gillette Stadium shows next summer.",
-     "date": "2026-12-28"
+     "lead": "IU's new album Unknown Person",
+     "text": "arrives January 4, her sixth studio album with twelve tracks and no featured guests. The teaser for title track Good Girl Recipe arrived December 28, ahead of a ten-city Asia and Australia tour.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Pink Floyd's Animals",
-     "text": "gets an expanded 50th anniversary edition on January 22, 2027, with bonus and rare material celebrating the 1977 classic. It leads a busy reissue season that also includes anniversary editions from Billy Joel and John Fogerty for collectors this winter.",
-     "date": "2026-12-28"
+     "lead": "Iyrus drops Young Stoner Deluxe",
+     "text": "released December 28 on Young Stoner Life Records, the twelve-track hip-hop deluxe adds twelve entirely new songs, including When U Fly featuring Young Thug, rather than repeating the original Young Stoner album from December 4.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Blondie",
-     "text": "will release a brand-new album called High Noon in February 2027, their latest studio record, while the Eagles keep extending their Sphere residency in Las Vegas into 2027, with the run now passing 76 shows and one million tickets sold.",
-     "date": "2026-12-28"
-    },
-    {
-     "lead": "Ozzy Osbourne and Black Sabbath",
-     "text": "are documented one final time on Back to the Beginning, the live album and concert film released December 11 on Mercury Studios, capturing their last stand together in Birmingham and closing the book on heavy metal's founding band.",
-     "date": "2026-12-28"
+     "lead": "The Alchemist's Museum of Sound",
+     "text": "reached streaming on Christmas Day, teaming the producer with Larry June, 2 Chainz, Prodigy, Earl Sweatshirt and Boldy James, plus an instrumental version for every track, giving hip-hop fans a full holiday-week listen.",
+     "date": "2026-12-29"
     }
    ]
   },
   {
    "name": "Local News",
    "bullets": [
+    {
+     "lead": "Triangle Expressway tolls in Raleigh and Durham",
+     "text": "rise thirteen cents Friday, January first. A full trip costs four dollars thirty cents to Durham and four dollars forty-six cents to Garner with NC Quick Pass, the state transportation department announced Monday.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "North Carolina's gas tax in Raleigh",
+     "text": "rises to a record forty-three point five cents a gallon Friday, January first, up from forty-one cents now for gasoline and diesel. On a fifteen-gallon tank, the tax alone comes to six dollars fifty-three cents.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Falls Lake near Raleigh",
+     "text": "has climbed nearly four feet since its November low, reaching two hundred forty-eight point six eight feet Monday. It remains about two point eight feet below full, and Wake County is still in moderate drought.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "White Flag shelters in Raleigh",
+     "text": "stay open through Wednesday night, December thirtieth, from five p.m. to seven a.m., as lows fall into the low thirties. Sites include Healing Transitions, the Women's Center, and the Salvation Army for families.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Raleigh Christmas tree pickup",
+     "text": "starts today on your regular yard waste day and runs through February first. Leave the undecorated tree loose at the curb, never in a bin, and crews will turn it into mulch.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "West Rosemary Street in Chapel Hill",
+     "text": "work returns today, December twenty-ninth, with Church Street line flushing and temporary water line removal. Work continues December thirtieth and thirty-first, then pauses January first, when all roads reopen for the holiday.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Covenant Presbyterian Church in Durham",
+     "text": "is assessing how to continue worship after an early Saturday fire destroyed its main building on East Weaver Street. Thirty-seven firefighters controlled it, nobody was injured, and leaders asked people to stay off the property.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "The NC Chinese Lantern Festival in Cary",
+     "text": "runs nightly six to ten p.m. through January tenth at Koka Booth Amphitheatre. The eleventh-year walk-through show features larger-than-life handmade lanterns reflected across the lake, plus cultural performances on the main stage each night.",
+     "date": "2026-12-29"
+    },
     {
      "lead": "In Durham,",
      "text": "the Rail Trail linear park is moving ahead despite a 12 million dollar gap. The 1.8-mile trail is expected to cost 41.5 million dollars, with construction now anticipated to begin in January 2027 and the trail opening sometime in 2029.",
@@ -69,11 +144,6 @@
      "lead": "In Durham,",
      "text": "Foxconn will permanently close its plant on Patriot Drive on June 30, 2027, affecting 268 workers, according to a state WARN filing reported this month. The work done at the Durham facility will move to Houston, Texas, the filing says.",
      "date": "2026-12-28"
-    },
-    {
-     "lead": "In Raleigh,",
-     "text": "the city is seeking a private partner for a third convention hotel with at least 250 rooms on Fayetteville Street, beside the 601-room Omni now under construction, with responses due February 26. Christmas tree pickup also starts Tuesday on regular collection days.",
-     "date": "2026-12-28"
     }
    ]
   },
@@ -81,54 +151,54 @@
    "name": "Local Concerts",
    "bullets": [
     {
-     "lead": "Mamma Mia!",
-     "text": "opens at DPAC in Durham this week, running December 29 through January 3, with matinee and evening performances of the ABBA musical. It is the big New Year's week stage draw in the Triangle, so expect downtown Durham to stay busy every night.",
-     "date": "2026-12-28"
+     "lead": "Big Something at Lincoln Theatre in Raleigh",
+     "text": "plays Wednesday, December thirtieth, at eight p.m., with Sixty-Five North Pickers opening. The North Carolina jam band's multi-night holiday run is a hometown-style party for fans who like long songs and big improvisation.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Congress the Band",
-     "text": "plays The Ritz in Raleigh on Friday, January 1, at 6:30 p.m., giving live-music fans a New Year's Day night out to start 2027. The Ritz on Industrial Drive keeps its January calendar rolling with tribute and club nights all month.",
-     "date": "2026-12-28"
+     "lead": "Cosmic Charlie at Cat's Cradle in Carrboro",
+     "text": "plays Wednesday, December thirtieth, at eight p.m., performing Dark Side of the Dead. The Grateful Dead tribute mixes Dead classics with Pink Floyd's famous album, a perfect fit for the week between holidays.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Michael Cleveland",
-     "text": "the award-winning bluegrass fiddler, plays the Martin Marietta Center for the Performing Arts in Raleigh on Friday, January 8, at 7:30 p.m., presented by PineCone. It is a seated, listening-room style night built for picking fans across the Triangle.",
-     "date": "2026-12-28"
+     "lead": "Congress the Band at The Ritz in Raleigh",
+     "text": "plays Friday, January first, at six thirty p.m. Start the new year with a loud, dance-ready night at the big Industrial Drive room, an easy first concert pick for twenty twenty-seven.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Bring Out Yer Dead,",
-     "text": "the Grateful Dead tribute, plays Lincoln Theatre in Raleigh on Saturday, January 16, at 8 p.m., with tickets from 19 to 58 dollars. Expect deep jams and two sets of Dead classics in one of downtown Raleigh's favorite rooms.",
-     "date": "2026-12-28"
+     "lead": "Michael Cleveland in Raleigh",
+     "text": "plays Friday, January eighth, at seven thirty p.m., at the Martin Marietta Center for the Performing Arts, presented by PineCone. The award-winning blind fiddler is one of bluegrass music's most exciting live players.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "The Chain,",
-     "text": "billed as the Fleetwood Mac Experience, plays Lincoln Theatre in Raleigh on Sunday, January 17, at 7 p.m., with tickets from 18 to 29 dollars. The tribute covers the Rumours era and beyond, right down the middle for classic rock fans.",
-     "date": "2026-12-28"
+     "lead": "The String Cheese Incident at DPAC in Durham",
+     "text": "plays Wednesday, January twentieth, at seven fifteen p.m., on the Say Cheese Tour. The Colorado jam band brings rock, bluegrass, and electronic grooves to Durham's biggest theatre for one night only.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "The String Cheese Incident",
-     "text": "brings the Say Cheese Tour to DPAC in Durham on Wednesday, January 20, at 7:15 p.m. The Colorado jam band's theater stop is one of January's hottest Triangle tickets, mixing bluegrass, rock, and long improvisations all night long.",
-     "date": "2026-12-28"
+     "lead": "The Red Clay Strays at Lenovo Center in Raleigh",
+     "text": "play Friday, January twenty-second, at seven p.m., with special guest Avery Anna. The Alabama band's soulful country-rock rise takes its biggest Triangle stage yet, so expect a packed arena singalong.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "The Red Clay Strays",
-     "text": "open the 2027 leg of their Grateful Tour at Lenovo Center in Raleigh on Friday, January 22, at 7 p.m., with special guest Avery Anna. It is opening night of the leg, behind their third album, Grateful, released last June.",
-     "date": "2026-12-28"
+     "lead": "Grungefest 2027 at The Ritz in Raleigh",
+     "text": "is Saturday, January twenty-third, at six p.m. Tribute bands celebrate Foo Fighters, Nirvana, and more nineteen-nineties giants in one loud night built for flannel, choruses everybody knows, and guitars turned way up.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Grungefest 2027",
-     "text": "hits The Ritz in Raleigh on Saturday, January 23, with doors at 6 p.m. Joe Hero plays Foo Fighters, Sickman plays Alice in Chains, and Badmotorfinger covers Soundgarden, a full night of nineties grunge tributes for about 30 dollars.",
-     "date": "2026-12-28"
+     "lead": "Harry Potter and the Prisoner of Azkaban in Concert at DPAC in Durham",
+     "text": "plays Friday, January twenty-ninth, at seven thirty p.m. The film soars on the big screen while a live symphony orchestra performs the score, a family favourite returning to Durham.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Alan Walker",
-     "text": "brings the Legend of Atlantis Tour, with TELYKAST, to The Ritz in Raleigh on Saturday, January 30, at 6 p.m. The Norwegian D J behind Faded turns the room into a full electronic dance night, a very different Saturday at the Ritz.",
-     "date": "2026-12-28"
+     "lead": "Alan Walker at The Ritz in Raleigh",
+     "text": "plays Saturday, January thirtieth, at six p.m., on the Legend of Atlantis Tour. The electronic star behind Faded brings a big-production dance night to Raleigh for fans of melodic, arena-sized beats.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Garth Brooks",
-     "text": "returns to Lenovo Center in Raleigh for two nights, Friday, March 19, and Saturday, March 20, 2027, at 8 p.m. on the Blame It All On My Roots Arena Tour. The shows were announced December 8 and went on sale December 18.",
-     "date": "2026-12-28"
+     "lead": "Big Something at Lincoln Theatre in Raleigh",
+     "text": "returns Friday, January first, at eight thirty p.m., with Wolph opening, and Saturday, January second, with Jacooz. Two more chances catch the jam band's holiday run if Wednesday sells out downtown.",
+     "date": "2026-12-29"
     }
    ]
   },
@@ -136,60 +206,109 @@
    "name": "Under the Radar: Triangle",
    "bullets": [
     {
+     "lead": "Carolina Soul Records at Boxyard RTP in Durham",
+     "text": "opened a second shop in early December in a three hundred twenty square foot shipping container. Open Tuesday through Saturday, noon to six p.m., it carries new and used vinyl, with grand opening planned in twenty twenty-seven.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Juniper at Cat's Cradle Back Room in Carrboro",
+     "text": "plays Thursday, January seventh, at eight p.m., with Redkanoo and The Best of Friends. The North Carolina act gets the intimate back room stage, a great small-room discovery show for the new year.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "The Auxiliary at Cat's Cradle Back Room in Carrboro",
+     "text": "plays Saturday, January ninth, at eight p.m. The small-room show is exactly the kind of under-the-radar night where Triangle fans catch a rising act up close before bigger rooms come calling.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "haunt3d at The Pour House in Raleigh",
+     "text": "plays Wednesday, January thirteenth, at eight p.m., with Jelly Diver and Murphy, ages eighteen and up. The downtown record-shop venue on South Blount Street hosts a three-band underground bill worth arriving early for.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "American Motors at Local 506 in Chapel Hill",
+     "text": "plays Wednesday, January thirteenth, at seven p.m., with Snide, Pretty Baby, and Night! Night! on the bill. The West Franklin Street club keeps its run of loud, local, small-room rock going strong.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Antiseen at The Pour House in Raleigh",
+     "text": "plays Thursday, January fourteenth, at eight p.m., with Dallas Tetnus. The long-running North Carolina punk legends bring a raw, no-frills night to South Blount Street that longtime underground fans will not want to miss.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Freedy Johnston at The Pinhook in Durham",
+     "text": "plays Thursday, January fourteenth, at seven p.m. The respected singer-songwriter behind Bad Reputation plays Durham's cosy Main Street listening room, where quiet songs and sharp stories land best up close.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Secret Monkey Weekend at Local 506 in Chapel Hill",
+     "text": "plays Thursday, January fourteenth, at seven p.m., with Bass Battery and St. Divine. The family band's catchy power-pop is a Chapel Hill hidden gem, perfect for fans of harmony and hooks.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "LaureNicole at Kings in Raleigh",
+     "text": "plays Friday, January fifteenth, at six thirty p.m. The early-evening show at the Martin Street club is a low-key chance to discover a new voice in one of downtown Raleigh's favourite small rooms.",
+     "date": "2026-12-29"
+    },
+    {
      "lead": "In Durham, Carolina Soul Records",
      "text": "has quietly opened a second shop at Boxyard RTP, a 320-square-foot shipping-container store open Tuesday through Saturday, noon to 6 p.m., selling new and used vinyl about nine miles from the original downtown Durham store on East Main Street.",
      "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "Pop Culture",
+   "bullets": [
+    {
+     "lead": "Zac Brown and Kendra Scott",
+     "text": "have separated seven months after their private wedding in Greece, their representative confirmed Monday. The statement blamed the demands of their lives and living in two different states for making the relationship, in their words, too hard to sustain.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "In Durham, Billy Martin",
-     "text": "of Medeski Martin and Wood fame, plays The Pinhook on Friday, January 8, at 8 p.m., with Matt Glassmeyer and Jonathan Goldberger, an improvised, percussive small-room set in the 225-capacity club on West Main Street downtown.",
-     "date": "2026-12-28"
+     "lead": "Nick Cannon",
+     "text": "faces a reported 6.6 million dollar federal tax lien covering the years 2020 through 2024, recorded in Los Angeles County. Reports say the largest amounts come from the most recent years, and Cannon has not publicly commented yet.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "In Durham, Freedy Johnston",
-     "text": "plays The Pinhook on Thursday, January 14, at 7:30 p.m., with Sun Studies opening. The veteran singer-songwriter behind Bad Reputation gets the intimate room treatment, the kind of show where every seat feels close to the stage.",
-     "date": "2026-12-28"
+     "lead": "Jake Paul",
+     "text": "says he will take the next couple of weeks to decide whether to keep boxing after two straight knockout losses. Paul, who previously suffered a broken jaw, also has a possible fight with KSI now hanging in doubt.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "In Durham, Poison Ruin",
-     "text": "and Rigorous Institution play The Pinhook on Monday, January 18, at 8 p.m. The Philadelphia punk band is touring behind a new album, and the small standing-room floor should make this one loud, fast, and right in your face.",
-     "date": "2026-12-28"
+     "lead": "Emma Watson",
+     "text": "announced she has completed a master's degree in creative writing at Oxford University, sharing a graduation photo on Instagram on Christmas Eve. The 36-year-old also launched a Substack newsletter, calling it a little home for words and poetry.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "In Chapel Hill, American Motors",
-     "text": "plays Local 506 on Wednesday, January 13, at 7 p.m. The Franklin Street club remains the town's front door for new alternative bands, and this midweek bill is an easy, cheap way to catch a rising act early.",
-     "date": "2026-12-28"
-    },
-    {
-     "lead": "In Chapel Hill, Secret Monkey Weekend",
-     "text": "plays Local 506 on Thursday, January 14, at 7 p.m., followed by Joshua Quimby there on Friday, January 15. Two straight nights of small-room discovery in the same beloved Chapel Hill club on West Franklin Street.",
-     "date": "2026-12-28"
-    },
-    {
-     "lead": "In Carrboro, Juniper",
-     "text": "plays Cat's Cradle Back Room on Thursday, January 7, at 8 p.m., with Redkanoo and The Best of Friends. The Back Room's smaller stage is built for exactly this, a North Carolina band playing close to a hometown crowd.",
-     "date": "2026-12-28"
-    },
-    {
-     "lead": "In Raleigh, the open mic with a live band",
-     "text": "at Slim's Dive Bar on South Wilmington Street runs Tuesdays at 9 p.m., free, with the next one Tuesday, January 5. Singers perform with a full backing band instead of a backing track, all levels welcome.",
-     "date": "2026-12-28"
-    },
-    {
-     "lead": "In Raleigh, the Tongue and Groove Open Mic",
-     "text": "meets at Artspace on East Davie Street on Sunday, January 10, from 12:30 to 3:30 p.m., always no cover. Singer-songwriters, poets, and storytellers get seven-minute slots, with the sign-up hat opening at 12:15 sharp.",
-     "date": "2026-12-28"
-    },
-    {
-     "lead": "In Durham, Crooked Fingers",
-     "text": "returns to Motorco Music Hall on Saturday, January 30, at 8 p.m., with Julia Barfield opening. It is Eric Bachmann's first Durham Crooked Fingers show since 2012, in the same room, behind the project's first album in 15 years.",
-     "date": "2026-12-28"
+     "lead": "Al Roker",
+     "text": "joked he gave Taylor Swift and Travis Kelce a Crock-Pot for their wedding, in a preview of NBC's A Toast to 2026 special posted December 28. Roker admits he was not invited. The special airs New Year's Eve at 10:30.",
+     "date": "2026-12-29"
     }
    ]
   },
   {
    "name": "Movies",
    "bullets": [
+    {
+     "lead": "Artificial",
+     "text": "the OpenAI movie starring Andrew Garfield as Sam Altman, averaged a huge 91,166 dollars per screen in just five theaters, with most screenings sold out, according to distributor Neon. Luca Guadagnino's film expands nationwide on January 8.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "The Legend of Zelda",
+     "text": "movie got its first official trailer December 28 during a Nintendo presentation. Bo Bragason plays Zelda and Benjamin Evan Ainsworth plays Link, with Dichen Lachman as Impa. The live-action film, directed by Wes Ball, opens April 30, 2027.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Wolf Cre3k",
+     "text": "dropped its first teaser December 28, bringing John Jarratt back as Outback killer Mick Taylor for the first time on the big screen since Wolf Creek 2. The teaser ends with one word, RUN. It opens March 19, 2027.",
+     "link": {
+      "label": "Trailer",
+      "url": "https://www.youtube.com/embed/d1Wt7QS3AS0"
+     },
+     "date": "2026-12-29"
+    },
     {
      "lead": "Artificial, from director Luca Guadagnino,",
      "text": "opened to 455,832 dollars in just five theaters, about 91,000 dollars per screen, the best average of the weekend. NEON expands the Andrew Garfield film on January 8, and he is already in the awards conversation.",
@@ -201,44 +320,54 @@
    "name": "Streaming News",
    "bullets": [
     {
-     "lead": "On HBO Max, Harry Potter",
-     "text": "and the Philosopher's Stone premiered Christmas Day with two episodes, starring Dominic McLaughlin, Arabella Stanton, and Alastair Stout as Harry, Hermione, and Ron. New episodes drop Sundays at 8 p.m., and a making-of special follows today, December 28.",
-     "date": "2026-12-28"
+     "lead": "Spider-Man: Brand New Day on Netflix",
+     "text": "arrives today, Tuesday December 29, in the United States as the extended cut, with seven extra minutes and new credit scenes pointing toward Avengers: Doomsday, under Netflix's Sony Pictures deal.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "On Netflix, Emily in Paris",
-     "text": "season six, the final season, dropped December 24 with all episodes, following Emily to Greece and Monaco as well as Paris. It was the number one television show on Netflix in the United States on December 27, its third straight day on top.",
-     "date": "2026-12-28"
+     "lead": "Stranger Things finale on Netflix",
+     "text": "lands Wednesday December 31, with the two hour eight minute episode The Rightside Up streaming and playing in more than five hundred North American theaters, after Volume Two arrived Christmas night.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "On Netflix, The Further Mis-Adventures of Cliff Booth",
-     "text": "hit number one among movies in the United States on December 27, four days after its December 23 debut. David Fincher directs, Quentin Tarantino wrote it, and Brad Pitt returns as Cliff Booth from Once Upon a Time in Hollywood.",
-     "date": "2026-12-28"
+     "lead": "113 movies leave Netflix",
+     "text": "on Friday January 1, so Thursday December 31 is the last safe day to watch 8 Mile, Psycho, The Prestige, Once Upon a Time in Hollywood, Uncle Buck, Jaws and all four Shrek films.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "On Netflix, The Later Daters",
-     "text": "season two arrives December 30, the next big unscripted drop after Christmas week, when Netflix added 44 titles in the United States in the week ending December 26, split between 30 movies and 14 series for holiday viewing.",
-     "date": "2026-12-28"
+     "lead": "Dig renewed at Peacock",
+     "text": "on Monday December 28 for a second season of ten episodes. Amy Poehler and Hugh Laurie's archaeology comedy has logged seven hundred nine million minutes viewed since its November 23 premiere.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "On Prime Video, One Night in Idaho:",
-     "text": "Catching a Killer season two premieres today, Monday, December 28, making it the headline streaming premiere to start the week, for true-crime fans looking for something new between Christmas and New Year's Day this year.",
-     "date": "2026-12-28"
+     "lead": "XO, Kitty cancelled at Netflix",
+     "text": "after three seasons, reported by Deadline on Christmas Eve December 24. Netflix also ended Leanne after two seasons on December 18, though reports say that sitcom could move to CBS.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "On Peacock, Jurassic World Rebirth",
-     "text": "arrives today, December 28, bringing the dinosaur blockbuster home for holiday-week streaming. Looking ahead on Peacock, The Traitors season five premieres January 14, one of the service's most talked-about reality competitions each winter.",
-     "date": "2026-12-28"
+     "lead": "Chad Powers on Hulu",
+     "text": "was renewed December 17 for a third and final season. Glen Powell's football comedy will suit up one last time, giving fans a planned ending instead of a sudden cancellation. Fans will get one more full season to say goodbye.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "On Paramount Plus, Mayor of Kingstown",
-     "text": "begins its final season January 15 with eight weekly episodes, while the service also lines up the Yellowjackets series finale in January. Before that, a new drama called The Day premieres on Paramount Plus on December 31.",
-     "date": "2026-12-28"
+     "lead": "Stick and Nocturne on Apple TV",
+     "text": "both earned renewals in mid December. Owen Wilson's golf comedy Stick gets a third season, while crime drama Nocturne, with Liev Schreiber and Zazie Beetz, returns for season two.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "On Apple TV, The Wanted Man",
-     "text": "starring Hugh Laurie premieres January 6, followed by William Gibson's Neuromancer on January 22 and She's Fine with Elizabeth Banks on January 27. HBO Max answers with The Pitt season three arriving January 7 for medical drama fans.",
-     "date": "2026-12-28"
+     "lead": "Harry Potter on HBO Max",
+     "text": "premiered Christmas Day December 25, with Dominic McLaughlin, Arabella Stanton and Alastair Stout as Harry, Hermione and Ron. New episodes then drop weekly Sundays at eight p.m. Eastern. It is the week's big family premiere.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "The Later Daters on Netflix",
+     "text": "returns for season two Wednesday December 30, with Christie Brinkley, Margaret Cho and Vivica A. Fox among the silver singles looking for love, guided by relationship coach Logan Ury. It is a warm, funny midweek binge.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Jurassic World Rebirth on Peacock",
+     "text": "arrived Monday December 28, leading Peacock's holiday week. Disney Plus counters New Year's Eve December 31 with Dick Clark's New Year's Rockin' Eve with Ryan Seacrest streaming live at eight Eastern.",
+     "date": "2026-12-29"
     }
    ]
   },
@@ -246,44 +375,54 @@
    "name": "Odd News",
    "bullets": [
     {
-     "lead": "In Odessa, Missouri,",
-     "text": "a man fell through his own bedroom floor and found a 23-foot well hidden underneath the house. Jared and Jesse Massey were preparing a nursery when the floor gave way and revealed the water-filled well nobody knew was there.",
-     "date": "2026-12-28"
+     "lead": "A Kentucky officer named Chris Wedding",
+     "text": "helped stage a fake Christmas arrest in Shively that ended in a proposal. The supposed suspect dropped to one knee at dinner, turning flashing lights into a yes in front of family.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "In Mount Olive, North Carolina,",
-     "text": "they ring in the New Year at 7 p.m. by lowering a giant pickle. The town drops the pickle from a fire truck into a giant jar on New Year's Eve, hours before midnight, so families can celebrate early.",
-     "date": "2026-12-28"
+     "lead": "Tucson is dropping a giant taco",
+     "text": "for New Year's, and adding an early Taquito Drop for kids at eight thirty p.m. Thursday. Families who cannot stay up until midnight get their own countdown at the free downtown celebration.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "In Texas,",
-     "text": "a couple who bought a ranch to flip found 28-inch dinosaur tracks in a creek bed. Shane Baker was hunting arrowheads on the new property when he spotted the tracks, along with fossils and ancient shark teeth, in the same creek.",
-     "date": "2026-12-28"
+     "lead": "A Louisiana dog named Beaux",
+     "text": "vanished in a storm, and his Breaux Bridge family gave up after three months. A Baton Rouge shelter scanned his microchip and brought him home on Christmas Eve, just in time.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "In Puebla, Mexico,",
-     "text": "a dentist lets patients pay part of their bill with Pokemon cards. David Ochoa, a dentist and collector, accepts trading cards toward fillings, cleanings, and extractions, checking each card's value just like cash at the front desk.",
-     "date": "2026-12-28"
+     "lead": "A Delta pilot boarded the wrong plane",
+     "text": "at Boston Logan on Christmas morning, thinking it was his aircraft to Atlanta. His own plane sat at the next gate, and Flight 923 finally left more than two hours late.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "In Kenya, science",
-     "text": "has finally tested the legendary spotted lion called the marozi. DNA from the only known specimen, collected in 1931, shows it was neither a hybrid nor a separate species, just a regular lion wearing a very unusual spotted coat.",
-     "date": "2026-12-28"
+     "lead": "A letter mailed in 1967",
+     "text": "finally arrived December 15 at a Toronto bedding store, nearly sixty years late. Staff traced it to a furniture shop owner from that address, and Canada Post says it may have been stuck in old equipment.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Your bedtime may follow the moon's gravity,",
-     "text": "even when you cannot see the moon at all. A study of 201 people and 20 monkeys linked later sleep to tiny gravitational changes from the moon and sun, even where moonlight was completely blocked out.",
-     "date": "2026-12-28"
+     "lead": "A runaway monkey in Missouri",
+     "text": "was found by a drone operator and safely captured on Christmas Day, authorities confirmed. The animal had been on the loose, drawing searches and plenty of curious neighbors before the happy ending.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "A tiny DNA sample",
-     "text": "has proved a nautilus can make pearls, settling a question scientists argued about for 300 years. Forensic tests traced a natural pearl to a chambered nautilus, the first conclusive proof a living cephalopod species can produce one.",
-     "date": "2026-12-28"
+     "lead": "A stranded dolphin in England",
+     "text": "was rescued from a beach on the River Dee in Merseyside by maritime rescuers. Crews worked to keep the dolphin safe and get it back toward the water after it was found stranded.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "In Tennessee,",
-     "text": "a calf fell into a sinkhole and led rescuers to a hidden cavern nobody knew existed under farmland. The December 26 rescue turned into a genuine underground discovery, with the calf recovered and a whole new cave system to explore.",
-     "date": "2026-12-28"
+     "lead": "Scientists turned neon tetra fish cells into tiny lasers",
+     "text": "by adding a fluorescent dye to skin cells from the little aquarium fish. The cells emitted laser light, in what researchers call the first laser of its kind made from animal cells.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Zombie ants in Borneo stayed clamped to leaves",
+     "text": "for a median of four hundred thirteen days after a fungus killed them, scientists found in Malaysian Borneo. That is far longer than other infected insects stayed in place in the rainforest study.",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Mount Olive, North Carolina drops a giant pickle",
+     "text": "into a giant jar at seven p.m. on New Year's Eve, hours before midnight. The town lowers the pickle from a fire truck, giving families a famous early countdown all their own.",
+     "date": "2026-12-29"
     }
    ]
   },
@@ -291,54 +430,54 @@
    "name": "Survey Says",
    "bullets": [
     {
-     "lead": "A new Ipsos Consumer Tracker survey finds",
-     "text": "75 percent of Americans resolve to eat healthier in 2027, followed by exercising more at 73 percent, drinking more water at 73 percent, saving more money at 71 percent, and getting more sleep at 65 percent.",
-     "date": "2026-12-28"
+     "lead": "Americans grade 2026 a C plus",
+     "text": "— a new Talker Research survey finds two thousand Americans gave the year an average seventy nine percent, called only fifty one percent of it enjoyable, and thirty four percent plan bed before midnight New Year's Eve.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "The Ipsos Consumer Tracker also finds",
-     "text": "only 54 percent resolve to lose weight for 2027, down from 61 percent a year ago. Sticking to a household budget fell even harder in the same survey, dropping 15 points to just 53 percent this year.",
-     "date": "2026-12-28"
+     "lead": "Forty percent say holiday gifts are harder to afford",
+     "text": "— a new Ipsos survey finds eighty five percent say recent price increases are hurting household finances, and sixty four percent planned to stay home instead of traveling this holiday season.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Ipsos finds younger adults",
-     "text": "beat older adults on almost every 2027 resolution. Among 18 to 34 year olds, 78 percent want better work-life balance versus 31 percent of those 55 and older, and 81 percent want to save more money versus 54 percent.",
-     "date": "2026-12-28"
+     "lead": "Seventy percent say they belong on Santa's nice list",
+     "text": "— a new Talker Research survey for Chime finds seventy nine percent still admit a naughty money habit, led by spending savings money at twenty nine percent and buying just because it was on sale.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "A new Economist YouGov poll finds",
-     "text": "72 percent of American adults use artificial intelligence tools and 45 percent use them weekly or more, yet 62 percent want increased government regulation of A I, compared with only 8 percent who want less regulation.",
-     "date": "2026-12-28"
+     "lead": "Fifty nine percent would spend extra money eating out",
+     "text": "— a new Heart and Mind Strategies survey for the American Gaming Association finds restaurants and bars topped the fun money list, ahead of clothes at fifty three percent and streaming at thirty five percent.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "A new American Academy of Sleep Medicine survey finds",
-     "text": "only 30 percent of adults often wake up feeling well rested, while 21 percent rarely or never do. The survey of 2,007 adults also finds 49 percent say they sleep better using sleep aids.",
-     "date": "2026-12-28"
+     "lead": "Improving finances tops 2027 resolutions at twenty eight percent",
+     "text": "— a new Forbes Health survey by Talker Research finds losing weight and better sleep tied at twenty four percent, and past resolutions lasted only three point seven months on average.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "The American Academy of Sleep Medicine also finds",
-     "text": "41 percent of adults have felt so sleepy while driving that it affected their driving. Of those, 65 percent tried coffee, 59 percent opened a window, and half pulled over for a proper break.",
-     "date": "2026-12-28"
+     "lead": "Eating healthier leads 2027 intentions at seventy five percent",
+     "text": "— a new Ipsos Consumer Tracker survey finds exercise more and drinking more water at seventy three percent each, saving more money at seventy one percent, and getting more sleep at sixty five percent.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "The National Sleep Foundation's 2026 report finds",
-     "text": "more than 145 million American drivers have driven so tired they struggled to keep their eyes open. About 15 percent, roughly 35 million drivers, say they do it at least once a month, the report says.",
-     "date": "2026-12-28"
+     "lead": "Ninety two percent have had sleep disrupted",
+     "text": "— a new TENA survey by Censuswide of two thousand adults finds Americans average just six hours fourteen minutes a night, only twenty five percent reach seven hours, and fifty four percent never told a doctor.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "BetterSleep's 2026 Sleep Report finds",
-     "text": "the median sleep score was just 70 out of 100 across 1.7 million tracked nights. One in five audio plays starts between 1 and 5 in the morning, and green noise jumped from number 12 to number 5.",
-     "date": "2026-12-28"
+     "lead": "Forty one percent say phones hurt their sleep",
+     "text": "— a new Pew Research Center survey finds just five percent say phones help sleep, while sixty two percent of adults under thirty say their smartphone is cutting into how much sleep they get.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "A Forbes Health survey with Talker Research finds",
-     "text": "the top 2027 goal is improving finances at 28 percent, then losing weight and sleeping better tied at 24 percent, improving mental health at 20 percent, and improving fitness at 19 percent, from 1,000 adults.",
-     "date": "2026-12-28"
+     "lead": "Nearly thirty percent of young Americans spend nine hours a day on screens",
+     "text": "— a new survey published in JAMA Pediatrics finds that entertainment screen time alone hits nine hours for twenty nine point seven percent of ages twelve to twenty one, matching recommended sleep time.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "A Fidelity survey finds",
-     "text": "63 percent of people were considering a financial resolution for 2027. Saving more, paying down debt, and spending less led the list, with 22 percent prioritizing emergency savings and 20 percent aiming for better budgeting habits in the new year.",
-     "date": "2026-12-28"
+     "lead": "Sixty six percent drank coffee in the past day",
+     "text": "— a new National Coffee Association survey finds coffee beat bottled water, tea and soda, and a record forty eight percent had specialty coffee, with eighty five percent of drinkers having coffee at home.",
+     "date": "2026-12-29"
     }
    ]
   },
@@ -346,54 +485,54 @@
    "name": "Tech News",
    "bullets": [
     {
-     "lead": "Apple's iOS 27.3 update",
-     "text": "lets Siri handle up to 1,000 items at once, so you can move, label, and share 1,000 emails, messages, photos, or files in a single request, organize vacation photos into a named album, and reschedule meetings by voice.",
-     "date": "2026-12-28"
+     "lead": "Nothing's first AI gadget",
+     "text": "has no screen, a metallic finish and LED lights, teased by founder Carl Pei on December 29. The company calls it AI-native, built to remember conversation context and answer from past chats, instead of making you tap through phone apps.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Apple's 27.3 update",
-     "text": "also redesigned the Health app with an Insights tab that updates through the day on heart health, sleep, readiness, and fitness, plus camera-based movement checks processed on the phone itself. Safari gains vertical tabs and Siri tab control too.",
-     "date": "2026-12-28"
+     "lead": "OpenAI's Codex Cloud",
+     "text": "now lets people preview iPhone and iPad apps and games right in the browser while they chat with ChatGPT. Announced Tuesday, the tool helps builders test buttons and features live, without first installing unfinished software on a real phone.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Google",
-     "text": "added new safeguards to its Gemini models on December 27, explicitly prohibiting using them to break widely used encryption. The move follows a December advisory from national security agencies urging a faster move to post-quantum encryption across the industry.",
-     "date": "2026-12-28"
+     "lead": "Apple's Siri plan",
+     "text": "reported December 29 would turn Siri into an autonomous helper that can take more actions for you, not just answer questions. The report also says Apple overhauled how it builds next year's iPhone software, aiming for fewer bugs and delays.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Apple released iOS 27.3.1",
-     "text": "on December 22 to close a MobileBackup security flaw that could allow code execution through a malicious database file. Apple says the flaw may have been used in sophisticated attacks on specific individuals before the fix arrived.",
-     "date": "2026-12-28"
+     "lead": "WhatsApp's stronger lock",
+     "text": "is rolling out post-quantum encryption on Android, iPhone and the web, according to a December 29 report. In plain English, Meta is upgrading the scramble that protects chats now, before future super-powerful computers could try to break today's codes.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "India's computer emergency team",
-     "text": "issued a high-severity advisory urging iPhone, iPad, and Mac users to install the latest Apple updates, covering flaws across older versions of iOS, macOS, watchOS, tvOS, visionOS, Safari, and Xcode, so check your settings today.",
-     "date": "2026-12-28"
+     "lead": "Samsung's Galaxy Store",
+     "text": "could soon use artificial intelligence to shrink long app descriptions into a few bullet points, spotted in test software December 28. Samsung may also summarize user reviews, and the feature could arrive with the Galaxy S27 series early next year.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "The Nothing Phone 4c",
-     "text": "launched in India on December 28, in black, blue, and white, running Nothing OS 4 on Android 16 with a 6.67-inch, 120 hertz display, a MediaTek Dimensity 6300 chip, and dual stereo speakers for budget buyers.",
-     "date": "2026-12-28"
+     "lead": "December phone security fixes",
+     "text": "are urgent for iPhone and Galaxy owners. Apple released iOS 27.3.1 after warning one backup flaw may already have been used in targeted attacks, while Samsung's December package delivers ninety-seven fixes. Check Settings and install both updates today.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "The Vivo Y32 5G",
-     "text": "launched in India on December 28 with a huge 8,000 milliamp-hour battery, a Snapdragon 4 Gen 2 chip, and a 6.87-inch, 120 hertz display rated water and dust resistant, aimed squarely at buyers who hate charging every night.",
-     "date": "2026-12-28"
+     "lead": "Meta's VR glasses",
+     "text": "lead the BBC's December 29 look at 2027 gadgets, priced at one thousand two hundred ninety-nine dollars and due early next year. They look more like glasses than a bulky headset, with the battery and brain tucked in a pocket unit.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Samsung",
-     "text": "is testing Bixby Work in its One UI 9.5 software, turning Bixby into an artificial intelligence agent that runs daily tasks in the background, according to reports December 28. Samsung also launched its new Exynos 2700 chip with ten cores this week.",
-     "date": "2026-12-28"
+     "lead": "OpenAI's first device",
+     "text": "remains a mystery in that same 2027 preview. Reports say a portable, screen-free AI speaker designed with former Apple designer Jony Ive, but OpenAI has not confirmed it, and a reveal expected in 2026 never happened.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "OpenAI",
-     "text": "will end official ChatGPT and Codex support for Intel-based Macs on January 15, 2027, pushing remaining users toward newer Apple silicon machines. OpenAI is also expanding its Dots personal assistants globally and testing Dots making phone calls for users.",
-     "date": "2026-12-28"
+     "lead": "Anthropic's Claude change",
+     "text": "removed a hidden device-scanning check called Umber Finch from the latest Claude desktop builds, reported December 29. The quiet removal matters because people want to know exactly what AI software is looking at on their own computers at home.",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Looking ahead, Vivo's Y700 Pro Max",
-     "text": "launches in China on January 5, 2027, and the Redmi A8 Pro launches in India on January 11 with a single 50-megapixel artificial intelligence rear camera. Vivo also teased a Y31d phone with a 7,200 milliamp-hour battery.",
-     "date": "2026-12-28"
+     "lead": "Apple's App Store",
+     "text": "added a Retention Messages feature giving developers one last chance before you cancel a subscription. Developers can offer a discount or reminder inside the store, which could save you money, or make that cancel button a little harder to finish.",
+     "date": "2026-12-29"
     }
    ]
   },
@@ -401,39 +540,54 @@
    "name": "Talk Topics",
    "bullets": [
     {
-     "lead": "A Missouri couple found a 23-foot well hidden under their bedroom floor while building a nursery.",
-     "text": "So we want to know: \"What is the strangest thing you ever found hidden in a house you lived in, or a car you bought used?\"",
-     "date": "2026-12-28"
+     "lead": "As 2026 ends",
+     "text": "many of us got a new phone, gadget or AI app this year and barely use half of it. \"What is the one piece of tech you bought in 2026 that you would actually buy again tomorrow, and why?\"",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Mount Olive, North Carolina, drops a giant pickle at 7 p.m.",
-     "text": "on New Year's Eve so families can celebrate early. So here is the question: \"What is the best small-town New Year's Eve or holiday tradition anywhere in North Carolina?\"",
-     "date": "2026-12-28"
+     "lead": "Meta wants",
+     "text": "you wearing smart glasses in 2027 and OpenAI wants a screen-free speaker in your pocket. \"Would you rather talk to a gadget with no screen, or are you keeping your phone exactly as it is for good?\"",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Seventy-five percent of people in a new Ipsos survey resolve to eat healthier in 2027, but only 54 percent resolve to lose weight.",
-     "text": "So be honest: \"What is the New Year's resolution you make every single year and break by February?\"",
-     "date": "2026-12-28"
+     "lead": "Triangle concerts",
+     "text": "gave local fans big nights at Walnut Creek, Red Hat and DPAC all year long. \"What was the best concert you saw anywhere in the Triangle in 2026, and what made that night impossible to forget?\"",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Garth Brooks is playing two nights at Lenovo Center in Raleigh this March, and tickets went fast.",
-     "text": "So call and tell us: \"What is the most money you ever paid for a concert ticket, and was the show actually worth it?\"",
-     "date": "2026-12-28"
+     "lead": "Every rock fan",
+     "text": "has paid good money for one terrible show, a bad seat, bad sound or a band that phoned it in. \"What is the worst concert you ever paid for, and how much did those tickets cost you?\"",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Rush are building a 13-night Sphere residency with 18 companies making the visuals, the biggest stage show of their lives.",
-     "text": "So here is today's rock question: \"What is the greatest live concert production you ever saw, and what made it unforgettable?\"",
-     "date": "2026-12-28"
+     "lead": "Streaming now",
+     "text": "splits new shows across Netflix, Max, Peacock, Disney Plus and more, and nobody can afford them all. \"If you could keep only one streaming service for all of 2027, which one survives and which one gets cancelled first?\"",
+     "date": "2026-12-29"
     },
     {
-     "lead": "Only 30 percent of adults in a new sleep survey often wake up feeling well rested.",
-     "text": "So we have to ask the night owls and early birds: \"Are you actually a morning person, or have you just been faking it for years?\"",
-     "date": "2026-12-28"
+     "lead": "North Carolina sports",
+     "text": "fans live and die with the Panthers, Hurricanes, Duke, UNC and NC State in the same year. \"Which Triangle or Carolina team gave you the most hope in 2026, and which one frustrated you the most?\"",
+     "date": "2026-12-29"
     },
     {
-     "lead": "A Virginia man won 100,000 dollars playing his car's odometer numbers in the lottery.",
-     "text": "So here is the closer: \"If you had to pick lottery numbers from your own life, what numbers would you play, and where would they come from?\"",
-     "date": "2026-12-28"
+     "lead": "Odd news",
+     "text": "gave us strange animals, weird records and stories too crazy to invent all year. \"What is the strangest true story you heard in 2026 that you still tell people at work or around the dinner table?\"",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "Some songs",
+     "text": "you never skip, no matter how many hundreds of times radio has played them since you were a kid. \"What is the one rock song you will never skip, even if it comes on three times in one day?\"",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "New Year's Eve",
+     "text": "in the Triangle can mean a big party downtown, a concert, or the couch by nine o'clock. \"What is your perfect New Year's Eve plan around Raleigh, Durham or Cary, big night out or early night in?\"",
+     "date": "2026-12-29"
+    },
+    {
+     "lead": "If you could book anyone",
+     "text": "to play Lenovo Center or Walnut Creek in 2027, money and reality aside for a minute. \"Who would you book, who would open the show, and what song has to close the night?\"",
+     "date": "2026-12-29"
     }
    ]
   }
