@@ -4,6 +4,20 @@
   {
    "facts": [
     {
+     "added": "2026-12-30",
+     "artist": "Heart",
+     "fact": "Ann Wilson wrote the lyrics in a fury after Heart's label Mushroom Records ran a tabloid-style ad implying she and sister Nancy were lovers, and a promoter repeated the insinuation to her face after a show. She stormed back to her hotel room and wrote the words that night, aiming them at every sleazy 'barracuda' in the record business. Nancy helped finish the song around Roger Fisher's galloping riff, and it became the lead single from Little Queen.",
+     "song": "Barracuda",
+     "year": "1977"
+    },
+    {
+     "added": "2026-12-30",
+     "artist": "Elton John",
+     "fact": "Bernie Taupin took the idea from Ray Bradbury's 1951 short story 'The Rocket Man,' about astronauts for whom spaceflight had become an everyday job. The first verse came to him whole while driving dark back roads to his parents' home in Lincolnshire in 1971, and he kept repeating it to himself so he would not forget it. Elton John set it to music for Honky Château in January 1972 — and did not learn about the Bradbury inspiration until 2023.",
+     "song": "Rocket Man",
+     "year": "1972"
+    },
+    {
      "added": "2026-12-29",
      "artist": "Don McLean",
      "fact": "McLean was a 13-year-old paperboy in New Rochelle, New York, when he cut open his bundle of newspapers and saw that Buddy Holly, Ritchie Valens and the Big Bopper had died in a plane crash. He carried that morning for years before turning it into this eight-and-a-half-minute epic, coining the phrase 'the day the music died.'",
@@ -113,6 +127,20 @@
   },
   {
    "facts": [
+    {
+     "added": "2026-12-30",
+     "artist": "Soundgarden",
+     "fact": "Chris Cornell misheard a TV news anchor and thought he said 'black hole sun,' and the phrase stuck in his head as a perfect song title. Driving home from Bear Creek Studio, he composed nearly the whole arrangement in his head, whistled it into a Dictaphone when he got home, and finished the song in about 15 minutes on a Gretsch guitar. He wrote it thinking the band would not like it — instead it became Soundgarden's biggest hit.",
+     "song": "Black Hole Sun",
+     "year": "1994"
+    },
+    {
+     "added": "2026-12-30",
+     "artist": "Blind Melon",
+     "fact": "Bassist Brad Smith wrote most of it about a girlfriend battling depression who slept through sunny days and complained when it did not rain — then realized he was also writing about himself, broke in Los Angeles and playing for change on the Venice Beach boardwalk. The sunny-sounding song is really about not being able to get out of bed and face the day. Its video's 'Bee Girl,' Heather DeLoach, was modeled on the album-cover photo of drummer Glen Graham's younger sister.",
+     "song": "No Rain",
+     "year": "1992"
+    },
     {
      "added": "2026-12-29",
      "artist": "Oasis",
