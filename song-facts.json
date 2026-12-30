@@ -4,6 +4,20 @@
   {
    "facts": [
     {
+     "added": "2026-12-29",
+     "artist": "Don McLean",
+     "fact": "McLean was a 13-year-old paperboy in New Rochelle, New York, when he cut open his bundle of newspapers and saw that Buddy Holly, Ritchie Valens and the Big Bopper had died in a plane crash. He carried that morning for years before turning it into this eight-and-a-half-minute epic, coining the phrase 'the day the music died.'",
+     "song": "American Pie",
+     "year": "1971"
+    },
+    {
+     "added": "2026-12-29",
+     "artist": "Guns N' Roses",
+     "fact": "Slash was fooling around with a melody he called a 'circus melody' while the band hung out at their house, and Izzy Stradlin started playing chords behind it. Upstairs, Axl Rose heard it and set it to a poem he had written about his girlfriend Erin Everly, and within a day it had become the band's only U.S. No. 1 single.",
+     "song": "Sweet Child O' Mine",
+     "year": "1987"
+    },
+    {
      "added": "2026-12-28",
      "artist": "Led Zeppelin",
      "fact": "The band never released it as a single, yet it became one of the most requested songs in rock radio history. Radio stations played it straight off the album, which helped make Led Zeppelin IV a monster seller.",
@@ -93,26 +107,26 @@
      "fact": "Eric Clapton took the story from an ancient Persian tale of Layla and Majnun, a man driven mad by unrequited love, while he was in love with George Harrison's wife Pattie Boyd. Duane Allman created the famous opening riff by speeding up a vocal melody from an Albert King blues song.",
      "song": "Layla",
      "year": "1970"
-    },
-    {
-     "added": "2026-12-29",
-     "artist": "Don McLean",
-     "fact": "McLean was a 13-year-old paperboy in New Rochelle, New York, when he cut open his bundle of newspapers and saw that Buddy Holly, Ritchie Valens and the Big Bopper had died in a plane crash. He carried that morning for years before turning it into this eight-and-a-half-minute epic, coining the phrase 'the day the music died.'",
-     "song": "American Pie",
-     "year": "1971"
-    },
-    {
-     "added": "2026-12-29",
-     "artist": "Guns N' Roses",
-     "fact": "Slash was fooling around with a melody he called a 'circus melody' while the band hung out at their house, and Izzy Stradlin started playing chords behind it. Upstairs, Axl Rose heard it and set it to a poem he had written about his girlfriend Erin Everly, and within a day it had become the band's only U.S. No. 1 single.",
-     "song": "Sweet Child O' Mine",
-     "year": "1987"
     }
    ],
    "name": "Classic Rock"
   },
   {
    "facts": [
+    {
+     "added": "2026-12-29",
+     "artist": "Oasis",
+     "fact": "Noel Gallagher first called it 'Wishing Stone,' then took the final title from George Harrison's solo album Wonderwall Music. Noel gave Liam a choice between singing this song or 'Don't Look Back in Anger' — Liam picked 'Wonderwall,' and Noel later said it is about an imaginary friend who is going to come and save you from yourself.",
+     "song": "Wonderwall",
+     "year": "1995"
+    },
+    {
+     "added": "2026-12-29",
+     "artist": "Foo Fighters",
+     "fact": "Dave Grohl stumbled on the riff while fooling around between takes at Bear Creek Studios, then finished the song in about 45 minutes while sleeping in a sleeping bag on a friend's floor in Virginia during his divorce. Louise Post of Veruca Salt sang her backing vocals from Chicago over two telephone lines into the Hollywood studio.",
+     "song": "Everlong",
+     "year": "1997"
+    },
     {
      "added": "2026-12-28",
      "artist": "Nirvana",
@@ -203,20 +217,6 @@
      "fact": "It was the last song finished for Mellon Collie and the Infinite Sadness and nearly got left off the album entirely. It went on to become the band's biggest radio hit.",
      "song": "1979",
      "year": "1995"
-    },
-    {
-     "added": "2026-12-29",
-     "artist": "Oasis",
-     "fact": "Noel Gallagher first called it 'Wishing Stone,' then took the final title from George Harrison's solo album Wonderwall Music. Noel gave Liam a choice between singing this song or 'Don't Look Back in Anger' — Liam picked 'Wonderwall,' and Noel later said it is about an imaginary friend who is going to come and save you from yourself.",
-     "song": "Wonderwall",
-     "year": "1995"
-    },
-    {
-     "added": "2026-12-29",
-     "artist": "Foo Fighters",
-     "fact": "Dave Grohl stumbled on the riff while fooling around between takes at Bear Creek Studios, then finished the song in about 45 minutes while sleeping in a sleeping bag on a friend's floor in Virginia during his divorce. Louise Post of Veruca Salt sang her backing vocals from Chicago over two telephone lines into the Hollywood studio.",
-     "song": "Everlong",
-     "year": "1997"
     }
    ],
    "name": "Alternative Rock"
