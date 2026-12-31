@@ -5,23 +5,37 @@
    "name": "Lake Levels",
    "items": [
     {
-     "headline": "Jordan Lake: 218.1 ft — about 2 ft above normal",
+     "headline": "Jordan Lake: 217.4 ft — about 1.5 ft above normal",
      "tag": "USGS gauge at Jordan Dam",
-     "when": "Updated Dec 30",
-     "text": "Jordan Lake is sitting at 218.1 feet, about 2 feet above its normal pool of 216 feet. The reading comes from the U.S. Geological Survey gauge at the dam near Moncure and updates through the day. Jordan has no official water temperature gauge.",
-     "added": "2026-12-30"
+     "when": "Updated Dec 31",
+     "text": "Jordan Lake is sitting at 217.4 feet, about 1.5 feet above its normal pool of 216 feet. The reading comes from the U.S. Geological Survey gauge at the dam near Moncure and updates through the day. Jordan has no official water temperature gauge.",
+     "added": "2026-12-31"
     },
     {
-     "headline": "Falls Lake: 249.9 ft — about 1.5 ft below normal · water 50°F",
+     "headline": "Falls Lake: 250.0 ft — about 1.5 ft below normal · water 50°F",
      "tag": "USGS gauge above Falls Dam",
-     "when": "Updated Dec 30",
-     "text": "Falls Lake is at 249.9 feet, about 1.5 feet below its normal pool of 251.5 feet. The gauge above the dam also reads the water temperature: 50 degrees at the surface. Both readings come from the U.S. Geological Survey and update through the day.",
-     "added": "2026-12-30"
+     "when": "Updated Dec 31",
+     "text": "Falls Lake is at 250.0 feet, about 1.5 feet below its normal pool of 251.5 feet. The gauge above the dam also reads the water temperature: 50 degrees at the surface. Both readings come from the U.S. Geological Survey and update through the day.",
+     "added": "2026-12-31"
     }
    ]
   },
   {
    "items": [
+    {
+     "headline": "Escape the Lost Temple: a mother-daughter adventure night",
+     "tag": "Herb Young Community Center",
+     "when": "Jan 8, 6-8 PM",
+     "text": "Moms and daughters team up to recover an ancient relic hidden deep in the Lost Temple at Herb Young Community Center. Together you'll navigate the jungle, decode secret messages, uncover hidden clues and complete challenges to find the relic and make your way back out. An adult must accompany a child, and each person must register at carync.gov/familyfun.",
+     "added": "2026-12-31"
+    },
+    {
+     "headline": "GLOW Lantern Parade lights up Downtown Cary Park January 16",
+     "tag": "Downtown Cary Park",
+     "when": "Jan 16, 6 PM",
+     "text": "Gather with your lanterns on the Frantz Square Lawn, then join the GLOW Under the Silver Moon parade through Downtown Cary Park, with live music and performances. The parade kicks off the annual GLOW art installations, which will brighten Academy Street with illuminated sculptures from January through March.",
+     "added": "2026-12-31"
+    },
     {
      "headline": "MLK Dreamfest runs January 15-18 across Cary",
      "tag": "Town of Cary",
@@ -35,13 +49,6 @@
      "when": "Registration Jan 13-31",
      "text": "Registration for Cary's spring youth baseball and softball runs January 13 through 31. Baseball is open to ages 5-18 and softball to ages 9-18, both as of April 30, 2027. Details and sign-up are at carync.gov/springbaseballsoftball.",
      "added": "2026-12-30"
-    },
-    {
-     "added": "2026-12-29",
-     "headline": "Noon Year's Eve: a countdown to noon for the kids",
-     "tag": "Downtown Cary Park",
-     "text": "Ring in the new year long before bedtime at Downtown Cary Park's Academy Pavilion. This kid-friendly Art Cart celebration has festive music and fun lights, and little makers can craft custom party blowers and sequin fireworks art before the big countdown to noon.",
-     "when": "Dec 31, 10 AM"
     },
     {
      "added": "2026-12-29",
@@ -90,6 +97,20 @@
   },
   {
    "items": [
+    {
+     "headline": "Apex ends curbside grass clipping pickup January 1",
+     "tag": "Town of Apex",
+     "when": "Starting Jan 1",
+     "text": "Starting January 1, 2027, grass clippings may no longer be placed at the curb in Apex, after the Town Council voted 3-2 on December 17 to eliminate them as an accepted yard waste material. Leaves, limbs and brush are still picked up, and council also directed staff to move ahead with yard waste carts, expected in 2028.",
+     "added": "2026-12-31"
+    },
+    {
+     "headline": "Community Conversation with Wake County schools chief in Apex",
+     "tag": "Apex Senior Center",
+     "when": "Jan 14, 6-8 PM",
+     "text": "The Town of Apex hosts an evening with Wake County Public School System Superintendent Dr. Robert P. Taylor at the Apex Senior Center. As families head into a new semester, he'll discuss district priorities including student achievement and wellness, and school safety. Registration is through the Town of Apex.",
+     "added": "2026-12-31"
+    },
     {
      "headline": "First Day Hike at Jordan Lake starts the year in Apex",
      "tag": "Jordan Lake State Recreation Area, Apex",
