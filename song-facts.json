@@ -4,6 +4,20 @@
   {
    "facts": [
     {
+     "added": "2026-12-31",
+     "artist": "The Rolling Stones",
+     "fact": "The song was going nowhere as a straight beat-group number until Bill Wyman lay on the floor and played a Hammond organ's bass pedals with his fists at double time, giving it its driving rhythm. Brian Jones then added the sitar part, learned after hearing George Harrison use the instrument on 'Norwegian Wood,' and 'Paint It Black' became the first chart-topping single to feature a sitar.",
+     "song": "Paint It Black",
+     "year": "1966"
+    },
+    {
+     "added": "2026-12-31",
+     "artist": "The Beatles",
+     "fact": "John Lennon wrote most of the verses with a copy of the Daily Mail propped on his piano, drawing on a report about Guinness heir Tara Browne's fatal car crash and another counting 4,000 holes in the roads of Blackburn, Lancashire. Paul McCartney added the 'woke up, fell out of bed' middle section, a 40-piece orchestra filled a 24-bar gap with a rising crescendo, and the closing E-major chord — struck on three pianos at once — rings for more than 40 seconds.",
+     "song": "A Day in the Life",
+     "year": "1967"
+    },
+    {
      "added": "2026-12-30",
      "artist": "Heart",
      "fact": "Ann Wilson wrote the lyrics in a fury after Heart's label Mushroom Records ran a tabloid-style ad implying she and sister Nancy were lovers, and a promoter repeated the insinuation to her face after a show. She stormed back to her hotel room and wrote the words that night, aiming them at every sleazy 'barracuda' in the record business. Nancy helped finish the song around Roger Fisher's galloping riff, and it became the lead single from Little Queen.",
@@ -127,6 +141,20 @@
   },
   {
    "facts": [
+    {
+     "added": "2026-12-31",
+     "artist": "R.E.M.",
+     "fact": "Peter Buck was teaching himself mandolin while watching TV and taping his practice; playing the tape back the next day, he heard the riff buried among the beginner mistakes. Michael Stipe built the lyric around a Southern expression — 'losing my religion' means losing your temper or reaching the end of your rope, not losing faith — and turned it into a song about unrequited love, which he recorded in a single take.",
+     "song": "Losing My Religion",
+     "year": "1991"
+    },
+    {
+     "added": "2026-12-31",
+     "artist": "No Doubt",
+     "fact": "Gwen Stefani and her brother Eric first wrote it as an upbeat love song celebrating her seven-year relationship with bassist Tony Kanal. When Kanal ended the relationship in late 1994, Gwen and Eric rewrote the lyrics almost completely in their garage, turning it into a breakup ballad — and Stefani then had to sing it night after night in the same band as the man it was about.",
+     "song": "Don't Speak",
+     "year": "1996"
+    },
     {
      "added": "2026-12-30",
      "artist": "Soundgarden",
