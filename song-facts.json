@@ -4,6 +4,20 @@
   {
    "facts": [
     {
+     "added": "2027-01-01",
+     "artist": "The Kinks",
+     "fact": "Frustrated with the clean sound of his little green Elpico amp, 17-year-old Dave Davies slashed its speaker cone with a single-edged razor blade and wired it into a Vox AC30 as a preamp. The shredded speaker produced the rasping, distorted guitar sound on Ray Davies' riff — a sound Davies himself has called the first hit record to use distortion, later cited as a starting point for punk and heavy metal.",
+     "song": "You Really Got Me",
+     "year": "1964"
+    },
+    {
+     "added": "2027-01-01",
+     "artist": "Cream",
+     "fact": "Eric Clapton told Rolling Stone that after Cream saw the Jimi Hendrix Experience at London's Saville Theatre on January 29, 1967, Jack Bruce went home and came up with the famous descending bass riff — 'strictly a dedication to Jimi.' Working all night with lyricist Pete Brown, Bruce played the riff on his old double bass as dawn broke, and Brown wrote down the opening line: 'It's getting near dawn and lights close their tired eyes.'",
+     "song": "Sunshine of Your Love",
+     "year": "1967"
+    },
+    {
      "added": "2026-12-31",
      "artist": "The Rolling Stones",
      "fact": "The song was going nowhere as a straight beat-group number until Bill Wyman lay on the floor and played a Hammond organ's bass pedals with his fists at double time, giving it its driving rhythm. Brian Jones then added the sitar part, learned after hearing George Harrison use the instrument on 'Norwegian Wood,' and 'Paint It Black' became the first chart-topping single to feature a sitar.",
@@ -141,6 +155,20 @@
   },
   {
    "facts": [
+    {
+     "added": "2027-01-01",
+     "artist": "Blur",
+     "fact": "Graham Coxon has said the song began as a joke on the band's record company: Damon Albarn's demo was a slower acoustic song with the 'woo-hoo' hook whistled, and Coxon pushed to play it faster, louder and deliberately crude to scare the label. The executives loved it instead. 'Song 2' was only a working title for its place in the tracklist, but it stuck — and the finished record runs two minutes and two seconds, with two verses and two choruses.",
+     "song": "Song 2",
+     "year": "1997"
+    },
+    {
+     "added": "2027-01-01",
+     "artist": "Coldplay",
+     "fact": "On a break at Rockfield Studios in Wales, producer Ken Nelson pointed at the clear night sky and told the band, 'Look at the stars' — which became the opening line. Chris Martin built the melody singing in a Neil Young impression, but could not find the key word for the lyric until he looked around the studio and spotted the Yellow Pages telephone directory, which gave the song its title. The band composed and recorded it that same night.",
+     "song": "Yellow",
+     "year": "2000"
+    },
     {
      "added": "2026-12-31",
      "artist": "R.E.M.",
